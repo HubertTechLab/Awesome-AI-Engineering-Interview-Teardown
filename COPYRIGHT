@@ -1,0 +1,23 @@
+Copyright (c) 2026 HubertTechLab. All Rights Reserved.
+
+本声明适用于本仓库中的非代码内容，包括但不限于 questions/、docs/ 目录下的全部 Markdown 文档、README.md 中的文字、表格与图表，以及仓库内的其他文字、图片与排版内容（不含代码块及 solutions/ 目录下的源代码）。
+
+未经著作权人 HubertTechLab 事先书面许可，任何单位或个人不得以任何方式复制、转载、发行、出版、改编、翻译、汇编、镜像、售卖、许可他人使用，或将其用于任何商业或非商业目的。法律明确规定的合理使用、法定许可及简短引用除外；引用时须注明作者与来源。
+
+仓库公开可见不代表授予上述使用权。如需转载、改编、翻译、合作或商业授权，请通过作者 GitHub 主页联系：https://github.com/HubertTechLab
+
+solutions/ 目录下的源代码及文章中的代码块适用 GNU AGPL v3.0 or later，详见根目录 LICENSE。
+
+---
+
+English summary:
+
+Copyright (c) 2026 HubertTechLab. All Rights Reserved.
+
+This notice applies to all non-code content in this repository, including the Markdown documents under questions/ and docs/, the text, tables and diagrams in README.md, and other textual or visual content (excluding code blocks and source code under solutions/).
+
+No part of this non-code content may be reproduced, reposted, distributed, published, adapted, translated, compiled, mirrored, sold, licensed, or used for any commercial or non-commercial purpose without the prior written permission of HubertTechLab, except for brief quotations permitted by applicable law (with attribution to the author and source).
+
+Public visibility of this repository does not grant any such permission. For reprint, adaptation, translation, partnership or commercial licensing requests, please contact the author via GitHub: https://github.com/HubertTechLab
+
+The source code under solutions/ and code blocks in the articles are licensed under GNU AGPL v3.0 or later; see the root LICENSE file.
