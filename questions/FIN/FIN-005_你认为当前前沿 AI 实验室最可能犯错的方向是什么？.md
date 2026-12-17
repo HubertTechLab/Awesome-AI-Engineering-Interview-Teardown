@@ -282,21 +282,21 @@ flowchart LR
 
 ### 九、知识索引
 
-**所属位置**：Track `终面与价值观`；相关 Module `02.1.10 对齐与安全训练`（KA-N-000068）/ `02.1.08 大模型强化学习`（KA-N-000066）。
+**所属位置**：Track `终面与价值观`；相关 Module `02.1.10 对齐与安全训练`（[KA-N-000068](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000068)）/ `02.1.08 大模型强化学习`（[KA-N-000066](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000066)）。
 
-**前置节点**：`01.1.06 多 Agent 协同`（KA-N-000029）；`01.1.14 AI 应用评测`（KA-N-000037）。
+**前置节点**：`01.1.06 多 Agent 协同`（[KA-N-000029](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000029)）；`01.1.14 AI 应用评测`（[KA-N-000037](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000037)）。
 
 **本篇涉及的节点**
 
 | 节点 | 编号 | 在本文中对应什么 |
 |---|---|---|
-| 02.1.10 对齐与安全训练 | KA-N-000068 | 可扩展监督、对齐、安全护栏 |
-| 02.1.08 大模型强化学习 | KA-N-000066 | RLVR、Reward Hacking、熵坍塌 |
-| 01.1.06 多 Agent 协同 | KA-N-000029 | Multi-Agent 自由协商的通信税与幻觉放大 |
-| 01.1.14 AI 应用评测 | KA-N-000037 | 忠实度评测、A/B 控制变量 |
+| 02.1.10 对齐与安全训练 | [KA-N-000068](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000068) | 可扩展监督、对齐、安全护栏 |
+| 02.1.08 大模型强化学习 | [KA-N-000066](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000066) | RLVR、Reward Hacking、熵坍塌 |
+| 01.1.06 多 Agent 协同 | [KA-N-000029](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000029) | Multi-Agent 自由协商的通信税与幻觉放大 |
+| 01.1.14 AI 应用评测 | [KA-N-000037](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000037) | 忠实度评测、A/B 控制变量 |
 
 **相邻节点**：`EVL-001` CoT 忠实性检测；`EVL-005` 欺骗性对齐；`AGT-010` 多 Agent 架构。
 
-**相关题**：`EVL-001`、`EVL-005`、`PFT-001`、`PFT-005`。
+**相关题**：[`EVL-001`](<../EVL/EVL-001_如何检测推理模型的 CoT 是否忠实？.md>)、[`EVL-005`](<../EVL/EVL-005_欺骗性对齐与评测感知检测.md>)、[`PFT-001`](<../PFT/PFT-001_RLHF、DPO 与 GRPO 的选型与 Reward Hacking 防御.md>)、[`PFT-005`](<../PFT/PFT-005_RLVR 后训练中的熵坍塌与优势归一化偏差破局.md>)。
 
 **参考资料**：Anthropic “Core Views on AI Safety” 与 Responsible Scaling Policy；Turpin et al., “Language Models Don't Always Say What They Think”（不忠实 CoT，2023）；Lanham et al., “Measuring Faithfulness in Chain-of-Thought Reasoning”（2023）；Irving et al., “AI Safety via Debate”（2018）；Bai et al., “Constitutional AI”（2022）；Anthropic 关于机制可解释性的系列公开研究。

@@ -385,29 +385,29 @@ class NumpyMultiHeadAttention:
 **所属位置**
 
 - Track：`手撕·算法与实现`
-- Module：`01.2.02 Transformer 与基础模型`（KA-N-000044）
+- Module：`01.2.02 Transformer 与基础模型`（[KA-N-000044](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000044)）
 
 **前置节点**
 
-- `00.03 编程与计算机科学`（KA-N-000011）：数组形状与广播。
-- `00.15 数值计算`（KA-N-000023）：浮点溢出与稳定性。
+- `00.03 编程与计算机科学`（[KA-N-000011](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000011)）：数组形状与广播。
+- `00.15 数值计算`（[KA-N-000023](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000023)）：浮点溢出与稳定性。
 
 **本篇涉及的节点**
 
 | 节点 | 编号 | 在本文中对应什么 |
 |---|---|---|
-| 01.2.02 Transformer 与基础模型 | KA-N-000044 | 多头注意力与因果掩码 |
-| 00.15 数值计算 | KA-N-000023 | 减最大值与上溢/NaN |
-| 00.03 编程与计算机科学 | KA-N-000011 | reshape/transpose 与广播 |
-| 02.2.03 算子工程 | KA-N-000077 | 从 NumPy 到融合算子 |
+| 01.2.02 Transformer 与基础模型 | [KA-N-000044](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000044) | 多头注意力与因果掩码 |
+| 00.15 数值计算 | [KA-N-000023](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000023) | 减最大值与上溢/NaN |
+| 00.03 编程与计算机科学 | [KA-N-000011](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000011) | reshape/transpose 与广播 |
+| 02.2.03 算子工程 | [KA-N-000077](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000077) | 从 NumPy 到融合算子 |
 
 **相邻节点**
 
-- `01.2.01 生成式 AI 基础`（KA-N-000043）：Attention 所在模型的整体。
-- `02.2.13 大模型推理优化`（KA-N-000087）：这一套计算在推理里怎么加速。
+- `01.2.01 生成式 AI 基础`（[KA-N-000043](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000043)）：Attention 所在模型的整体。
+- `02.2.13 大模型推理优化`（[KA-N-000087](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000087)）：这一套计算在推理里怎么加速。
 
 **相关题**
 
-- `COD-001` GQA + KV Cache：实际推理里的多头注意力变体。
-- `COD-010` Online Softmax 与 FlashAttention：同样是数值稳定 softmax 的思想。
-- `COD-009` RMSNorm + SwiGLU：Transformer 另一模块的手写。
+- [`COD-001`](<../COD/COD-001_支持 GQA、Causal Mask 与 KV Cache.md>) GQA + KV Cache：实际推理里的多头注意力变体。
+- [`COD-010`](<../COD/COD-010_Online Softmax 与分块 FlashAttention 核心前向循环.md>) Online Softmax 与 FlashAttention：同样是数值稳定 softmax 的思想。
+- [`COD-009`](<../COD/COD-009_纯 PyTorch 实现 RMSNorm + SwiGLU FFN 及其反向传播.md>) RMSNorm + SwiGLU：Transformer 另一模块的手写。

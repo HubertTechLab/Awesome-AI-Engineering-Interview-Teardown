@@ -363,34 +363,34 @@ def rollback_and_replan(blackboard, bad_step, bad_claim, evidence):
 
 **所属位置**
 
-- Track：`01.1 AI 应用与 Agent 系统工程`（KA-N-000003）
-- Module：`01.1.05 Agent 工作流与编排`（KA-N-000028）
+- Track：`01.1 AI 应用与 Agent 系统工程`（[KA-N-000003](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000003)）
+- Module：`01.1.05 Agent 工作流与编排`（[KA-N-000028](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000028)）
 
 **前置节点**（读这篇之前应先有）
 
-- `01.1.03 Agent 架构`（KA-N-000026）：ReAct 循环的基本形态与边界。
-- `01.1.05 Agent 工作流与编排`（KA-N-000028）：DAG 计划与并行派发。
-- `01.1.07 RAG 与知识系统`（KA-N-000030）：证据从哪来、如何溯源。
+- `01.1.03 Agent 架构`（[KA-N-000026](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000026)）：ReAct 循环的基本形态与边界。
+- `01.1.05 Agent 工作流与编排`（[KA-N-000028](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000028)）：DAG 计划与并行派发。
+- `01.1.07 RAG 与知识系统`（[KA-N-000030](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000030)）：证据从哪来、如何溯源。
 
 **本篇涉及的节点**
 
 | 节点 | 编号 | 在本文中对应什么 |
 |---|---|---|
-| 01.1.05 Agent 工作流与编排 | KA-N-000028 | 融合架构、滚动规划与触发式重规划 |
-| 01.1.08 上下文工程 | KA-N-000031 | 版本化黑板与上下文一致性 |
-| 01.1.14 AI 应用评测 | KA-N-000037 | 证据门禁、信息增益与 Verifier 误判率 |
-| 01.1.15 Agent 可观测性与可靠性 | KA-N-000038 | 逐节点证据链、回滚审计与失败归因 |
-| 01.1.12 长时运行与有状态 Agent | KA-N-000035 | 里程碑级挂起与断点续跑 |
+| 01.1.05 Agent 工作流与编排 | [KA-N-000028](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000028) | 融合架构、滚动规划与触发式重规划 |
+| 01.1.08 上下文工程 | [KA-N-000031](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000031) | 版本化黑板与上下文一致性 |
+| 01.1.14 AI 应用评测 | [KA-N-000037](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000037) | 证据门禁、信息增益与 Verifier 误判率 |
+| 01.1.15 Agent 可观测性与可靠性 | [KA-N-000038](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000038) | 逐节点证据链、回滚审计与失败归因 |
+| 01.1.12 长时运行与有状态 Agent | [KA-N-000035](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000035) | 里程碑级挂起与断点续跑 |
 
 **相邻节点**（读完可以接着看）
 
-- `01.1.15 Agent 可观测性与可靠性`（KA-N-000038）：证据门禁的拒绝记录，本质是一类可观测信号。
-- `01.1.06 多 Agent 系统`（KA-N-000029）：多层 Supervisor 与 Worker 的组织形式。
+- `01.1.15 Agent 可观测性与可靠性`（[KA-N-000038](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000038)）：证据门禁的拒绝记录，本质是一类可观测信号。
+- `01.1.06 多 Agent 系统`（[KA-N-000029](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000029)）：多层 Supervisor 与 Worker 的组织形式。
 
 **相关题**
 
-- `AGT-012` 可观测性与根因定位——出了问题怎么追到是哪一步引入的。
-- `AGT-003` Multi-Agent 是否过度设计——分层规划与拆 Agent 的边界。
-- `RAG-005` 长文档的上下文丢失——单点检索质量是链式幻觉的第一推动力。
-- `EVL-003` 幻觉率的口径——链式传播会让“每步都对”与“整体错”同时成立。
-- `AGT-016` 上下文腐化治理——错误进入上下文之后如何止损，是同一类问题。
+- [`AGT-012`](<../AGT/AGT-012_Agent 线上可观测性与多步故障根因定位.md>) 可观测性与根因定位——出了问题怎么追到是哪一步引入的。
+- [`AGT-003`](<../AGT/AGT-003_你的 Multi-Agent 是不是过度设计？.md>) Multi-Agent 是否过度设计——分层规划与拆 Agent 的边界。
+- [`RAG-005`](<../RAG/RAG-005_长文档 RAG 的上下文丢失破局.md>) 长文档的上下文丢失——单点检索质量是链式幻觉的第一推动力。
+- [`EVL-003`](<../EVL/EVL-003_幻觉率从 15% 降到 3% 是怎么算的？如何区分过时与幻觉？.md>) 幻觉率的口径——链式传播会让“每步都对”与“整体错”同时成立。
+- [`AGT-016`](<../AGT/AGT-016_企业级协同 Agent 的跨源权限穿透与注意力腐化 治理.md>) 上下文腐化治理——错误进入上下文之后如何止损，是同一类问题。

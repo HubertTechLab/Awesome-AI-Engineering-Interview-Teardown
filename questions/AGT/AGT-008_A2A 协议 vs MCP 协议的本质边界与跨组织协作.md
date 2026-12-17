@@ -367,34 +367,34 @@ sequenceDiagram
 
 **所属位置**
 
-- Track：`01.1 AI 应用与 Agent 系统工程`（KA-N-000003）
-- Module：`01.1.11 Agent 协议与互操作`（KA-N-000034）
+- Track：`01.1 AI 应用与 Agent 系统工程`（[KA-N-000003](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000003)）
+- Module：`01.1.11 Agent 协议与互操作`（[KA-N-000034](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000034)）
 
 **前置节点**（读这篇之前应先有）
 
-- `01.1.04 工具使用与函数调用`（KA-N-000027）：工具调用的语义与边界。
-- `01.1.06 多 Agent 系统`（KA-N-000029）：Agent 之间的职责划分。
-- `01.1.16 AI 安全与防护`（KA-N-000039）：零信任与注入防护的基本原则。
+- `01.1.04 工具使用与函数调用`（[KA-N-000027](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000027)）：工具调用的语义与边界。
+- `01.1.06 多 Agent 系统`（[KA-N-000029](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000029)）：Agent 之间的职责划分。
+- `01.1.16 AI 安全与防护`（[KA-N-000039](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000039)）：零信任与注入防护的基本原则。
 
 **本篇涉及的节点**
 
 | 节点 | 编号 | 在本文中对应什么 |
 |---|---|---|
-| 01.1.11 Agent 协议与互操作 | KA-N-000034 | MCP 与 A2A 的分工与链路 |
-| 01.1.05 Agent 工作流与编排 | KA-N-000028 | 任务委托与 deadline 预算 |
-| 01.1.15 Agent 可观测性与可靠性 | KA-N-000038 | 回调丢失、状态对账与循环检测 |
-| 01.1.17 AI 应用后端 | KA-N-000040 | Webhook 接收、幂等与重放 |
-| 01.1.16 AI 安全与防护 | KA-N-000039 | 最小上下文、令牌化与清洗网关 |
+| 01.1.11 Agent 协议与互操作 | [KA-N-000034](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000034) | MCP 与 A2A 的分工与链路 |
+| 01.1.05 Agent 工作流与编排 | [KA-N-000028](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000028) | 任务委托与 deadline 预算 |
+| 01.1.15 Agent 可观测性与可靠性 | [KA-N-000038](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000038) | 回调丢失、状态对账与循环检测 |
+| 01.1.17 AI 应用后端 | [KA-N-000040](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000040) | Webhook 接收、幂等与重放 |
+| 01.1.16 AI 安全与防护 | [KA-N-000039](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000039) | 最小上下文、令牌化与清洗网关 |
 
 **相邻节点**（读完可以接着看）
 
-- `01.1.12 长时运行与有状态 Agent`（KA-N-000035）：任务跨越分钟到小时时的状态持久化。
-- `01.1.13 人机交互与协同`（KA-N-000036）：`input-required` 转成用户可回答的问题。
+- `01.1.12 长时运行与有状态 Agent`（[KA-N-000035](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000035)）：任务跨越分钟到小时时的状态持久化。
+- `01.1.13 人机交互与协同`（[KA-N-000036](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000036)）：`input-required` 转成用户可回答的问题。
 
 **相关题**
 
-- `AGT-005` MCP 底层通信机制——MCP 那一半的完整细节。
-- `AGT-007` Agent Harness 可靠性闭环——委派出去的任务，回执怎么核对。
-- `AGT-003` Multi-Agent 是否过度设计——先问该不该拆，再问怎么连。
-- `AGT-016` 跨源权限穿透与上下文腐化——外部产出进上下文前的清洗，是同一道关。
-- `AGT-006` 带 ACL 的企业级知识库——最小上下文原则在数据侧的对应物。
+- [`AGT-005`](<../AGT/AGT-005_MCP 底层通信机制与多 Agent 并发改同一文件的冲突治理.md>) MCP 底层通信机制——MCP 那一半的完整细节。
+- [`AGT-007`](<../AGT/AGT-007_Agent Harness 可靠性闭环.md>) Agent Harness 可靠性闭环——委派出去的任务，回执怎么核对。
+- [`AGT-003`](<../AGT/AGT-003_你的 Multi-Agent 是不是过度设计？.md>) Multi-Agent 是否过度设计——先问该不该拆，再问怎么连。
+- [`AGT-016`](<../AGT/AGT-016_企业级协同 Agent 的跨源权限穿透与注意力腐化 治理.md>) 跨源权限穿透与上下文腐化——外部产出进上下文前的清洗，是同一道关。
+- [`AGT-006`](<../AGT/AGT-006_带权限控制的企业级多源知识库 Agent 系统设计.md>) 带 ACL 的企业级知识库——最小上下文原则在数据侧的对应物。

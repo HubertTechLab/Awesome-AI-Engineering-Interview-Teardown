@@ -278,21 +278,21 @@ C = h\cdot c\cdot P + (1-h)\cdot P + q
 
 ### 九、知识索引
 
-**所属位置**：Track `Agent 与应用`；Module `01.1.07 RAG 与知识系统`（KA-N-000030）/ `01.1.08 上下文工程`（KA-N-000031）。
+**所属位置**：Track `Agent 与应用`；Module `01.1.07 RAG 与知识系统`（[KA-N-000030](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000030)）/ `01.1.08 上下文工程`（[KA-N-000031](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000031)）。
 
-**前置节点**：`01.1.17 AI 应用后端`（KA-N-000040）；`02.2.13 推理优化`（KA-N-000087，KV/Prefix Cache）。
+**前置节点**：`01.1.17 AI 应用后端`（[KA-N-000040](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000040)）；`02.2.13 推理优化`（[KA-N-000087](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000087)，KV/Prefix Cache）。
 
 **本篇涉及的节点**
 
 | 节点 | 编号 | 在本文中对应什么 |
 |---|---|---|
-| 01.1.07 RAG 与知识系统 | KA-N-000030 | Agentic RAG、检索与重排 |
-| 01.1.08 上下文工程 | KA-N-000031 | 长上下文、Context Rot、信噪比 |
-| 01.1.17 AI 应用后端 | KA-N-000040 | ACL、增量索引、审计 |
-| 02.2.13 推理优化 | KA-N-000087 | Prefix Caching、KV Cache |
+| 01.1.07 RAG 与知识系统 | [KA-N-000030](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000030) | Agentic RAG、检索与重排 |
+| 01.1.08 上下文工程 | [KA-N-000031](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000031) | 长上下文、Context Rot、信噪比 |
+| 01.1.17 AI 应用后端 | [KA-N-000040](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000040) | ACL、增量索引、审计 |
+| 02.2.13 推理优化 | [KA-N-000087](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000087) | Prefix Caching、KV Cache |
 
 **相邻节点**：`AGT-004` RAG 召回率与重排；`SYS-006` 显存与 PagedAttention；`EVL-001` RAG/Agent 评测。
 
-**相关题**：`AGT-004`、`AGT-005`、`SYS-006`。
+**相关题**：[`AGT-004`](<../AGT/AGT-004_对话中途切换底层大模型 & 流式输出断线重连设计.md>)、[`AGT-005`](<../AGT/AGT-005_MCP 底层通信机制与多 Agent 并发改同一文件的冲突治理.md>)、[`SYS-006`](<../SYS/SYS-006_支持流式输出 + 多分支对话树 的全球对话系统设计.md>)。
 
 **参考资料**：Liu et al., “Lost in the Middle: How Language Models Use Long Contexts”（2023）；Hsieh et al., “RULER: What's the Real Context Size of Your Long-Context Language Models?”（2024）；vLLM PagedAttention 与 Automatic Prefix Caching 文档；Anthropic “Contextual Retrieval”（2024）；“Agentic RAG” 相关综述（2025）。

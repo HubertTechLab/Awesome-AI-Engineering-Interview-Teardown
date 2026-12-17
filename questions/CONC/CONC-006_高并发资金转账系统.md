@@ -404,18 +404,18 @@ except Exception:
 
 ### 九、知识索引
 
-**所属位置**：Track `手撕·并发与失败路径`；Module `01.1.17 AI 应用后端`（KA-N-000040）。
+**所属位置**：Track `手撕·并发与失败路径`；Module `01.1.17 AI 应用后端`（[KA-N-000040](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000040)）。
 
-**前置节点**：`00.08 系统与计算`（KA-N-000016）；`00.03 编程与计算机科学`（KA-N-000011）。
+**前置节点**：`00.08 系统与计算`（[KA-N-000016](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000016)）；`00.03 编程与计算机科学`（[KA-N-000011](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000011)）。
 
 **本篇涉及的节点**
 
 | 节点 | 编号 | 在本文中对应什么 |
 |---|---|---|
-| 01.1.17 AI 应用后端 | KA-N-000040 | 事务、幂等与一致性 |
-| 00.08 系统与计算 | KA-N-000016 | 死锁与并发控制 |
-| 00.03 编程与计算机科学 | KA-N-000011 | 锁、原子性 |
+| 01.1.17 AI 应用后端 | [KA-N-000040](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000040) | 事务、幂等与一致性 |
+| 00.08 系统与计算 | [KA-N-000016](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000016) | 死锁与并发控制 |
+| 00.03 编程与计算机科学 | [KA-N-000011](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000011) | 锁、原子性 |
 
-**相邻节点**：`01.1.05 工作流与编排`（KA-N-000028）；`01.1.15 Agent 可观测性与可靠性`（KA-N-000038）。
+**相邻节点**：`01.1.05 工作流与编排`（[KA-N-000028](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000028)）；`01.1.15 Agent 可观测性与可靠性`（[KA-N-000038](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000038)）。
 
 **相关题**：`CONC-001` DAG 执行器的熔断与跳过；`CONC-003` KeyedExecutor 按 key 串行；`CONC-008` 优雅停机中 in-flight 的处理。

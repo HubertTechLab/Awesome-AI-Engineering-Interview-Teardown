@@ -421,18 +421,18 @@ def crawl(self, start_url):
 
 ### 九、知识索引
 
-**所属位置**：Track `手撕·并发与失败路径`；Module `00.03 编程与计算机科学`（KA-N-000011）。
+**所属位置**：Track `手撕·并发与失败路径`；Module `00.03 编程与计算机科学`（[KA-N-000011](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000011)）。
 
-**前置节点**：`00.08 系统与计算`（KA-N-000016）；`01.1.17 AI 应用后端`（KA-N-000040）。
+**前置节点**：`00.08 系统与计算`（[KA-N-000016](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000016)）；`01.1.17 AI 应用后端`（[KA-N-000040](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000040)）。
 
 **本篇涉及的节点**
 
 | 节点 | 编号 | 在本文中对应什么 |
 |---|---|---|
-| 00.03 编程与计算机科学 | KA-N-000011 | 线程、队列、锁 |
-| 00.08 系统与计算 | KA-N-000016 | 并发模型与调度 |
-| 01.1.17 AI 应用后端 | KA-N-000040 | 爬虫服务与限流 |
+| 00.03 编程与计算机科学 | [KA-N-000011](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000011) | 线程、队列、锁 |
+| 00.08 系统与计算 | [KA-N-000016](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000016) | 并发模型与调度 |
+| 01.1.17 AI 应用后端 | [KA-N-000040](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000040) | 爬虫服务与限流 |
 
-**相邻节点**：`01.1.15 Agent 可观测性与可靠性`（KA-N-000038）；`01.1.06 多 Agent 系统`（KA-N-000029）。
+**相邻节点**：`01.1.15 Agent 可观测性与可靠性`（[KA-N-000038](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000038)）；`01.1.06 多 Agent 系统`（[KA-N-000029](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000029)）。
 
 **相关题**：`CONC-001` 异步 DAG 执行器；`CONC-003` KeyedExecutor；`CONC-008` 异步调度器优雅停机。

@@ -304,31 +304,31 @@ def system0_step(state, target, cond):
 
 **所属位置**
 
-- Track：`03.1 具身智能、机器人与自动驾驶`（KA-N-000007）
-- Module：`03.1.17 实时机器人系统`（KA-N-000110）
+- Track：`03.1 具身智能、机器人与自动驾驶`（[KA-N-000007](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000007)）
+- Module：`03.1.17 实时机器人系统`（[KA-N-000110](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000110)）
 
 **前置节点**
 
-- `03.1.10 视觉语言动作模型`（KA-N-000103）：System 1 的策略形态。
-- `03.1.07 机器人控制`（KA-N-000100）：System 0 的 WBC 与力矩控制。
+- `03.1.10 视觉语言动作模型`（[KA-N-000103](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000103)）：System 1 的策略形态。
+- `03.1.07 机器人控制`（[KA-N-000100](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000100)）：System 0 的 WBC 与力矩控制。
 
 **本篇涉及的节点**
 
 | 节点 | 编号 | 在本文中对应什么 |
 |---|---|---|
-| 03.1.17 实时机器人系统 | KA-N-000110 | 三层频率与硬实时约束 |
-| 03.1.10 视觉语言动作模型 | KA-N-000103 | System 1 动作块与条件注入 |
-| 03.1.12 机器人学习 | KA-N-000105 | Diffusion / Flow Matching 策略 |
-| 03.1.07 机器人控制 | KA-N-000100 | System 0 的 WBC 与 PD 增益 |
+| 03.1.17 实时机器人系统 | [KA-N-000110](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000110) | 三层频率与硬实时约束 |
+| 03.1.10 视觉语言动作模型 | [KA-N-000103](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000103) | System 1 动作块与条件注入 |
+| 03.1.12 机器人学习 | [KA-N-000105](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000105) | Diffusion / Flow Matching 策略 |
+| 03.1.07 机器人控制 | [KA-N-000100](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000100) | System 0 的 WBC 与 PD 增益 |
 
 **相邻节点**
 
-- `03.1.18 机器人安全与验证`（KA-N-000111）：反射接管与安全边界。
-- `01.1.03 Agent 架构`（KA-N-000026）：任务分解与编排的一般形态。
+- `03.1.18 机器人安全与验证`（[KA-N-000111](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000111)）：反射接管与安全边界。
+- `01.1.03 Agent 架构`（[KA-N-000026](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000026)）：任务分解与编排的一般形态。
 
 **相关题**
 
-- `EMB-004` VLA 与 Tool Calling 差异：为什么需要分层与频率。
-- `EMB-001` Action Chunking 与快慢系统：System 1 内部的时间尺度。
-- `EMB-008` CBF 安全围栏：底层安全滤波的实现。
-- `EMB-012` 全身控制与 RL：System 0 的具体算法。
+- [`EMB-004`](<../EMB/EMB-004_VLA 模型与LLM + Tool Calling的三大物理本质差异.md>) VLA 与 Tool Calling 差异：为什么需要分层与频率。
+- [`EMB-001`](<../EMB/EMB-001_VLA 模型中的 Action Chunking 与快慢系统架构权衡.md>) Action Chunking 与快慢系统：System 1 内部的时间尺度。
+- [`EMB-008`](<../EMB/EMB-008_端到端学习策略与传统控制的安全围栏与无扰动切换.md>) CBF 安全围栏：底层安全滤波的实现。
+- [`EMB-012`](<../EMB/EMB-012_双足 人形机器人全身运动控制与强化学习融合的物理一致性.md>) 全身控制与 RL：System 0 的具体算法。

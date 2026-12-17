@@ -364,34 +364,34 @@ def verify_citations(answer, recalled_ids):
 
 **所属位置**
 
-- Track：`01.1 AI 应用与 Agent 系统工程`（KA-N-000003）
-- Module：`01.1.16 AI 安全与防护`（KA-N-000039）
+- Track：`01.1 AI 应用与 Agent 系统工程`（[KA-N-000003](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000003)）
+- Module：`01.1.16 AI 安全与防护`（[KA-N-000039](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000039)）
 
 **前置节点**（读这篇之前应先有）
 
-- `01.1.07 RAG 与知识系统`（KA-N-000030）：召回、重排、生成这条链路。
-- `00.12 数据库与数据系统`（KA-N-000020）：元数据过滤与索引写入成本。
-- `01.1.17 AI 应用后端`（KA-N-000040）：鉴权网关与请求构造。
+- `01.1.07 RAG 与知识系统`（[KA-N-000030](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000030)）：召回、重排、生成这条链路。
+- `00.12 数据库与数据系统`（[KA-N-000020](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000020)）：元数据过滤与索引写入成本。
+- `01.1.17 AI 应用后端`（[KA-N-000040](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000040)）：鉴权网关与请求构造。
 
 **本篇涉及的节点**
 
 | 节点 | 编号 | 在本文中对应什么 |
 |---|---|---|
-| 01.1.16 AI 安全与防护 | KA-N-000039 | 权限下沉、间接注入与工具白名单 |
-| 01.1.07 RAG 与知识系统 | KA-N-000030 | pre-filter 在检索链路中的位置 |
-| 02.2.11 AI 存储与数据系统 | KA-N-000085 | ACL 元数据与切片的存储形态 |
-| 01.1.14 AI 应用评测 | KA-N-000037 | 越权审计与红队测试怎么设计 |
-| 01.1.15 Agent 可观测性与可靠性 | KA-N-000038 | 引用审计与访问日志 |
+| 01.1.16 AI 安全与防护 | [KA-N-000039](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000039) | 权限下沉、间接注入与工具白名单 |
+| 01.1.07 RAG 与知识系统 | [KA-N-000030](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000030) | pre-filter 在检索链路中的位置 |
+| 02.2.11 AI 存储与数据系统 | [KA-N-000085](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000085) | ACL 元数据与切片的存储形态 |
+| 01.1.14 AI 应用评测 | [KA-N-000037](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000037) | 越权审计与红队测试怎么设计 |
+| 01.1.15 Agent 可观测性与可靠性 | [KA-N-000038](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000038) | 引用审计与访问日志 |
 
 **相邻节点**（读完可以接着看）
 
-- `01.1.09 Agent 记忆系统`（KA-N-000032）：记忆同样需要按主体隔离。
-- `01.1.06 多 Agent 系统`（KA-N-000029）：多个 Agent 共享知识库时的权限边界。
+- `01.1.09 Agent 记忆系统`（[KA-N-000032](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000032)）：记忆同样需要按主体隔离。
+- `01.1.06 多 Agent 系统`（[KA-N-000029](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000029)）：多个 Agent 共享知识库时的权限边界。
 
 **相关题**
 
-- `AGT-016` 企业级协同 Agent 的跨源权限穿透与上下文腐化——本题在多 Agent 协同场景下的延伸。
-- `RAG-004` 语义缓存的假阳性串答——缓存 key 不带租户就会变成越权通道。
-- `AGT-005` MCP 与并发冲突治理——工具侧的白名单与参数校验，是本题最后一步的落地形态。
-- `EVL-003` 幻觉率的口径与归因——引用校验能把“编来源”从幻觉里分出来。
-- `RAG-002` 异构图文文档与主动反问——多源接入的解析侧难点，与 ACL 抽取发生在同一条流水线上。
+- [`AGT-016`](<../AGT/AGT-016_企业级协同 Agent 的跨源权限穿透与注意力腐化 治理.md>) 企业级协同 Agent 的跨源权限穿透与上下文腐化——本题在多 Agent 协同场景下的延伸。
+- [`RAG-004`](<../RAG/RAG-004_百万 QPS 级 Semantic Cache 的假阳性串答与隔离架构.md>) 语义缓存的假阳性串答——缓存 key 不带租户就会变成越权通道。
+- [`AGT-005`](<../AGT/AGT-005_MCP 底层通信机制与多 Agent 并发改同一文件的冲突治理.md>) MCP 与并发冲突治理——工具侧的白名单与参数校验，是本题最后一步的落地形态。
+- [`EVL-003`](<../EVL/EVL-003_幻觉率从 15% 降到 3% 是怎么算的？如何区分过时与幻觉？.md>) 幻觉率的口径与归因——引用校验能把“编来源”从幻觉里分出来。
+- [`RAG-002`](<../RAG/RAG-002_异构图文文档 RAG 解析与不确定时主动反问机制.md>) 异构图文文档与主动反问——多源接入的解析侧难点，与 ACL 抽取发生在同一条流水线上。

@@ -351,32 +351,32 @@ loss = F.mse_loss(z_hat, z_teacher.detach())      # 不改 teacher 的编码器
 
 **所属位置**
 
-- Track：`03.1 具身智能、机器人与自动驾驶`（KA-N-000007）
-- Module：`03.1.14 仿真与 Sim-to-Real`（KA-N-000107）
+- Track：`03.1 具身智能、机器人与自动驾驶`（[KA-N-000007](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000007)）
+- Module：`03.1.14 仿真与 Sim-to-Real`（[KA-N-000107](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000107)）
 
 **前置节点**（读这篇之前应先有）
 
-- `03.1.07 机器人控制`（KA-N-000100）：闭环、相位裕度与振荡。
-- `03.1.12 机器人学习`（KA-N-000105）：PPO 与策略训练。
-- `00.11 控制理论与动态系统`（KA-N-000019）：延迟对稳定性的影响。
+- `03.1.07 机器人控制`（[KA-N-000100](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000100)）：闭环、相位裕度与振荡。
+- `03.1.12 机器人学习`（[KA-N-000105](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000105)）：PPO 与策略训练。
+- `00.11 控制理论与动态系统`（[KA-N-000019](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000019)）：延迟对稳定性的影响。
 
 **本篇涉及的节点**
 
 | 节点 | 编号 | 在本文中对应什么 |
 |---|---|---|
-| 03.1.14 仿真与 Sim-to-Real | KA-N-000107 | 执行器与延迟建模、域随机化 |
-| 03.1.12 机器人学习 | KA-N-000105 | Teacher-Student 蒸馏与 DAgger |
-| 03.1.07 机器人控制 | KA-N-000100 | 高频振荡与相位滞后 |
-| 03.1.02 机器人硬件与系统 | KA-N-000095 | 齿隙、静摩擦、电流环与总线延迟 |
+| 03.1.14 仿真与 Sim-to-Real | [KA-N-000107](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000107) | 执行器与延迟建模、域随机化 |
+| 03.1.12 机器人学习 | [KA-N-000105](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000105) | Teacher-Student 蒸馏与 DAgger |
+| 03.1.07 机器人控制 | [KA-N-000100](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000100) | 高频振荡与相位滞后 |
+| 03.1.02 机器人硬件与系统 | [KA-N-000095](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000095) | 齿隙、静摩擦、电流环与总线延迟 |
 
 **相邻节点**（读完可以接着看）
 
-- `03.1.05 定位与建图`（KA-N-000098）：IMU 漂移与状态估计。
-- `03.1.11 机器人基础模型`（KA-N-000104）：跨本体迁移的另一种适应。
+- `03.1.05 定位与建图`（[KA-N-000098](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000098)）：IMU 漂移与状态估计。
+- `03.1.11 机器人基础模型`（[KA-N-000104](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000104)）：跨本体迁移的另一种适应。
 
 **相关题**
 
-- `EMB-006` 仿真稳定但硬件振荡——同一现象的机电第一性原理排查。
-- `EMB-002` 模仿学习的误差累积——另一类“训练与部署不一致”。
-- `EMB-008` 学习策略与传统控制的安全围栏——真机部署时的兜底。
-- `EMB-001` 快慢系统与早停——同样依赖“力/触觉异常”的硬信号。
+- [`EMB-006`](<../EMB/EMB-006_仿真稳定但硬件剧烈振荡的机电控制第一性原理排查.md>) 仿真稳定但硬件振荡——同一现象的机电第一性原理排查。
+- [`EMB-002`](<../EMB/EMB-002_模仿学习的多模态动作平均陷阱与误差累积破局.md>) 模仿学习的误差累积——另一类“训练与部署不一致”。
+- [`EMB-008`](<../EMB/EMB-008_端到端学习策略与传统控制的安全围栏与无扰动切换.md>) 学习策略与传统控制的安全围栏——真机部署时的兜底。
+- [`EMB-001`](<../EMB/EMB-001_VLA 模型中的 Action Chunking 与快慢系统架构权衡.md>) 快慢系统与早停——同样依赖“力/触觉异常”的硬信号。

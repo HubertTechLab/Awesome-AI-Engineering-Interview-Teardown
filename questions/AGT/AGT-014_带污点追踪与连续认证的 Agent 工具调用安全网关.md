@@ -449,33 +449,33 @@ class Gateway:
 
 **所属位置**
 
-- Track：`01.1 AI 应用与 Agent 系统工程`（KA-N-000003）
-- Module：`01.1.16 AI 安全与防护`（KA-N-000039）
+- Track：`01.1 AI 应用与 Agent 系统工程`（[KA-N-000003](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000003)）
+- Module：`01.1.16 AI 安全与防护`（[KA-N-000039](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000039)）
 
 **前置节点**（读这篇之前应先有）
 
-- `01.1.04 工具使用与函数调用`（KA-N-000027）：工具调用的参数与执行入口。
-- `01.1.10 Agent 运行时与执行`（KA-N-000033）：执行前的校验点在哪。
-- `01.1.16 AI 安全与防护`（KA-N-000039）：注入与最小权限的基本概念。
+- `01.1.04 工具使用与函数调用`（[KA-N-000027](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000027)）：工具调用的参数与执行入口。
+- `01.1.10 Agent 运行时与执行`（[KA-N-000033](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000033)）：执行前的校验点在哪。
+- `01.1.16 AI 安全与防护`（[KA-N-000039](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000039)）：注入与最小权限的基本概念。
 
 **本篇涉及的节点**
 
 | 节点 | 编号 | 在本文中对应什么 |
 |---|---|---|
-| 01.1.16 AI 安全与防护 | KA-N-000039 | 污点追踪、连续认证与防重放 |
-| 01.1.10 Agent 运行时与执行 | KA-N-000033 | 网关作为执行前的拦截点 |
-| 01.1.13 人机交互与协同 | KA-N-000036 | 步升认证的确认交互与信息展示 |
-| 01.1.15 Agent 可观测性与可靠性 | KA-N-000038 | 污点来源与拦截日志的可追溯性 |
+| 01.1.16 AI 安全与防护 | [KA-N-000039](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000039) | 污点追踪、连续认证与防重放 |
+| 01.1.10 Agent 运行时与执行 | [KA-N-000033](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000033) | 网关作为执行前的拦截点 |
+| 01.1.13 人机交互与协同 | [KA-N-000036](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000036) | 步升认证的确认交互与信息展示 |
+| 01.1.15 Agent 可观测性与可靠性 | [KA-N-000038](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000038) | 污点来源与拦截日志的可追溯性 |
 
 **相邻节点**（读完可以接着看）
 
-- `01.1.11 Agent 协议与互操作`（KA-N-000034）：工具调用的协议层，网关就挂在协议与执行之间。
-- `01.1.06 多 Agent 系统`（KA-N-000029）：污点跨 Agent 传递的问题。
+- `01.1.11 Agent 协议与互操作`（[KA-N-000034](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000034)）：工具调用的协议层，网关就挂在协议与执行之间。
+- `01.1.06 多 Agent 系统`（[KA-N-000029](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000029)）：污点跨 Agent 传递的问题。
 
 **相关题**
 
-- `AGT-006` 带 ACL 的企业级知识库——权限在检索侧拦截，与本题在执行侧拦截互为对应。
-- `AGT-016` 跨源权限穿透与上下文腐化——多源协同里污点怎么传播。
-- `AGT-007` Harness 可靠性闭环——高危操作的确认与回执核对，同一类“人在闸口”设计。
+- [`AGT-006`](<../AGT/AGT-006_带权限控制的企业级多源知识库 Agent 系统设计.md>) 带 ACL 的企业级知识库——权限在检索侧拦截，与本题在执行侧拦截互为对应。
+- [`AGT-016`](<../AGT/AGT-016_企业级协同 Agent 的跨源权限穿透与注意力腐化 治理.md>) 跨源权限穿透与上下文腐化——多源协同里污点怎么传播。
+- [`AGT-007`](<../AGT/AGT-007_Agent Harness 可靠性闭环.md>) Harness 可靠性闭环——高危操作的确认与回执核对，同一类“人在闸口”设计。
 - `CONC-001` 并发限流、熔断与 DAG 编排的 Tool Executor——拦截点所在的那层执行器。
-- `EVL-001` 推理链忠实性——污点要防的是“模型的行动理由不是用户给的”，与 CoT 是否忠实是同一种追问。
+- [`EVL-001`](<../EVL/EVL-001_如何检测推理模型的 CoT 是否忠实？.md>) 推理链忠实性——污点要防的是“模型的行动理由不是用户给的”，与 CoT 是否忠实是同一种追问。

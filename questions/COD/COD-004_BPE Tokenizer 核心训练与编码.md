@@ -387,28 +387,28 @@ while True:
 **所属位置**
 
 - Track：`手撕·算法与实现`
-- Module：`02.1.02 分词与词表`（KA-N-000060）
+- Module：`02.1.02 分词与词表`（[KA-N-000060](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000060)）
 
 **前置节点**
 
-- `00.03 编程与计算机科学`（KA-N-000011）：哈希表与字符串处理。
-- `00.06 数据工程基础`（KA-N-000014）：文本预处理。
+- `00.03 编程与计算机科学`（[KA-N-000011](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000011)）：哈希表与字符串处理。
+- `00.06 数据工程基础`（[KA-N-000014](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000014)）：文本预处理。
 
 **本篇涉及的节点**
 
 | 节点 | 编号 | 在本文中对应什么 |
 |---|---|---|
-| 02.1.02 分词与词表 | KA-N-000060 | BPE 训练与编码、pre-tokenization |
-| 00.03 编程与计算机科学 | KA-N-000011 | 贪心、哈希与确定性 |
-| 01.2.03 文本生成 | KA-N-000045 | 分词对生成模型的影响 |
+| 02.1.02 分词与词表 | [KA-N-000060](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000060) | BPE 训练与编码、pre-tokenization |
+| 00.03 编程与计算机科学 | [KA-N-000011](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000011) | 贪心、哈希与确定性 |
+| 01.2.03 文本生成 | [KA-N-000045](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000045) | 分词对生成模型的影响 |
 
 **相邻节点**
 
-- `02.1.04 训练数据工程`（KA-N-000062）：语料与词表的规模权衡。
-- `01.2.02 Transformer 与基础模型`（KA-N-000044）：token id 之后进入模型的路径。
+- `02.1.04 训练数据工程`（[KA-N-000062](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000062)）：语料与词表的规模权衡。
+- `01.2.02 Transformer 与基础模型`（[KA-N-000044](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000044)）：token id 之后进入模型的路径。
 
 **相关题**
 
-- `COD-003` 纯 NumPy Attention：同一类“把张量细节做对”的手撕。
+- [`COD-003`](<../COD/COD-003_纯 NumPy 实现 Multi-Head Self-Attention.md>) 纯 NumPy Attention：同一类“把张量细节做对”的手撕。
 - `PFT` 组 tokenizer 相关讨论：词表大小与性能的权衡。
 - `INF` 组 tokenizer 加速：工业实现如何快。

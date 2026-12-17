@@ -350,18 +350,18 @@ finally:
 
 ### 九、知识索引
 
-**所属位置**：Track `手撕·并发与失败路径`；Module `01.1.17 AI 应用后端`（KA-N-000040）。
+**所属位置**：Track `手撕·并发与失败路径`；Module `01.1.17 AI 应用后端`（[KA-N-000040](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000040)）。
 
-**前置节点**：`00.03 编程与计算机科学`（KA-N-000011）；`00.08 系统与计算`（KA-N-000016）。
+**前置节点**：`00.03 编程与计算机科学`（[KA-N-000011](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000011)）；`00.08 系统与计算`（[KA-N-000016](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000016)）。
 
 **本篇涉及的节点**
 
 | 节点 | 编号 | 在本文中对应什么 |
 |---|---|---|
-| 01.1.17 AI 应用后端 | KA-N-000040 | 并发执行器与内存管理 |
-| 01.1.10 Agent 运行时与执行 | KA-N-000033 | 会话状态更新 |
-| 00.03 编程与计算机科学 | KA-N-000011 | 锁、字典、原子性 |
+| 01.1.17 AI 应用后端 | [KA-N-000040](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000040) | 并发执行器与内存管理 |
+| 01.1.10 Agent 运行时与执行 | [KA-N-000033](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000033) | 会话状态更新 |
+| 00.03 编程与计算机科学 | [KA-N-000011](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000011) | 锁、字典、原子性 |
 
-**相邻节点**：`01.1.15 Agent 可观测性与可靠性`（KA-N-000038）。
+**相邻节点**：`01.1.15 Agent 可观测性与可靠性`（[KA-N-000038](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000038)）。
 
 **相关题**：`CONC-001` 异步 DAG 执行器；`CONC-008` 优雅停机；`CONC-009` 分布式缓存 + Singleflight。

@@ -372,34 +372,34 @@ def classify(old, new, used_fields):
 
 **所属位置**
 
-- Track：`01.1 AI 应用与 Agent 系统工程`（KA-N-000003）
-- Module：`01.1.18 AI 应用部署`（KA-N-000041）
+- Track：`01.1 AI 应用与 Agent 系统工程`（[KA-N-000003](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000003)）
+- Module：`01.1.18 AI 应用部署`（[KA-N-000041](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000041)）
 
 **前置节点**（读这篇之前应先有）
 
-- `01.1.11 Agent 协议与互操作`（KA-N-000034）：工具 Schema 与调用契约。
-- `01.1.08 上下文工程`（KA-N-000031）：Skill 作为按需加载的知识单元。
-- `01.1.14 AI 应用评测`（KA-N-000037）：回归测试集与质量度量。
+- `01.1.11 Agent 协议与互操作`（[KA-N-000034](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000034)）：工具 Schema 与调用契约。
+- `01.1.08 上下文工程`（[KA-N-000031](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000031)）：Skill 作为按需加载的知识单元。
+- `01.1.14 AI 应用评测`（[KA-N-000037](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000037)）：回归测试集与质量度量。
 
 **本篇涉及的节点**
 
 | 节点 | 编号 | 在本文中对应什么 |
 |---|---|---|
-| 01.1.18 AI 应用部署 | KA-N-000041 | 版本治理、灰度发布与回滚 |
-| 01.1.15 Agent 可观测性与可靠性 | KA-N-000038 | 漂移告警、违约等级与根因分类 |
-| 01.1.14 AI 应用评测 | KA-N-000037 | 沙盒回归集与契约失效拦截率 |
-| 01.1.04 工具使用与函数调用 | KA-N-000027 | 工具 Schema 漂移与运行时自纠 |
-| 01.1.16 AI 安全与防护 | KA-N-000039 | 不追 latest、凭证与拨测隔离 |
+| 01.1.18 AI 应用部署 | [KA-N-000041](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000041) | 版本治理、灰度发布与回滚 |
+| 01.1.15 Agent 可观测性与可靠性 | [KA-N-000038](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000038) | 漂移告警、违约等级与根因分类 |
+| 01.1.14 AI 应用评测 | [KA-N-000037](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000037) | 沙盒回归集与契约失效拦截率 |
+| 01.1.04 工具使用与函数调用 | [KA-N-000027](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000027) | 工具 Schema 漂移与运行时自纠 |
+| 01.1.16 AI 安全与防护 | [KA-N-000039](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000039) | 不追 latest、凭证与拨测隔离 |
 
 **相邻节点**（读完可以接着看）
 
-- `01.1.17 AI 应用后端`（KA-N-000040）：告警与自动化流水线的工程实现。
-- `01.1.10 Agent 运行时与执行`（KA-N-000033）：运行时报错后的降级与纠错。
+- `01.1.17 AI 应用后端`（[KA-N-000040](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000040)）：告警与自动化流水线的工程实现。
+- `01.1.10 Agent 运行时与执行`（[KA-N-000033](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000033)）：运行时报错后的降级与纠错。
 
 **相关题**
 
-- `AGT-010` Skills 与渐进式披露——Skill 的组织形式，是本题治理对象的上一环。
-- `AGT-012` 可观测性与根因定位——本地的固定排查流程，与上游治理互补。
-- `AGT-011` 代码执行沙箱——同样的“隔离 + 版本化 + 回滚”思路。
-- `AGT-005` MCP 与并发冲突——工具契约的可变性在另一种场景下的体现。
-- `AGT-016` 跨源权限穿透与上下文腐化——多源接入时的权限与数据新鲜度，都是“外部世界会变”的问题。
+- [`AGT-010`](<../AGT/AGT-010_Prompt、MCP、Skills 与 Subagent 的边界及渐进式披露设计.md>) Skills 与渐进式披露——Skill 的组织形式，是本题治理对象的上一环。
+- [`AGT-012`](<../AGT/AGT-012_Agent 线上可观测性与多步故障根因定位.md>) 可观测性与根因定位——本地的固定排查流程，与上游治理互补。
+- [`AGT-011`](<../AGT/AGT-011_代码执行类 Agent 的安全沙箱系统设计.md>) 代码执行沙箱——同样的“隔离 + 版本化 + 回滚”思路。
+- [`AGT-005`](<../AGT/AGT-005_MCP 底层通信机制与多 Agent 并发改同一文件的冲突治理.md>) MCP 与并发冲突——工具契约的可变性在另一种场景下的体现。
+- [`AGT-016`](<../AGT/AGT-016_企业级协同 Agent 的跨源权限穿透与注意力腐化 治理.md>) 跨源权限穿透与上下文腐化——多源接入时的权限与数据新鲜度，都是“外部世界会变”的问题。

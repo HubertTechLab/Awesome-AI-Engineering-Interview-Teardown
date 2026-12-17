@@ -291,21 +291,21 @@ Kafka 只记录一个 Offset 游标，不记录“哪些完成了”；并发乱
 
 ### 九、知识索引
 
-**所属位置**：Track `平台与系统`；Module `02.2.16 AI 基础设施可观测性`（KA-N-000090）/ `02.2.11 AI 存储与数据系统`（KA-N-000085）。
+**所属位置**：Track `平台与系统`；Module `02.2.16 AI 基础设施可观测性`（[KA-N-000090](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000090)）/ `02.2.11 AI 存储与数据系统`（[KA-N-000085](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000085)）。
 
-**前置节点**：`00.06 数据工程基础`（KA-N-000014）；`02.2.09 训练框架与运行时`（KA-N-000083）。
+**前置节点**：`00.06 数据工程基础`（[KA-N-000014](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000014)）；`02.2.09 训练框架与运行时`（[KA-N-000083](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000083)）。
 
 **本篇涉及的节点**
 
 | 节点 | 编号 | 在本文中对应什么 |
 |---|---|---|
-| 02.2.16 AI 基础设施可观测性 | KA-N-000090 | GPU 监控、僵死/慢节点检测、告警 |
-| 02.2.11 AI 存储与数据系统 | KA-N-000085 | Kafka 分区、冷热时序存储 |
-| 00.06 数据工程基础 | KA-N-000014 | 流式计算、滑动窗口、消息语义 |
-| 02.2.06 分布式训练系统 | KA-N-000080 | 集群节点规模与健康度 |
+| 02.2.16 AI 基础设施可观测性 | [KA-N-000090](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000090) | GPU 监控、僵死/慢节点检测、告警 |
+| 02.2.11 AI 存储与数据系统 | [KA-N-000085](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000085) | Kafka 分区、冷热时序存储 |
+| 00.06 数据工程基础 | [KA-N-000014](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000014) | 流式计算、滑动窗口、消息语义 |
+| 02.2.06 分布式训练系统 | [KA-N-000080](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000080) | 集群节点规模与健康度 |
 
 **相邻节点**：`TRN-005` 硬件静默错误与秒级自愈；`TRN-006` Loss 尖峰排查。
 
-**相关题**：`SYS-001` Token 级限流与 Kafka+Flink 幂等计费；`CONC-001` 异步并发控制。
+**相关题**：[`SYS-001`](<../SYS/SYS-001_全球分布式 LLM API 的 Token 级限流与流式计费系统设计.md>) Token 级限流与 Kafka+Flink 幂等计费；`CONC-001` 异步并发控制。
 
 **参考资料**：Kafka 官方文档关于 consumer offset commit、auto commit 与 max.poll.records 的说明；Flink checkpoint 与 Kafka Source exactly-once 公开文档；ClickHouse/VictoriaMetrics 时序存储公开文档；训练集群节点健康检测公开工程实践。

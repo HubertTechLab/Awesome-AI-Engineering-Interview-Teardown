@@ -414,18 +414,18 @@ async def shutdown(self, timeout=10.0):
 
 ### 九、知识索引
 
-**所属位置**：Track `手撕·并发与失败路径`；Module `01.1.17 AI 应用后端`（KA-N-000040）。
+**所属位置**：Track `手撕·并发与失败路径`；Module `01.1.17 AI 应用后端`（[KA-N-000040](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000040)）。
 
-**前置节点**：`00.08 系统与计算`（KA-N-000016）；`01.1.15 Agent 可观测性与可靠性`（KA-N-000038）。
+**前置节点**：`00.08 系统与计算`（[KA-N-000016](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000016)）；`01.1.15 Agent 可观测性与可靠性`（[KA-N-000038](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000038)）。
 
 **本篇涉及的节点**
 
 | 节点 | 编号 | 在本文中对应什么 |
 |---|---|---|
-| 01.1.17 AI 应用后端 | KA-N-000040 | 任务调度、优雅停机 |
-| 01.1.10 Agent 运行时与执行 | KA-N-000033 | 任务生命周期 |
-| 01.1.15 Agent 可观测性与可靠性 | KA-N-000038 | 停机时的可观测性与收尾 |
+| 01.1.17 AI 应用后端 | [KA-N-000040](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000040) | 任务调度、优雅停机 |
+| 01.1.10 Agent 运行时与执行 | [KA-N-000033](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000033) | 任务生命周期 |
+| 01.1.15 Agent 可观测性与可靠性 | [KA-N-000038](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000038) | 停机时的可观测性与收尾 |
 
-**相邻节点**：`01.1.05 工作流与编排`（KA-N-000028）；`00.03 编程与计算机科学`（KA-N-000011）。
+**相邻节点**：`01.1.05 工作流与编排`（[KA-N-000028](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000028)）；`00.03 编程与计算机科学`（[KA-N-000011](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000011)）。
 
 **相关题**：`CONC-001` DAG 执行器的失败跳过；`CONC-003` KeyedExecutor 的引用计数回收；`CONC-010` 批量推理引擎的退避与死信。

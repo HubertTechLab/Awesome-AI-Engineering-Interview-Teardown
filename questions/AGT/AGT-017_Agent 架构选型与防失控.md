@@ -376,34 +376,34 @@ def route_after_test(state):
 
 **所属位置**
 
-- Track：`01.1 AI 应用与 Agent 系统工程`（KA-N-000003）
-- Module：`01.1.05 Agent 工作流与编排`（KA-N-000028）
+- Track：`01.1 AI 应用与 Agent 系统工程`（[KA-N-000003](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000003)）
+- Module：`01.1.05 Agent 工作流与编排`（[KA-N-000028](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000028)）
 
 **前置节点**（读这篇之前应先有）
 
-- `01.1.03 Agent 架构`（KA-N-000026）：ReAct 循环与状态管理。
-- `01.1.04 工具使用与函数调用`（KA-N-000027）：报错日志作为工具输出的一部分。
-- `01.1.08 上下文工程`（KA-N-000031）：窗口预算与摘要。
+- `01.1.03 Agent 架构`（[KA-N-000026](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000026)）：ReAct 循环与状态管理。
+- `01.1.04 工具使用与函数调用`（[KA-N-000027](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000027)）：报错日志作为工具输出的一部分。
+- `01.1.08 上下文工程`（[KA-N-000031](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000031)）：窗口预算与摘要。
 
 **本篇涉及的节点**
 
 | 节点 | 编号 | 在本文中对应什么 |
 |---|---|---|
-| 01.1.05 Agent 工作流与编排 | KA-N-000028 | StateGraph、条件边与循环上限 |
-| 01.1.08 上下文工程 | KA-N-000031 | 指针式压缩、按需膨胀 |
-| 01.1.15 Agent 可观测性与可靠性 | KA-N-000038 | 退化信号检测与恢复 |
-| 01.1.12 长时运行与有状态 Agent | KA-N-000035 | Checkpoint、断点恢复与引用 TTL |
-| 01.1.10 Agent 运行时与执行 | KA-N-000033 | 状态机、重试与失败升级 |
+| 01.1.05 Agent 工作流与编排 | [KA-N-000028](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000028) | StateGraph、条件边与循环上限 |
+| 01.1.08 上下文工程 | [KA-N-000031](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000031) | 指针式压缩、按需膨胀 |
+| 01.1.15 Agent 可观测性与可靠性 | [KA-N-000038](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000038) | 退化信号检测与恢复 |
+| 01.1.12 长时运行与有状态 Agent | [KA-N-000035](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000035) | Checkpoint、断点恢复与引用 TTL |
+| 01.1.10 Agent 运行时与执行 | [KA-N-000033](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000033) | 状态机、重试与失败升级 |
 
 **相邻节点**（读完可以接着看）
 
-- `01.1.14 AI 应用评测`（KA-N-000037）：怎么衡量“压缩后仍然答得对”。
-- `01.1.17 AI 应用后端`（KA-N-000040）：原文存储与引用生命周期。
+- `01.1.14 AI 应用评测`（[KA-N-000037](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000037)）：怎么衡量“压缩后仍然答得对”。
+- `01.1.17 AI 应用后端`（[KA-N-000040](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000040)）：原文存储与引用生命周期。
 
 **相关题**
 
-- `AGT-001` Workflow 与 Agent 边界——同一组“该不该用确定性编排”的判断。
-- `AGT-016` 跨源权限与注意力腐化——同样讲压缩与信息取舍。
-- `AGT-013` 链式幻觉与版本化黑板——错误进入上下文后如何回滚。
-- `AGT-012` 可观测性——压缩过度的信号本质上是一类可观测事件。
+- [`AGT-001`](<../AGT/AGT-001_Workflow 与 Agent 的边界划分、状态持久化及防死循环设计.md>) Workflow 与 Agent 边界——同一组“该不该用确定性编排”的判断。
+- [`AGT-016`](<../AGT/AGT-016_企业级协同 Agent 的跨源权限穿透与注意力腐化 治理.md>) 跨源权限与注意力腐化——同样讲压缩与信息取舍。
+- [`AGT-013`](<../AGT/AGT-013_Plan-Execute-Replan 架构的链式幻觉传播与动态重规划治理.md>) 链式幻觉与版本化黑板——错误进入上下文后如何回滚。
+- [`AGT-012`](<../AGT/AGT-012_Agent 线上可观测性与多步故障根因定位.md>) 可观测性——压缩过度的信号本质上是一类可观测事件。
 - `CONC-004` 可暂停、可持久化快照、可断点续跑的流式迭代器——状态持久化的另一形态。

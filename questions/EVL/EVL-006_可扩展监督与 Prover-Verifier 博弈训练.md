@@ -277,21 +277,21 @@ PVG 论文用小学数学习题做对照：纯按最终答案正确性奖励的�
 
 ### 九、知识索引
 
-**所属位置**：Track `评测与安全`；Module `02.1.10 对齐与安全训练`（KA-N-000068）/ `01.1.16 AI 安全与防护`（KA-N-000039）。
+**所属位置**：Track `评测与安全`；Module `02.1.10 对齐与安全训练`（[KA-N-000068](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000068)）/ `01.1.16 AI 安全与防护`（[KA-N-000039](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000039)）。
 
-**前置节点**：`02.1.07 偏好优化`（KA-N-000065）；`01.1.14 AI 应用评测`（KA-N-000037）。
+**前置节点**：`02.1.07 偏好优化`（[KA-N-000065](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000065)）；`01.1.14 AI 应用评测`（[KA-N-000037](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000037)）。
 
 **本篇涉及的节点**
 
 | 节点 | 编号 | 在本文中对应什么 |
 |---|---|---|
-| 02.1.10 对齐与安全训练 | KA-N-000068 | Debate、PVG、可扩展监督 |
-| 01.1.16 AI 安全与防护 | KA-N-000039 | 隐写串谋、红队、工具锚 |
-| 01.1.14 AI 应用评测 | KA-N-000037 | 人类限时核查、可读性指标 |
-| 02.1.08 大模型强化学习 | KA-N-000066 | 对抗训练、奖励信号 |
+| 02.1.10 对齐与安全训练 | [KA-N-000068](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000068) | Debate、PVG、可扩展监督 |
+| 01.1.16 AI 安全与防护 | [KA-N-000039](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000039) | 隐写串谋、红队、工具锚 |
+| 01.1.14 AI 应用评测 | [KA-N-000037](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000037) | 人类限时核查、可读性指标 |
+| 02.1.08 大模型强化学习 | [KA-N-000066](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000066) | 对抗训练、奖励信号 |
 
 **相邻节点**：`EVL-005` 欺骗性对齐；`EVL-001` 忠实度。
 
-**相关题**：`EVL-001` CoT 忠实度；`EVL-005` 欺骗性对齐与评测感知；`EVL-002` Review Agent 公信力。
+**相关题**：[`EVL-001`](<../EVL/EVL-001_如何检测推理模型的 CoT 是否忠实？.md>) CoT 忠实度；[`EVL-005`](<../EVL/EVL-005_欺骗性对齐与评测感知检测.md>) 欺骗性对齐与评测感知；[`EVL-002`](<../EVL/EVL-002_Agent 评测体系与 Review Agent 的裁判公信力拷打.md>) Review Agent 公信力。
 
 **参考资料**：Kirchner 等（2024）《Prover-Verifier Games improve legibility of LLM outputs》（arXiv:2407.13692）：小验证者、Helpful/Sneaky Prover、可读性迁移到 45 秒限时人类核查；后续论文《Mitigating Legibility Tax with Decoupled Prover-Verifier Games》（arXiv:2602.23248）引用 PVG 在 GSM8K-Aug 约 60% 对比纯正确性训练约 80% 的“legibility tax”；Irving 等（2018）AI Debate；Apollo Research 与 OpenAI 关于对齐伪装的相关评测。

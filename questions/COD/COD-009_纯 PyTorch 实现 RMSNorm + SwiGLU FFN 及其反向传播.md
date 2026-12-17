@@ -341,18 +341,18 @@ class SwiGLUFFN(nn.Module):
 
 ### 九、知识索引
 
-**所属位置**：Track `手撕·算法与实现`；Module `01.2.02 Transformer 与基础模型`（KA-N-000044）。
+**所属位置**：Track `手撕·算法与实现`；Module `01.2.02 Transformer 与基础模型`（[KA-N-000044](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000044)）。
 
-**前置节点**：`01.2.02 Transformer 与基础模型`（KA-N-000044）；`00.05 深度学习基础`（KA-N-000013）。
+**前置节点**：`01.2.02 Transformer 与基础模型`（[KA-N-000044](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000044)）；`00.05 深度学习基础`（[KA-N-000013](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000013)）。
 
 **本篇涉及的节点**
 
 | 节点 | 编号 | 在本文中对应什么 |
 |---|---|---|
-| 01.2.02 Transformer 与基础模型 | KA-N-000044 | RMSNorm 与 SwiGLU 的结构位置 |
-| 00.15 数值计算 | KA-N-000023 | FP16 溢出与混合精度 |
-| 02.2.03 算子工程 | KA-N-000077 | 归约与 Tensor Core 对齐 |
+| 01.2.02 Transformer 与基础模型 | [KA-N-000044](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000044) | RMSNorm 与 SwiGLU 的结构位置 |
+| 00.15 数值计算 | [KA-N-000023](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000023) | FP16 溢出与混合精度 |
+| 02.2.03 算子工程 | [KA-N-000077](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000077) | 归约与 Tensor Core 对齐 |
 
-**相邻节点**：`02.1.01 大模型架构研究`（KA-N-000059）；`02.2.13 大模型推理优化`（KA-N-000087）。
+**相邻节点**：`02.1.01 大模型架构研究`（[KA-N-000059](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000059)）；`02.2.13 大模型推理优化`（[KA-N-000087](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000087)）。
 
-**相关题**：`COD-003` NumPy Attention；`COD-001` GQA；`COD-010` FlashAttention。
+**相关题**：[`COD-003`](<../COD/COD-003_纯 NumPy 实现 Multi-Head Self-Attention.md>) NumPy Attention；[`COD-001`](<../COD/COD-001_支持 GQA、Causal Mask 与 KV Cache.md>) GQA；[`COD-010`](<../COD/COD-010_Online Softmax 与分块 FlashAttention 核心前向循环.md>) FlashAttention。

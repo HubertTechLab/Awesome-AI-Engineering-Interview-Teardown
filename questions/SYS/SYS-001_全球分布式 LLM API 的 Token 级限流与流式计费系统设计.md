@@ -307,21 +307,21 @@ flowchart LR
 
 ### 九、知识索引
 
-**所属位置**：Track `平台与系统`；Module `01.1.17 AI 应用后端`（KA-N-000040）/ `02.2.12 推理架构`（KA-N-000086）。
+**所属位置**：Track `平台与系统`；Module `01.1.17 AI 应用后端`（[KA-N-000040](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000040)）/ `02.2.12 推理架构`（[KA-N-000086](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000086)）。
 
-**前置节点**：`02.2.19 资源管理与成本优化`（KA-N-000093）；`02.2.11 AI 存储与数据系统`（KA-N-000085）。
+**前置节点**：`02.2.19 资源管理与成本优化`（[KA-N-000093](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000093)）；`02.2.11 AI 存储与数据系统`（[KA-N-000085](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000085)）。
 
 **本篇涉及的节点**
 
 | 节点 | 编号 | 在本文中对应什么 |
 |---|---|---|
-| 01.1.17 AI 应用后端 | KA-N-000040 | API 网关、限流、流式响应 |
-| 02.2.12 推理架构 | KA-N-000086 | 推理引擎上报、在途追踪 |
-| 02.2.19 资源管理与成本优化 | KA-N-000093 | TPM 配额、计费、成本 |
-| 02.2.11 AI 存储与数据系统 | KA-N-000085 | 分布式账本、事件流去重 |
+| 01.1.17 AI 应用后端 | [KA-N-000040](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000040) | API 网关、限流、流式响应 |
+| 02.2.12 推理架构 | [KA-N-000086](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000086) | 推理引擎上报、在途追踪 |
+| 02.2.19 资源管理与成本优化 | [KA-N-000093](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000093) | TPM 配额、计费、成本 |
+| 02.2.11 AI 存储与数据系统 | [KA-N-000085](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000085) | 分布式账本、事件流去重 |
 
-**相邻节点**：`02.2.16 AI 基础设施可观测性`（KA-N-000090）；`01.1.15 Agent 可观测性与可靠性`（KA-N-000038）。
+**相邻节点**：`02.2.16 AI 基础设施可观测性`（[KA-N-000090](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000090)）；`01.1.15 Agent 可观测性与可靠性`（[KA-N-000038](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000038)）。
 
-**相关题**：`SYS-004` 多租户 LLM 请求的赤字轮询公平调度器；`SYS-005` 高并发多租户推理 API 网关与调度；`INF-005` PagedAttention 显存调度。
+**相关题**：[`SYS-004`](<../SYS/SYS-004_多租户 LLM 请求的赤字轮询公平调度器.md>) 多租户 LLM 请求的赤字轮询公平调度器；[`SYS-005`](<../SYS/SYS-005_高并发多租户大模型推理 API 网关与调度系统设计.md>) 高并发多租户推理 API 网关与调度；[`INF-005`](<../INF/INF-005_vLLM PagedAttention 显存调度与高负载抢占权衡.md>) PagedAttention 显存调度。
 
 **参考资料**：令牌桶/滑动窗口限流与分层租约（hierarchical leasing）的公开工程讨论；Stripe/云厂商按量计费的幂等与事件溯源实践；Kafka + Flink 精确一次与按 key 去重；Redis Cluster / Spanner 的分布式配额管理（公开文档）。

@@ -385,18 +385,18 @@ def _get_valid(self, key):
 
 ### 九、知识索引
 
-**所属位置**：Track `手撕·并发与失败路径`；Module `01.1.17 AI 应用后端`（KA-N-000040）。
+**所属位置**：Track `手撕·并发与失败路径`；Module `01.1.17 AI 应用后端`（[KA-N-000040](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000040)）。
 
-**前置节点**：`00.08 系统与计算`（KA-N-000016）；`02.2.11 AI 存储与数据系统`（KA-N-000085）。
+**前置节点**：`00.08 系统与计算`（[KA-N-000016](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000016)）；`02.2.11 AI 存储与数据系统`（[KA-N-000085](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000085)）。
 
 **本篇涉及的节点**
 
 | 节点 | 编号 | 在本文中对应什么 |
 |---|---|---|
-| 01.1.17 AI 应用后端 | KA-N-000040 | 缓存、并发的服务层 |
-| 02.2.11 AI 存储与数据系统 | KA-N-000085 | 缓存淘汰与 TTL |
-| 02.2.13 大模型推理优化 | KA-N-000087 | 推理网关的缓存加速 |
+| 01.1.17 AI 应用后端 | [KA-N-000040](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000040) | 缓存、并发的服务层 |
+| 02.2.11 AI 存储与数据系统 | [KA-N-000085](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000085) | 缓存淘汰与 TTL |
+| 02.2.13 大模型推理优化 | [KA-N-000087](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000087) | 推理网关的缓存加速 |
 
-**相邻节点**：`01.1.15 Agent 可观测性与可靠性`（KA-N-000038）；`01.1.05 工作流与编排`（KA-N-000028）。
+**相邻节点**：`01.1.15 Agent 可观测性与可靠性`（[KA-N-000038](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000038)）；`01.1.05 工作流与编排`（[KA-N-000028](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000028)）。
 
 **相关题**：`CONC-002` AI 生成的并发缓存中的 Bug；`CONC-003` KeyedExecutor 的引用计数；`CONC-010` 动态微批与毒丸隔离。

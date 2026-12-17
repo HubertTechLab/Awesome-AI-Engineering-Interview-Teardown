@@ -381,29 +381,29 @@ def sample(self, cond, num_steps=10):
 **所属位置**
 
 - Track：`手撕·算法与实现`
-- Module：`01.2.01 生成式 AI 基础`（KA-N-000043）
+- Module：`01.2.01 生成式 AI 基础`（[KA-N-000043](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000043)）
 
 **前置节点**
 
-- `01.2.01 生成式 AI 基础`（KA-N-000043）：扩散模型与生成建模。
-- `03.1.08 操作与灵巧交互`（KA-N-000101）：动作块与操作策略。
+- `01.2.01 生成式 AI 基础`（[KA-N-000043](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000043)）：扩散模型与生成建模。
+- `03.1.08 操作与灵巧交互`（[KA-N-000101](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000101)）：动作块与操作策略。
 
 **本篇涉及的节点**
 
 | 节点 | 编号 | 在本文中对应什么 |
 |---|---|---|
-| 01.2.01 生成式 AI 基础 | KA-N-000043 | Flow Matching 与 DDPM 对比 |
-| 03.1.10 视觉语言动作模型 | KA-N-000103 | 动作块生成的策略形态 |
-| 00.15 数值计算 | KA-N-000023 | 欧拉积分与步长 |
-| 03.1.08 操作与灵巧交互 | KA-N-000101 | 高频控制对采样步数的要求 |
+| 01.2.01 生成式 AI 基础 | [KA-N-000043](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000043) | Flow Matching 与 DDPM 对比 |
+| 03.1.10 视觉语言动作模型 | [KA-N-000103](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000103) | 动作块生成的策略形态 |
+| 00.15 数值计算 | [KA-N-000023](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000023) | 欧拉积分与步长 |
+| 03.1.08 操作与灵巧交互 | [KA-N-000101](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000101) | 高频控制对采样步数的要求 |
 
 **相邻节点**
 
 - `EMB-002` 模仿学习中的多模态动作平均：Flow Matching 解决双峰分布的背景。
-- `01.2.12 世界模型`（KA-N-000054）：生成式建模在机器人里的另一处应用。
+- `01.2.12 世界模型`（[KA-N-000054](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000054)）：生成式建模在机器人里的另一处应用。
 
 **相关题**
 
-- `EMB-001` Action Chunking 与快慢系统：动作块为什么要分块生成。
-- `EMB-002` 扩散 / 流匹配与 CVAE 对比：为什么选生成式策略。
-- `COD-005` RoPE：同样是“手撕 + 原理”的题。
+- [`EMB-001`](<../EMB/EMB-001_VLA 模型中的 Action Chunking 与快慢系统架构权衡.md>) Action Chunking 与快慢系统：动作块为什么要分块生成。
+- [`EMB-002`](<../EMB/EMB-002_模仿学习的多模态动作平均陷阱与误差累积破局.md>) 扩散 / 流匹配与 CVAE 对比：为什么选生成式策略。
+- [`COD-005`](<../COD/COD-005_RoPE PyTorch 实现与 YaRN 长文本外推原理.md>) RoPE：同样是“手撕 + 原理”的题。

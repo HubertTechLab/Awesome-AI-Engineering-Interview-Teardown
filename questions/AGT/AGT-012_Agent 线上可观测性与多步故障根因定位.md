@@ -340,34 +340,34 @@ flowchart TB
 
 **所属位置**
 
-- Track：`01.1 AI 应用与 Agent 系统工程`（KA-N-000003）
-- Module：`01.1.15 Agent 可观测性与可靠性`（KA-N-000038）
+- Track：`01.1 AI 应用与 Agent 系统工程`（[KA-N-000003](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000003)）
+- Module：`01.1.15 Agent 可观测性与可靠性`（[KA-N-000038](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000038)）
 
 **前置节点**（读这篇之前应先有）
 
-- `01.1.07 RAG 与知识系统`（KA-N-000030）：召回与重排的行为，才能判“证据在不在”。
-- `01.1.04 工具使用与函数调用`（KA-N-000027）：工具契约与错误信息的形态。
-- `01.1.08 上下文工程`（KA-N-000031）：注意力稀释的成因。
+- `01.1.07 RAG 与知识系统`（[KA-N-000030](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000030)）：召回与重排的行为，才能判“证据在不在”。
+- `01.1.04 工具使用与函数调用`（[KA-N-000027](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000027)）：工具契约与错误信息的形态。
+- `01.1.08 上下文工程`（[KA-N-000031](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000031)）：注意力稀释的成因。
 
 **本篇涉及的节点**
 
 | 节点 | 编号 | 在本文中对应什么 |
 |---|---|---|
-| 01.1.15 Agent 可观测性与可靠性 | KA-N-000038 | Trace/Span、根因漏斗与回放 |
-| 01.1.07 RAG 与知识系统 | KA-N-000030 | 证据是否进 Top-K 的判定 |
-| 01.1.04 工具使用与函数调用 | KA-N-000027 | 工具报错可读性与出参截断 |
-| 01.1.14 AI 应用评测 | KA-N-000037 | 回归集与修复效果的度量 |
-| 02.2.11 AI 存储与数据系统 | KA-N-000085 | Trace 落库、采样与快照存储 |
+| 01.1.15 Agent 可观测性与可靠性 | [KA-N-000038](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000038) | Trace/Span、根因漏斗与回放 |
+| 01.1.07 RAG 与知识系统 | [KA-N-000030](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000030) | 证据是否进 Top-K 的判定 |
+| 01.1.04 工具使用与函数调用 | [KA-N-000027](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000027) | 工具报错可读性与出参截断 |
+| 01.1.14 AI 应用评测 | [KA-N-000037](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000037) | 回归集与修复效果的度量 |
+| 02.2.11 AI 存储与数据系统 | [KA-N-000085](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000085) | Trace 落库、采样与快照存储 |
 
 **相邻节点**（读完可以接着看）
 
-- `01.1.10 Agent 运行时与执行`（KA-N-000033）：执行侧的超时与重试，是“转圈”的另一半原因。
-- `01.1.18 AI 应用部署`（KA-N-000041）：灰度切模型如何被观测到。
+- `01.1.10 Agent 运行时与执行`（[KA-N-000033](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000033)）：执行侧的超时与重试，是“转圈”的另一半原因。
+- `01.1.18 AI 应用部署`（[KA-N-000041](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000041)）：灰度切模型如何被观测到。
 
 **相关题**
 
-- `AGT-007` Harness 可靠性闭环——工具契约问题在执行侧的另一面。
-- `EVL-003` 幻觉率的口径与归因——“答错”要算成幻觉还是检索失败，取决于定义。
-- `RAG-005` 长文档 RAG 的上下文丢失——“证据在 Top-K 却没用好”的典型形态。
-- `AGT-009` GUI Agent 架构——同样是“感知错了，后面全错”，排查思路一致。
-- `SYS-002` 全双工实时语音架构——延迟类问题的分层定位方法相通。
+- [`AGT-007`](<../AGT/AGT-007_Agent Harness 可靠性闭环.md>) Harness 可靠性闭环——工具契约问题在执行侧的另一面。
+- [`EVL-003`](<../EVL/EVL-003_幻觉率从 15% 降到 3% 是怎么算的？如何区分过时与幻觉？.md>) 幻觉率的口径与归因——“答错”要算成幻觉还是检索失败，取决于定义。
+- [`RAG-005`](<../RAG/RAG-005_长文档 RAG 的上下文丢失破局.md>) 长文档 RAG 的上下文丢失——“证据在 Top-K 却没用好”的典型形态。
+- [`AGT-009`](<../AGT/AGT-009_手机端 GUI Agent 整体架构设计.md>) GUI Agent 架构——同样是“感知错了，后面全错”，排查思路一致。
+- [`SYS-002`](<../SYS/SYS-002_端到端全双工实时语音与视频流交互架构.md>) 全双工实时语音架构——延迟类问题的分层定位方法相通。

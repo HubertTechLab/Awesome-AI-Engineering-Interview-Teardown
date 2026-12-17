@@ -403,35 +403,35 @@ def commit_patch(path, patch, expect_hash):
 
 **所属位置**
 
-- Track：`01.1 AI 应用与 Agent 系统工程`（KA-N-000003）
-- Module：`01.1.11 Agent 协议与互操作`（KA-N-000034）
+- Track：`01.1 AI 应用与 Agent 系统工程`（[KA-N-000003](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000003)）
+- Module：`01.1.11 Agent 协议与互操作`（[KA-N-000034](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000034)）
 
 **前置节点**（读这篇之前应先有）
 
-- `01.1.04 工具使用与函数调用`（KA-N-000027）：模型如何输出调用意图。
-- `01.1.06 多 Agent 系统`（KA-N-000029）：Sub-Agent 的职责划分。
-- `01.1.05 Agent 工作流与编排`（KA-N-000028）：Planner 如何派发任务。
+- `01.1.04 工具使用与函数调用`（[KA-N-000027](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000027)）：模型如何输出调用意图。
+- `01.1.06 多 Agent 系统`（[KA-N-000029](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000029)）：Sub-Agent 的职责划分。
+- `01.1.05 Agent 工作流与编排`（[KA-N-000028](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000028)）：Planner 如何派发任务。
 
 **本篇涉及的节点**
 
 | 节点 | 编号 | 在本文中对应什么 |
 |---|---|---|
-| 01.1.11 Agent 协议与互操作 | KA-N-000034 | MCP 的四步链路与传输层 |
-| 01.1.04 工具使用与函数调用 | KA-N-000027 | JSON Schema、调用意图与结果回填 |
-| 01.1.06 多 Agent 系统 | KA-N-000029 | 两个写 Agent 的并发冲突 |
-| 01.1.15 Agent 可观测性与可靠性 | KA-N-000038 | 门禁、重试与失败升级 |
-| 01.1.16 AI 安全与防护 | KA-N-000039 | 工具白名单与参数边界 |
+| 01.1.11 Agent 协议与互操作 | [KA-N-000034](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000034) | MCP 的四步链路与传输层 |
+| 01.1.04 工具使用与函数调用 | [KA-N-000027](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000027) | JSON Schema、调用意图与结果回填 |
+| 01.1.06 多 Agent 系统 | [KA-N-000029](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000029) | 两个写 Agent 的并发冲突 |
+| 01.1.15 Agent 可观测性与可靠性 | [KA-N-000038](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000038) | 门禁、重试与失败升级 |
+| 01.1.16 AI 安全与防护 | [KA-N-000039](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000039) | 工具白名单与参数边界 |
 
 **相邻节点**（读完可以接着看）
 
-- `01.1.10 Agent 运行时与执行`（KA-N-000033）：工具在沙盒里怎么被执行。
-- `01.1.09 Agent 记忆系统`（KA-N-000032）：跨会话记住“这个仓库的约定”。
+- `01.1.10 Agent 运行时与执行`（[KA-N-000033](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000033)）：工具在沙盒里怎么被执行。
+- `01.1.09 Agent 记忆系统`（[KA-N-000032](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000032)）：跨会话记住“这个仓库的约定”。
 
 **相关题**
 
-- `AGT-008` A2A 与 MCP 的本质边界——MCP 管工具接入，A2A 管 Agent 之间。
-- `AGT-003` Multi-Agent 是否过度设计——拆成两个 Sub-Agent 之前该问的四个判据。
-- `AGT-001` Workflow 与 Agent 边界——哪些步骤该用确定性编排而不是让模型决策。
-- `AGT-007` Agent Harness 可靠性闭环——工具调用的失败重试与兜底。
+- [`AGT-008`](<../AGT/AGT-008_A2A 协议 vs MCP 协议的本质边界与跨组织协作.md>) A2A 与 MCP 的本质边界——MCP 管工具接入，A2A 管 Agent 之间。
+- [`AGT-003`](<../AGT/AGT-003_你的 Multi-Agent 是不是过度设计？.md>) Multi-Agent 是否过度设计——拆成两个 Sub-Agent 之前该问的四个判据。
+- [`AGT-001`](<../AGT/AGT-001_Workflow 与 Agent 的边界划分、状态持久化及防死循环设计.md>) Workflow 与 Agent 边界——哪些步骤该用确定性编排而不是让模型决策。
+- [`AGT-007`](<../AGT/AGT-007_Agent Harness 可靠性闭环.md>) Agent Harness 可靠性闭环——工具调用的失败重试与兜底。
 - `CONC-001` 手撕并发限流、熔断与 DAG 编排的异步 Tool Executor——并发控制在工具执行层的同类问题。
 - `CONC-010` 带优雅退避与死信隔离的异步批量推理引擎——CAS 冲突重试风暴可以直接套用这套退避与隔离思路。

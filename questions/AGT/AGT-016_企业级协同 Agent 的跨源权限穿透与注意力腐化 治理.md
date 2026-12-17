@@ -387,34 +387,34 @@ def build_context(query, docs, budget=24000):
 
 **所属位置**
 
-- Track：`01.1 AI 应用与 Agent 系统工程`（KA-N-000003）
-- Module：`01.1.16 AI 安全与防护`（KA-N-000039）
+- Track：`01.1 AI 应用与 Agent 系统工程`（[KA-N-000003](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000003)）
+- Module：`01.1.16 AI 安全与防护`（[KA-N-000039](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000039)）
 
 **前置节点**（读这篇之前应先有）
 
-- `01.1.07 RAG 与知识系统`（KA-N-000030）：检索、重排、注入的链路。
-- `01.1.08 上下文工程`（KA-N-000031）：窗口预算与信息取舍。
-- `00.12 数据库与数据系统`（KA-N-000020）：ACL、行级权限与索引。
+- `01.1.07 RAG 与知识系统`（[KA-N-000030](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000030)）：检索、重排、注入的链路。
+- `01.1.08 上下文工程`（[KA-N-000031](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000031)）：窗口预算与信息取舍。
+- `00.12 数据库与数据系统`（[KA-N-000020](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000020)）：ACL、行级权限与索引。
 
 **本篇涉及的节点**
 
 | 节点 | 编号 | 在本文中对应什么 |
 |---|---|---|
-| 01.1.16 AI 安全与防护 | KA-N-000039 | OBO 透传、嵌套引用鉴权与困惑代理人 |
-| 01.1.08 上下文工程 | KA-N-000031 | 相关性重排、结构化笔记与首尾锚定 |
-| 01.1.17 AI 应用后端 | KA-N-000040 | 令牌交换、微服务权限链路 |
-| 01.1.09 Agent 记忆系统 | KA-N-000032 | 结构化事实的沉淀与复用 |
-| 01.1.14 AI 应用评测 | KA-N-000037 | 压缩前后答案一致性评测 |
+| 01.1.16 AI 安全与防护 | [KA-N-000039](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000039) | OBO 透传、嵌套引用鉴权与困惑代理人 |
+| 01.1.08 上下文工程 | [KA-N-000031](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000031) | 相关性重排、结构化笔记与首尾锚定 |
+| 01.1.17 AI 应用后端 | [KA-N-000040](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000040) | 令牌交换、微服务权限链路 |
+| 01.1.09 Agent 记忆系统 | [KA-N-000032](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000032) | 结构化事实的沉淀与复用 |
+| 01.1.14 AI 应用评测 | [KA-N-000037](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000037) | 压缩前后答案一致性评测 |
 
 **相邻节点**（读完可以接着看）
 
-- `01.1.06 多 Agent 系统`（KA-N-000029）：多 Agent 之间的身份与权限传递。
-- `01.1.10 Agent 运行时与执行`（KA-N-000033）：每次读取时的实时校验放在哪个环节。
+- `01.1.06 多 Agent 系统`（[KA-N-000029](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000029)）：多 Agent 之间的身份与权限传递。
+- `01.1.10 Agent 运行时与执行`（[KA-N-000033](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000033)）：每次读取时的实时校验放在哪个环节。
 
 **相关题**
 
-- `AGT-006` 带 ACL 的企业级知识库——同一套权限下沉思路的单数据源版本。
-- `AGT-014` 污点追踪与连续认证——这里防“读太多”，那里防“被别人指挥着写”。
-- `RAG-005` 长文档上下文丢失——Context Rot 的检索侧解法。
-- `AGT-013` 链式幻觉与版本化黑板——结构化事实与 `source_id` 的另一个用途。
-- `AGT-017` 上下文压缩过度恢复——压缩与还原的弹性闭环。
+- [`AGT-006`](<../AGT/AGT-006_带权限控制的企业级多源知识库 Agent 系统设计.md>) 带 ACL 的企业级知识库——同一套权限下沉思路的单数据源版本。
+- [`AGT-014`](<../AGT/AGT-014_带污点追踪与连续认证的 Agent 工具调用安全网关.md>) 污点追踪与连续认证——这里防“读太多”，那里防“被别人指挥着写”。
+- [`RAG-005`](<../RAG/RAG-005_长文档 RAG 的上下文丢失破局.md>) 长文档上下文丢失——Context Rot 的检索侧解法。
+- [`AGT-013`](<../AGT/AGT-013_Plan-Execute-Replan 架构的链式幻觉传播与动态重规划治理.md>) 链式幻觉与版本化黑板——结构化事实与 `source_id` 的另一个用途。
+- [`AGT-017`](<../AGT/AGT-017_Agent 架构选型与防失控.md>) 上下文压缩过度恢复——压缩与还原的弹性闭环。

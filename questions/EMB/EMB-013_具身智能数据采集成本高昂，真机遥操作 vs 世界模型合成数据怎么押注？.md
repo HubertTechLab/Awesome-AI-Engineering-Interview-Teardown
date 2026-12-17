@@ -310,31 +310,31 @@ def scan_synthetic_ratio(real_batches, synth_fn, eval_on_real):
 
 **所属位置**
 
-- Track：`03.1 具身智能、机器人与自动驾驶`（KA-N-000007）
-- Module：`03.1.12 机器人学习`（KA-N-000105）
+- Track：`03.1 具身智能、机器人与自动驾驶`（[KA-N-000007](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000007)）
+- Module：`03.1.12 机器人学习`（[KA-N-000105](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000105)）
 
 **前置节点**
 
-- `03.1.14 仿真与 Sim2Real`（KA-N-000107）：仿真与真实差距。
-- `03.1.08 操作与灵巧交互`（KA-N-000101）：接触丰富操作任务。
+- `03.1.14 仿真与 Sim2Real`（[KA-N-000107](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000107)）：仿真与真实差距。
+- `03.1.08 操作与灵巧交互`（[KA-N-000101](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000101)）：接触丰富操作任务。
 
 **本篇涉及的节点**
 
 | 节点 | 编号 | 在本文中对应什么 |
 |---|---|---|
-| 03.1.12 机器人学习 | KA-N-000105 | 混训配比、Scaling Curve 探测 |
-| 03.1.14 仿真与 Sim2Real | KA-N-000107 | 域随机化与 Sim2Real Gap |
-| 03.1.15 机器人世界模型 | KA-N-000108 | 视频世界模型的用途边界 |
-| 03.1.16 机器人中间件与部署 | KA-N-000109 | 数据采集流水线与资产入库 |
+| 03.1.12 机器人学习 | [KA-N-000105](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000105) | 混训配比、Scaling Curve 探测 |
+| 03.1.14 仿真与 Sim2Real | [KA-N-000107](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000107) | 域随机化与 Sim2Real Gap |
+| 03.1.15 机器人世界模型 | [KA-N-000108](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000108) | 视频世界模型的用途边界 |
+| 03.1.16 机器人中间件与部署 | [KA-N-000109](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000109) | 数据采集流水线与资产入库 |
 
 **相邻节点**
 
-- `03.1.13 示教学习与遥操作`（KA-N-000106）：真机遥操作的数据形态。
-- `03.1.21 具身智能评测`（KA-N-000114）：冻结真机基准的评测设计。
+- `03.1.13 示教学习与遥操作`（[KA-N-000106](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000106)）：真机遥操作的数据形态。
+- `03.1.21 具身智能评测`（[KA-N-000114](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000114)）：冻结真机基准的评测设计。
 
 **相关题**
 
-- `EMB-005` 真机评测的统计学设计：基准测试的统计有效性。
-- `EMB-015` 世界模型的物理一致性与长时记忆：为什么视频模型会违反物理。
-- `EMB-003` Sim2Real 抖动排查：仿真失真的具体表现之一。
-- `EMB-012` 域随机化与 RL：随机化范围的另一面。
+- [`EMB-005`](<../EMB/EMB-005_极昂贵真机闭环评测的统计学设计与安全-吞吐权衡.md>) 真机评测的统计学设计：基准测试的统计有效性。
+- [`EMB-015`](<../EMB/EMB-015_端到端世界模型的时空物理一致性与长时记忆遗忘破局.md>) 世界模型的物理一致性与长时记忆：为什么视频模型会违反物理。
+- [`EMB-003`](<../EMB/EMB-003_Sim2Real 迁移真机剧烈抖动排查与特权信息蒸馏.md>) Sim2Real 抖动排查：仿真失真的具体表现之一。
+- [`EMB-012`](<../EMB/EMB-012_双足 人形机器人全身运动控制与强化学习融合的物理一致性.md>) 域随机化与 RL：随机化范围的另一面。

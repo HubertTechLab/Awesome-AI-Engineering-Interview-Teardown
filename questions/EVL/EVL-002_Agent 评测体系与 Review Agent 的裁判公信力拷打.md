@@ -307,21 +307,21 @@ flowchart TD
 
 ### 九、知识索引
 
-**所属位置**：Track `评测与安全`；Module `01.1.14 AI 应用评测`（KA-N-000037）/ `01.1.15 Agent 可观测性与可靠性`（KA-N-000038）。
+**所属位置**：Track `评测与安全`；Module `01.1.14 AI 应用评测`（[KA-N-000037](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000037)）/ `01.1.15 Agent 可观测性与可靠性`（[KA-N-000038](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000038)）。
 
-**前置节点**：`01.1.06 多 Agent 系统`（KA-N-000029）；`00.01 数学与统计`（KA-N-000009）。
+**前置节点**：`01.1.06 多 Agent 系统`（[KA-N-000029](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000029)）；`00.01 数学与统计`（[KA-N-000009](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000009)）。
 
 **本篇涉及的节点**
 
 | 节点 | 编号 | 在本文中对应什么 |
 |---|---|---|
-| 01.1.14 AI 应用评测 | KA-N-000037 | 金字塔指标、黄金集、元评测、Kappa |
-| 01.1.15 Agent 可观测性与可靠性 | KA-N-000038 | 轨迹层监控、线上 A/B |
-| 01.1.04 工具使用与函数调用 | KA-N-000027 | 工具选择准确率、参数合法率 |
-| 01.1.16 AI 安全与防护 | KA-N-000039 | 越权拦截率、敏感操作确认 |
+| 01.1.14 AI 应用评测 | [KA-N-000037](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000037) | 金字塔指标、黄金集、元评测、Kappa |
+| 01.1.15 Agent 可观测性与可靠性 | [KA-N-000038](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000038) | 轨迹层监控、线上 A/B |
+| 01.1.04 工具使用与函数调用 | [KA-N-000027](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000027) | 工具选择准确率、参数合法率 |
+| 01.1.16 AI 安全与防护 | [KA-N-000039](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000039) | 越权拦截率、敏感操作确认 |
 
-**相邻节点**：`EVL-001` 对应的 `02.1.10 对齐与安全训练`（KA-N-000068）；`01.1.08 上下文工程`（KA-N-000031）。
+**相邻节点**：`EVL-001` 对应的 `02.1.10 对齐与安全训练`（[KA-N-000068](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000068)）；`01.1.08 上下文工程`（[KA-N-000031](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000031)）。
 
-**相关题**：`EVL-001` CoT 忠实度检测；`EVL-003` 幻觉率的定义与计算；`AGT-012` Agent 线上可观测性与多步故障根因定位。
+**相关题**：[`EVL-001`](<../EVL/EVL-001_如何检测推理模型的 CoT 是否忠实？.md>) CoT 忠实度检测；[`EVL-003`](<../EVL/EVL-003_幻觉率从 15% 降到 3% 是怎么算的？如何区分过时与幻觉？.md>) 幻觉率的定义与计算；[`AGT-012`](<../AGT/AGT-012_Agent 线上可观测性与多步故障根因定位.md>) Agent 线上可观测性与多步故障根因定位。
 
 **参考资料**：Panickssery 等（2024）《LLM Evaluators Recognize and Favor Their Own Generations》：GPT-4 仅凭提示自识别准确率 73.5%、微调后 >90%，自我识别与自我偏好线性相关；Zheng 等（2023）关于位置偏见、长度偏见的分类；Wang 等（2023）位置交换与不一致判平的做法。Cohen（1960）Kappa 系数；Landis & Koch（1977）一致性刻度。

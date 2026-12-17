@@ -409,18 +409,18 @@ def top_k_users(self, k):
 
 ### 九、知识索引
 
-**所属位置**：Track `手撕·并发与失败路径`；Module `00.06 数据工程基础`（KA-N-000014）。
+**所属位置**：Track `手撕·并发与失败路径`；Module `00.06 数据工程基础`（[KA-N-000014](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000014)）。
 
-**前置节点**：`00.03 编程与计算机科学`（KA-N-000011）；`02.2.11 AI 存储与数据系统`（KA-N-000085）。
+**前置节点**：`00.03 编程与计算机科学`（[KA-N-000011](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000011)）；`02.2.11 AI 存储与数据系统`（[KA-N-000085](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000085)）。
 
 **本篇涉及的节点**
 
 | 节点 | 编号 | 在本文中对应什么 |
 |---|---|---|
-| 00.06 数据工程基础 | KA-N-000014 | 日志流式解析与数据清洗 |
-| 02.2.11 AI 存储与数据系统 | KA-N-000085 | 大文件与流式 I/O |
-| 01.1.14 AI 应用评测 | KA-N-000037 | 统计口径与可审计性 |
+| 00.06 数据工程基础 | [KA-N-000014](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000014) | 日志流式解析与数据清洗 |
+| 02.2.11 AI 存储与数据系统 | [KA-N-000085](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000085) | 大文件与流式 I/O |
+| 01.1.14 AI 应用评测 | [KA-N-000037](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000037) | 统计口径与可审计性 |
 
-**相邻节点**：`01.1.17 AI 应用后端`（KA-N-000040）；`00.15 数值计算`（KA-N-000023）。
+**相邻节点**：`01.1.17 AI 应用后端`（[KA-N-000040](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000040)）；`00.15 数值计算`（[KA-N-000023](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000023)）。
 
-**相关题**：`CONC-004` 可断点续跑的流式迭代器；`CONC-010` 批量推理引擎的退避与死信；`COD-007` 噪声标注的 EM 估计。
+**相关题**：`CONC-004` 可断点续跑的流式迭代器；`CONC-010` 批量推理引擎的退避与死信；[`COD-007`](<../COD/COD-007_含不可靠标注员的噪声标签分类器.md>) 噪声标注的 EM 估计。

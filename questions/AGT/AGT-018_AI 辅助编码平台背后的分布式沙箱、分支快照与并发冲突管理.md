@@ -372,34 +372,34 @@ def try_merge(agent_branch, main_sha):
 
 **所属位置**
 
-- Track：`01.1 AI 应用与 Agent 系统工程`（KA-N-000003）
-- Module：`01.1.10 Agent 运行时与执行`（KA-N-000033）
+- Track：`01.1 AI 应用与 Agent 系统工程`（[KA-N-000003](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000003)）
+- Module：`01.1.10 Agent 运行时与执行`（[KA-N-000033](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000033)）
 
 **前置节点**（读这篇之前应先有）
 
-- `00.08 系统与计算`（KA-N-000016）：文件系统、挂载、写时复制。
-- `01.1.06 多 Agent 系统`（KA-N-000029）：多 Agent 并行与职责划分。
-- `01.1.16 AI 安全与防护`（KA-N-000039）：隔离边界与权限。
+- `00.08 系统与计算`（[KA-N-000016](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000016)）：文件系统、挂载、写时复制。
+- `01.1.06 多 Agent 系统`（[KA-N-000029](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000029)）：多 Agent 并行与职责划分。
+- `01.1.16 AI 安全与防护`（[KA-N-000039](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000039)）：隔离边界与权限。
 
 **本篇涉及的节点**
 
 | 节点 | 编号 | 在本文中对应什么 |
 |---|---|---|
-| 01.1.10 Agent 运行时与执行 | KA-N-000033 | 工作区生命周期、快照与回滚 |
-| 01.1.06 多 Agent 系统 | KA-N-000029 | 10 个并行 Agent 的隔离与合并 |
-| 02.2.11 AI 存储与数据系统 | KA-N-000085 | 只读镜像、增量层与快照存储 |
-| 01.1.15 Agent 可观测性与可靠性 | KA-N-000038 | 实时 diff、CI 门禁与合并审计 |
-| 01.1.05 Agent 工作流与编排 | KA-N-000028 | Merge Queue 与调度 |
+| 01.1.10 Agent 运行时与执行 | [KA-N-000033](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000033) | 工作区生命周期、快照与回滚 |
+| 01.1.06 多 Agent 系统 | [KA-N-000029](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000029) | 10 个并行 Agent 的隔离与合并 |
+| 02.2.11 AI 存储与数据系统 | [KA-N-000085](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000085) | 只读镜像、增量层与快照存储 |
+| 01.1.15 Agent 可观测性与可靠性 | [KA-N-000038](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000038) | 实时 diff、CI 门禁与合并审计 |
+| 01.1.05 Agent 工作流与编排 | [KA-N-000028](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000028) | Merge Queue 与调度 |
 
 **相邻节点**（读完可以接着看）
 
-- `01.1.18 AI 应用部署`（KA-N-000041）：分布式只读存储与本地 NVMe 的部署形态。
-- `01.1.14 AI 应用评测`（KA-N-000037）：合并后回归测试集怎么设计。
+- `01.1.18 AI 应用部署`（[KA-N-000041](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000041)）：分布式只读存储与本地 NVMe 的部署形态。
+- `01.1.14 AI 应用评测`（[KA-N-000037](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000037)）：合并后回归测试集怎么设计。
 
 **相关题**
 
-- `AGT-005` MCP 与并发改同一文件——同一类并发冲突，在单个仓库工作区里的版本。
-- `AGT-011` 代码执行沙箱——隔离与快照恢复的另一套实现。
+- [`AGT-005`](<../AGT/AGT-005_MCP 底层通信机制与多 Agent 并发改同一文件的冲突治理.md>) MCP 与并发改同一文件——同一类并发冲突，在单个仓库工作区里的版本。
+- [`AGT-011`](<../AGT/AGT-011_代码执行类 Agent 的安全沙箱系统设计.md>) 代码执行沙箱——隔离与快照恢复的另一套实现。
 - `CONC-004` 可持久化快照与断点续跑的流式迭代器——快照与版本管理。
-- `AGT-003` Multi-Agent 是否过度设计——先问该不该拆 10 个，再问怎么隔离。
-- `AGT-017` 上下文压缩与防失控——Agent 在循环里改代码，工作区怎么兜住它的中间状态。
+- [`AGT-003`](<../AGT/AGT-003_你的 Multi-Agent 是不是过度设计？.md>) Multi-Agent 是否过度设计——先问该不该拆 10 个，再问怎么隔离。
+- [`AGT-017`](<../AGT/AGT-017_Agent 架构选型与防失控.md>) 上下文压缩与防失控——Agent 在循环里改代码，工作区怎么兜住它的中间状态。

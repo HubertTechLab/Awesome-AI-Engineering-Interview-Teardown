@@ -335,33 +335,33 @@ def write_back(fact, source, evidence, store):
 
 **所属位置**
 
-- Track：`01.1 AI 应用与 Agent 系统工程`（KA-N-000003）
-- Module：`01.1.09 Agent 记忆系统`（KA-N-000032）
+- Track：`01.1 AI 应用与 Agent 系统工程`（[KA-N-000003](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000003)）
+- Module：`01.1.09 Agent 记忆系统`（[KA-N-000032](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000032)）
 
 **前置节点**（读这篇之前应先有）
 
-- `01.1.08 上下文工程`（KA-N-000031）：窗口预算、压缩与信息取舍。
-- `00.12 数据库与数据系统`（KA-N-000020）：版本、置信度与冲突合并的存储侧概念。
-- `01.1.03 Agent 架构`（KA-N-000026）：Agent 循环里记忆在哪个位置被读写。
+- `01.1.08 上下文工程`（[KA-N-000031](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000031)）：窗口预算、压缩与信息取舍。
+- `00.12 数据库与数据系统`（[KA-N-000020](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000020)）：版本、置信度与冲突合并的存储侧概念。
+- `01.1.03 Agent 架构`（[KA-N-000026](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000026)）：Agent 循环里记忆在哪个位置被读写。
 
 **本篇涉及的节点**
 
 | 节点 | 编号 | 在本文中对应什么 |
 |---|---|---|
-| 01.1.09 Agent 记忆系统 | KA-N-000032 | 四层记忆结构与写入准入 |
-| 01.1.08 上下文工程 | KA-N-000031 | 滚动摘要、窗口预算与 Lost in the Middle |
-| 01.1.12 长时运行与有状态 Agent | KA-N-000035 | 跨会话状态的持久化边界 |
-| 01.1.15 Agent 可观测性与可靠性 | KA-N-000038 | 记忆命中率、错误率与溯源 |
+| 01.1.09 Agent 记忆系统 | [KA-N-000032](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000032) | 四层记忆结构与写入准入 |
+| 01.1.08 上下文工程 | [KA-N-000031](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000031) | 滚动摘要、窗口预算与 Lost in the Middle |
+| 01.1.12 长时运行与有状态 Agent | [KA-N-000035](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000035) | 跨会话状态的持久化边界 |
+| 01.1.15 Agent 可观测性与可靠性 | [KA-N-000038](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000038) | 记忆命中率、错误率与溯源 |
 
 **相邻节点**（读完可以接着看）
 
-- `01.1.07 RAG 与知识系统`（KA-N-000030）：L2 情景记忆其实就是一个小型 RAG。
-- `01.1.14 AI 应用评测`（KA-N-000037）：长会话回放评测怎么做。
+- `01.1.07 RAG 与知识系统`（[KA-N-000030](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000030)）：L2 情景记忆其实就是一个小型 RAG。
+- `01.1.14 AI 应用评测`（[KA-N-000037](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000037)）：长会话回放评测怎么做。
 
 **相关题**
 
-- `AGT-001` Workflow 与 Agent 边界——任务内状态与跨会话记忆的分工。
-- `AGT-016` 跨源权限穿透与上下文腐化——同样是“上下文被污染”，来源是权限而非反思。
-- `RAG-001` 高并发 RAG 实时更新——L2 情景记忆的写入与失效，和文档增量更新是同一类问题。
-- `EVL-003` 幻觉率的统计口径——记忆错答算不算幻觉，取决于定义。
-- `AGT-010` 渐进式披露与上下文预算——记忆取多少、什么时候取，是同一套预算思维。
+- [`AGT-001`](<../AGT/AGT-001_Workflow 与 Agent 的边界划分、状态持久化及防死循环设计.md>) Workflow 与 Agent 边界——任务内状态与跨会话记忆的分工。
+- [`AGT-016`](<../AGT/AGT-016_企业级协同 Agent 的跨源权限穿透与注意力腐化 治理.md>) 跨源权限穿透与上下文腐化——同样是“上下文被污染”，来源是权限而非反思。
+- [`RAG-001`](<../RAG/RAG-001_高并发 RAG 知识库实时更新的一致性与雪崩难题.md>) 高并发 RAG 实时更新——L2 情景记忆的写入与失效，和文档增量更新是同一类问题。
+- [`EVL-003`](<../EVL/EVL-003_幻觉率从 15% 降到 3% 是怎么算的？如何区分过时与幻觉？.md>) 幻觉率的统计口径——记忆错答算不算幻觉，取决于定义。
+- [`AGT-010`](<../AGT/AGT-010_Prompt、MCP、Skills 与 Subagent 的边界及渐进式披露设计.md>) 渐进式披露与上下文预算——记忆取多少、什么时候取，是同一套预算思维。

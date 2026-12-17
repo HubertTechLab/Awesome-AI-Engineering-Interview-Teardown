@@ -414,17 +414,17 @@ while ready or running:
 
 ### 九、知识索引
 
-**所属位置**：Track `手撕·并发与失败路径`；Module `01.1.05 工作流与编排`（KA-N-000028）。
+**所属位置**：Track `手撕·并发与失败路径`；Module `01.1.05 工作流与编排`（[KA-N-000028](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000028)）。
 
-**前置节点**：`00.03 编程与计算机科学`（KA-N-000011）；`00.08 系统与计算`（KA-N-000016）。
+**前置节点**：`00.03 编程与计算机科学`（[KA-N-000011](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000011)）；`00.08 系统与计算`（[KA-N-000016](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000016)）。
 
 **本篇涉及的节点**
 
 | 节点 | 编号 | 在本文中对应什么 |
 |---|---|---|
-| 01.1.05 工作流与编排 | KA-N-000028 | DAG 调度 |
-| 01.1.04 工具使用与函数调用 | KA-N-000027 | 工具调用与熔断 |
-| 01.1.17 AI 应用后端 | KA-N-000040 | 并发控制与服务降级 |
-| 01.1.15 Agent 可观测性与可靠性 | KA-N-000038 | 失败可见性 |
+| 01.1.05 工作流与编排 | [KA-N-000028](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000028) | DAG 调度 |
+| 01.1.04 工具使用与函数调用 | [KA-N-000027](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000027) | 工具调用与熔断 |
+| 01.1.17 AI 应用后端 | [KA-N-000040](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000040) | 并发控制与服务降级 |
+| 01.1.15 Agent 可观测性与可靠性 | [KA-N-000038](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000038) | 失败可见性 |
 
-**相关题**：`AGT-001` Workflow 与 Agent 边界；`CONC-003` KeyedExecutor；`CONC-008` 优雅停机。
+**相关题**：[`AGT-001`](<../AGT/AGT-001_Workflow 与 Agent 的边界划分、状态持久化及防死循环设计.md>) Workflow 与 Agent 边界；`CONC-003` KeyedExecutor；`CONC-008` 优雅停机。

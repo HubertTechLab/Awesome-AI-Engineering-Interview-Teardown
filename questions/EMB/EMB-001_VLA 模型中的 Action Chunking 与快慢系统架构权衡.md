@@ -373,32 +373,32 @@ class ChunkExecutor:
 
 **所属位置**
 
-- Track：`03.1 具身智能、机器人与自动驾驶`（KA-N-000007）
-- Module：`03.1.10 视觉语言动作模型`（KA-N-000103）
+- Track：`03.1 具身智能、机器人与自动驾驶`（[KA-N-000007](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000007)）
+- Module：`03.1.10 视觉语言动作模型`（[KA-N-000103](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000103)）
 
 **前置节点**（读这篇之前应先有）
 
-- `03.1.07 机器人控制`（KA-N-000100）：伺服频率、闭环与相位滞后。
-- `03.1.12 机器人学习`（KA-N-000105）：模仿学习与策略输出形态。
-- `03.1.08 操作与灵巧交互`（KA-N-000101）：抓放任务的接触约束。
+- `03.1.07 机器人控制`（[KA-N-000100](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000100)）：伺服频率、闭环与相位滞后。
+- `03.1.12 机器人学习`（[KA-N-000105](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000105)）：模仿学习与策略输出形态。
+- `03.1.08 操作与灵巧交互`（[KA-N-000101](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000101)）：抓放任务的接触约束。
 
 **本篇涉及的节点**
 
 | 节点 | 编号 | 在本文中对应什么 |
 |---|---|---|
-| 03.1.10 视觉语言动作模型 | KA-N-000103 | Action Chunk、VLM 与动作头 |
-| 03.1.07 机器人控制 | KA-N-000100 | 滚动时域、平滑与早停 |
-| 03.1.16 机器人中间件与部署 | KA-N-000109 | 高频指令流与实时约束 |
-| 03.1.11 机器人基础模型 | KA-N-000104 | 快慢双系统的分层形态 |
+| 03.1.10 视觉语言动作模型 | [KA-N-000103](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000103) | Action Chunk、VLM 与动作头 |
+| 03.1.07 机器人控制 | [KA-N-000100](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000100) | 滚动时域、平滑与早停 |
+| 03.1.16 机器人中间件与部署 | [KA-N-000109](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000109) | 高频指令流与实时约束 |
+| 03.1.11 机器人基础模型 | [KA-N-000104](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000104) | 快慢双系统的分层形态 |
 
 **相邻节点**（读完可以接着看）
 
-- `03.1.08 操作与灵巧交互`（KA-N-000101）：抓取中的接触力与滑移。
-- `03.1.01 机器人学基础`（KA-N-000094）：控制周期的物理含义。
+- `03.1.08 操作与灵巧交互`（[KA-N-000101](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000101)）：抓取中的接触力与滑移。
+- `03.1.01 机器人学基础`（[KA-N-000094](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000094)）：控制周期的物理含义。
 
 **相关题**
 
-- `EMB-002` 模仿学习的多模态动作平均陷阱——动作头为什么要用扩散而不是回归。
-- `EMB-011` 具身智能分层架构 System 0/1/2——快慢系统的进一步分层。
-- `EMB-006` 仿真稳定但硬件振荡的机电排查——控制频率与相位滞后的另一面。
-- `EMB-008` 学习策略与传统控制的安全围栏——早停和围栏的关系。
+- [`EMB-002`](<../EMB/EMB-002_模仿学习的多模态动作平均陷阱与误差累积破局.md>) 模仿学习的多模态动作平均陷阱——动作头为什么要用扩散而不是回归。
+- [`EMB-011`](<../EMB/EMB-011_具身智能分层架构 System 0   1   2 的功能边界与跨频通信设计.md>) 具身智能分层架构 System 0/1/2——快慢系统的进一步分层。
+- [`EMB-006`](<../EMB/EMB-006_仿真稳定但硬件剧烈振荡的机电控制第一性原理排查.md>) 仿真稳定但硬件振荡的机电排查——控制频率与相位滞后的另一面。
+- [`EMB-008`](<../EMB/EMB-008_端到端学习策略与传统控制的安全围栏与无扰动切换.md>) 学习策略与传统控制的安全围栏——早停和围栏的关系。

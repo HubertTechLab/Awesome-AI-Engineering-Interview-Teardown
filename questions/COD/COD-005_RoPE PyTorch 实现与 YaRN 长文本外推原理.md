@@ -367,29 +367,29 @@ def apply_rope(q, k, cos_cache, sin_cache, offset=0):
 **所属位置**
 
 - Track：`手撕·算法与实现`
-- Module：`01.2.02 Transformer 与基础模型`（KA-N-000044）
+- Module：`01.2.02 Transformer 与基础模型`（[KA-N-000044](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000044)）
 
 **前置节点**
 
-- `01.2.02 Transformer 与基础模型`（KA-N-000044）：注意力结构与位置编码。
-- `00.15 数值计算`（KA-N-000023）：三角与浮点精度。
+- `01.2.02 Transformer 与基础模型`（[KA-N-000044](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000044)）：注意力结构与位置编码。
+- `00.15 数值计算`（[KA-N-000023](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000023)）：三角与浮点精度。
 
 **本篇涉及的节点**
 
 | 节点 | 编号 | 在本文中对应什么 |
 |---|---|---|
-| 01.2.02 Transformer 与基础模型 | KA-N-000044 | RoPE 的旋转与相对位置推导 |
-| 02.2.13 大模型推理优化 | KA-N-000087 | KV Cache 与 offset 切片 |
-| 02.1.01 大模型架构研究 | KA-N-000059 | NTK / YaRN 外推方法 |
-| 02.1.09 推理与测试时扩展 | KA-N-000067 | 长上下文推理 |
+| 01.2.02 Transformer 与基础模型 | [KA-N-000044](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000044) | RoPE 的旋转与相对位置推导 |
+| 02.2.13 大模型推理优化 | [KA-N-000087](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000087) | KV Cache 与 offset 切片 |
+| 02.1.01 大模型架构研究 | [KA-N-000059](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000059) | NTK / YaRN 外推方法 |
+| 02.1.09 推理与测试时扩展 | [KA-N-000067](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000067) | 长上下文推理 |
 
 **相邻节点**
 
-- `02.1.03 预训练`（KA-N-000061）：长上下文继续预训练。
+- `02.1.03 预训练`（[KA-N-000061](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000061)）：长上下文继续预训练。
 - `COD-001` GQA+KV Cache：RoPE 被应用的那套注意力实现。
 
 **相关题**
 
-- `COD-001` GQA 与 KV Cache：offset 从 cache 长度来。
-- `COD-010` FlashAttention：位置编码之后更快的注意力计算。
+- [`COD-001`](<../COD/COD-001_支持 GQA、Causal Mask 与 KV Cache.md>) GQA 与 KV Cache：offset 从 cache 长度来。
+- [`COD-010`](<../COD/COD-010_Online Softmax 与分块 FlashAttention 核心前向循环.md>) FlashAttention：位置编码之后更快的注意力计算。
 - `INF` 组长上下文推理：外推方法的工程化。

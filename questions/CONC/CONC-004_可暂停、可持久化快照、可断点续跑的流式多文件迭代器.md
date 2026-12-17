@@ -382,18 +382,18 @@ def load_state(self, state):
 
 ### 九、知识索引
 
-**所属位置**：Track `手撕·并发与失败路径`；Module `02.2.11 AI 存储与数据系统`（KA-N-000085）。
+**所属位置**：Track `手撕·并发与失败路径`；Module `02.2.11 AI 存储与数据系统`（[KA-N-000085](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000085)）。
 
-**前置节点**：`00.03 编程与计算机科学`（KA-N-000011）；`00.08 系统与计算`（KA-N-000016）。
+**前置节点**：`00.03 编程与计算机科学`（[KA-N-000011](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000011)）；`00.08 系统与计算`（[KA-N-000016](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000016)）。
 
 **本篇涉及的节点**
 
 | 节点 | 编号 | 在本文中对应什么 |
 |---|---|---|
-| 02.2.11 AI 存储与数据系统 | KA-N-000085 | 数据加载与断点续读 |
-| 00.06 数据工程基础 | KA-N-000014 | 大文件流式读取、数据管线 |
-| 00.03 编程与计算机科学 | KA-N-000011 | 迭代器协议与文件 I/O |
+| 02.2.11 AI 存储与数据系统 | [KA-N-000085](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000085) | 数据加载与断点续读 |
+| 00.06 数据工程基础 | [KA-N-000014](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000014) | 大文件流式读取、数据管线 |
+| 00.03 编程与计算机科学 | [KA-N-000011](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000011) | 迭代器协议与文件 I/O |
 
-**相邻节点**：`01.1.17 AI 应用后端`（KA-N-000040）；`01.1.15 Agent 可观测性与可靠性`（KA-N-000038）。
+**相邻节点**：`01.1.17 AI 应用后端`（[KA-N-000040](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000040)）；`01.1.15 Agent 可观测性与可靠性`（[KA-N-000038](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000038)）。
 
-**相关题**：`CONC-007` TB 级日志流式解析；`CONC-010` 吞吐式批量推理引擎的持久化；`EMB-009` 时序对齐。
+**相关题**：`CONC-007` TB 级日志流式解析；`CONC-010` 吞吐式批量推理引擎的持久化；[`EMB-009`](<../EMB/EMB-009_机器人多传感器硬件时间戳对齐与无锁环形队列.md>) 时序对齐。

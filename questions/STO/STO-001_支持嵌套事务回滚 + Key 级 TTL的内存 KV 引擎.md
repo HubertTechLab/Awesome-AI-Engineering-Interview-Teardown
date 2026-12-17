@@ -554,21 +554,21 @@ N 个 Key 时每次 begin 都 O(N)，100 万 Key 直接爆内存/超时，违反
 
 ### 九、知识索引
 
-**所属位置**：Track `手撕 · 内存存储与事务`；相关 Module `02.2.11 AI 存储与数据系统`（KA-N-000085）/ `01.1.09 Agent 记忆`（KA-N-000032）。
+**所属位置**：Track `手撕 · 内存存储与事务`；相关 Module `02.2.11 AI 存储与数据系统`（[KA-N-000085](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000085)）/ `01.1.09 Agent 记忆`（[KA-N-000032](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000032)）。
 
-**前置节点**：`00.03 编程与计算机科学`（KA-N-000011）；`00.08 系统与计算`（KA-N-000016）。
+**前置节点**：`00.03 编程与计算机科学`（[KA-N-000011](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000011)）；`00.08 系统与计算`（[KA-N-000016](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000016)）。
 
 **本篇涉及的节点**
 
 | 节点 | 编号 | 在本文中对应什么 |
 |---|---|---|
-| 02.2.11 AI 存储与数据系统 | KA-N-000085 | 内存 KV、事务、TTL |
-| 01.1.09 Agent 记忆 | KA-N-000032 | 会话状态、带 TTL 的记忆存储 |
-| 00.03 编程与计算机科学 | KA-N-000011 | 栈、字典、哨兵对象、测试 |
-| 00.08 系统与计算 | KA-N-000016 | 复杂度、内存与并发扩展 |
+| 02.2.11 AI 存储与数据系统 | [KA-N-000085](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000085) | 内存 KV、事务、TTL |
+| 01.1.09 Agent 记忆 | [KA-N-000032](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000032) | 会话状态、带 TTL 的记忆存储 |
+| 00.03 编程与计算机科学 | [KA-N-000011](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000011) | 栈、字典、哨兵对象、测试 |
+| 00.08 系统与计算 | [KA-N-000016](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000016) | 复杂度、内存与并发扩展 |
 
 **相邻节点**：`STO-002` Prefix Scan 与快照持久化；`STO-003` 版本树与并发隔离；`CONC-009` Singleflight LRU 缓存。
 
-**相关题**：`STO-002`、`STO-003`、`CONC-009`。
+**相关题**：[`STO-002`](<../STO/STO-002_支持高效 Prefix Scan 与快照持久化的内存 KV 存储.md>)、[`STO-003`](<../STO/STO-003_支持任意深度嵌套回滚与并发隔离的内存版本树存储.md>)、`CONC-009`。
 
 **参考资料**：PostgreSQL MVCC 与事务隔离级别文档；Redis TTL/过期删除策略文档；PEP 435（哨兵对象惯用法）；`solutions/sto/sto_001_tx_ttl_kv.py` 与 `solutions/tests/test_sto_modules.py`（本题实跑代码）。

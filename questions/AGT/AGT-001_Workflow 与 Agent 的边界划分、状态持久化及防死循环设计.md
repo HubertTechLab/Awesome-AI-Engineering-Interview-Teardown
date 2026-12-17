@@ -344,33 +344,33 @@ def guard(state, tool_name, args, budget):
 
 **所属位置**
 
-- Track：`01.1 AI 应用与 Agent 系统工程`（KA-N-000003）
-- Module：`01.1.10 Agent 运行时与执行`（KA-N-000033）
+- Track：`01.1 AI 应用与 Agent 系统工程`（[KA-N-000003](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000003)）
+- Module：`01.1.10 Agent 运行时与执行`（[KA-N-000033](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000033)）
 
 **前置节点**（读这篇之前应先有）
 
-- `01.1.03 Agent 架构`（KA-N-000026）：Agent 循环、规划与终止条件的基本形态。
-- `01.1.05 Agent 工作流与编排`（KA-N-000028）：图式编排与节点边界。
-- `00.08 系统与计算`（KA-N-000016）：进程、幂等、重试与超时的系统级概念。
+- `01.1.03 Agent 架构`（[KA-N-000026](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000026)）：Agent 循环、规划与终止条件的基本形态。
+- `01.1.05 Agent 工作流与编排`（[KA-N-000028](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000028)）：图式编排与节点边界。
+- `00.08 系统与计算`（[KA-N-000016](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000016)）：进程、幂等、重试与超时的系统级概念。
 
 **本篇涉及的节点**
 
 | 节点 | 编号 | 在本文中对应什么 |
 |---|---|---|
-| 01.1.10 Agent 运行时与执行 | KA-N-000033 | 状态机、超步快照与中断恢复 |
-| 01.1.03 Agent 架构 | KA-N-000026 | 节点内受限 ReAct 的循环边界 |
-| 01.1.12 长时运行与有状态 Agent | KA-N-000035 | 跨分钟到跨天任务的挂起与续跑 |
-| 01.1.15 Agent 可观测性与可靠性 | KA-N-000038 | 降级出口、卡点上报与事后定位 |
+| 01.1.10 Agent 运行时与执行 | [KA-N-000033](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000033) | 状态机、超步快照与中断恢复 |
+| 01.1.03 Agent 架构 | [KA-N-000026](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000026) | 节点内受限 ReAct 的循环边界 |
+| 01.1.12 长时运行与有状态 Agent | [KA-N-000035](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000035) | 跨分钟到跨天任务的挂起与续跑 |
+| 01.1.15 Agent 可观测性与可靠性 | [KA-N-000038](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000038) | 降级出口、卡点上报与事后定位 |
 
 **相邻节点**（读完可以接着看）
 
-- `01.1.04 工具使用与函数调用`（KA-N-000027）：幂等接口与工具契约怎么定。
-- `01.1.09 Agent 记忆系统`（KA-N-000032）：快照之外，长期状态该存在哪。
+- `01.1.04 工具使用与函数调用`（[KA-N-000027](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000027)）：幂等接口与工具契约怎么定。
+- `01.1.09 Agent 记忆系统`（[KA-N-000032](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000032)）：快照之外，长期状态该存在哪。
 
 **相关题**
 
-- `AGT-002` 分层 Memory 架构——本题的“状态”是任务内状态，那道题的“记忆”是跨会话状态。
-- `AGT-003` Multi-Agent 是否过度设计——拆分之后，状态与权限的复杂度会成倍上升。
+- [`AGT-002`](<../AGT/AGT-002_多轮对话的分层 Memory 架构与防反思污染上下文.md>) 分层 Memory 架构——本题的“状态”是任务内状态，那道题的“记忆”是跨会话状态。
+- [`AGT-003`](<../AGT/AGT-003_你的 Multi-Agent 是不是过度设计？.md>) Multi-Agent 是否过度设计——拆分之后，状态与权限的复杂度会成倍上升。
 - `CONC-002` AI 生成并发缓存里的 Bug——同属“失败路径比主路径更重要”的题型。
-- `AGT-007` Agent Harness 可靠性闭环——把本题的边界、状态、闸门合起来就是 Harness。
-- `SYS-001` Token 级限流与流式计费——预算闸门的上游是配额与计费。
+- [`AGT-007`](<../AGT/AGT-007_Agent Harness 可靠性闭环.md>) Agent Harness 可靠性闭环——把本题的边界、状态、闸门合起来就是 Harness。
+- [`SYS-001`](<../SYS/SYS-001_全球分布式 LLM API 的 Token 级限流与流式计费系统设计.md>) Token 级限流与流式计费——预算闸门的上游是配额与计费。

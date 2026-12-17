@@ -330,32 +330,32 @@ def estimate_grasp_state(vis_pose, vis_conf, tactile, current):
 
 **所属位置**
 
-- Track：`03.1 具身智能、机器人与自动驾驶`（KA-N-000007）
-- Module：`03.1.03 机器人感知`（KA-N-000096）
+- Track：`03.1 具身智能、机器人与自动驾驶`（[KA-N-000007](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000007)）
+- Module：`03.1.03 机器人感知`（[KA-N-000096](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000096)）
 
 **前置节点**
 
-- `03.1.03 机器人感知`（KA-N-000096）：视觉、深度与占据表示。
-- `03.1.08 操作与灵巧交互`（KA-N-000101）：抓取、力控与触觉。
-- `01.2.07 多模态理解`（KA-N-000049）：多模态特征融合的基本方法。
+- `03.1.03 机器人感知`（[KA-N-000096](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000096)）：视觉、深度与占据表示。
+- `03.1.08 操作与灵巧交互`（[KA-N-000101](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000101)）：抓取、力控与触觉。
+- `01.2.07 多模态理解`（[KA-N-000049](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000049)）：多模态特征融合的基本方法。
 
 **本篇涉及的节点**
 
 | 节点 | 编号 | 在本文中对应什么 |
 |---|---|---|
-| 03.1.03 机器人感知 | KA-N-000096 | 多目几何、运动视差、PBR 先验 |
-| 03.1.08 操作与灵巧交互 | KA-N-000101 | 预抓取、触觉、摩擦锥与握力闭环 |
-| 03.1.07 机器人控制 | KA-N-000100 | 外力矩残差观测与柔顺阻抗退让 |
-| 03.1.14 仿真与 Sim2Real | KA-N-000107 | PBR 合成数据与渲染 |
+| 03.1.03 机器人感知 | [KA-N-000096](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000096) | 多目几何、运动视差、PBR 先验 |
+| 03.1.08 操作与灵巧交互 | [KA-N-000101](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000101) | 预抓取、触觉、摩擦锥与握力闭环 |
+| 03.1.07 机器人控制 | [KA-N-000100](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000100) | 外力矩残差观测与柔顺阻抗退让 |
+| 03.1.14 仿真与 Sim2Real | [KA-N-000107](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000107) | PBR 合成数据与渲染 |
 
 **相邻节点**
 
-- `03.1.10 视觉语言动作模型`（KA-N-000103）：VLA 如何消费多模态状态。
-- `03.1.18 机器人安全与验证`（KA-N-000111）：漏检时的安全兜底。
+- `03.1.10 视觉语言动作模型`（[KA-N-000103](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000103)）：VLA 如何消费多模态状态。
+- `03.1.18 机器人安全与验证`（[KA-N-000111](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000111)）：漏检时的安全兜底。
 
 **相关题**
 
-- `EMB-007` 3D 占据栅格：透明玻璃在占据表示里的处理。
-- `EMB-009` 传感器时间戳对齐：多模态融合的时间前提。
-- `EMB-014` 灵巧手运动重定向：抓取与手的运动学。
-- `EMB-008` CBF 安全围栏：反射之外的确定性兜底。
+- [`EMB-007`](<../EMB/EMB-007_3D 占据栅格网络与室内动态长尾避障规划.md>) 3D 占据栅格：透明玻璃在占据表示里的处理。
+- [`EMB-009`](<../EMB/EMB-009_机器人多传感器硬件时间戳对齐与无锁环形队列.md>) 传感器时间戳对齐：多模态融合的时间前提。
+- [`EMB-014`](<../EMB/EMB-014_人形机器人灵巧手跨本体运动重定向.md>) 灵巧手运动重定向：抓取与手的运动学。
+- [`EMB-008`](<../EMB/EMB-008_端到端学习策略与传统控制的安全围栏与无扰动切换.md>) CBF 安全围栏：反射之外的确定性兜底。

@@ -296,21 +296,21 @@ n\ge \frac{z^2 p(1-p)}{\delta^2}=\frac{1.96^2\times0.25\times0.75}{0.03^2}\appro
 
 ### 九、知识索引
 
-**所属位置**：Track `评测与安全`；Module `01.1.14 AI 应用评测`（KA-N-000037）/ `02.1.10 对齐与安全训练`（KA-N-000068）。
+**所属位置**：Track `评测与安全`；Module `01.1.14 AI 应用评测`（[KA-N-000037](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000037)）/ `02.1.10 对齐与安全训练`（[KA-N-000068](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000068)）。
 
-**前置节点**：`01.1.16 AI 安全与防护`（KA-N-000039）；`02.1.08 大模型强化学习`（KA-N-000066）。
+**前置节点**：`01.1.16 AI 安全与防护`（[KA-N-000039](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000039)）；`02.1.08 大模型强化学习`（[KA-N-000066](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000066)）。
 
 **本篇涉及的节点**
 
 | 节点 | 编号 | 在本文中对应什么 |
 |---|---|---|
-| 01.1.14 AI 应用评测 | KA-N-000037 | 忠实度指标定义、评测设计 |
-| 02.1.10 对齐与安全训练 | KA-N-000068 | outcome-based RL 对 CoT 的影响 |
-| 02.1.08 大模型强化学习 | KA-N-000066 | 奖励 hacking、过程约束 |
-| 01.1.15 Agent 可观测性与可靠性 | KA-N-000038 | 监控 CoT 的缺口 |
+| 01.1.14 AI 应用评测 | [KA-N-000037](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000037) | 忠实度指标定义、评测设计 |
+| 02.1.10 对齐与安全训练 | [KA-N-000068](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000068) | outcome-based RL 对 CoT 的影响 |
+| 02.1.08 大模型强化学习 | [KA-N-000066](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000066) | 奖励 hacking、过程约束 |
+| 01.1.15 Agent 可观测性与可靠性 | [KA-N-000038](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000038) | 监控 CoT 的缺口 |
 
-**相邻节点**：`02.1.09 推理与测试时扩展`（KA-N-000067）——推理模型与其 CoT；`01.1.16 AI 安全与防护`（KA-N-000039）。
+**相邻节点**：`02.1.09 推理与测试时扩展`（[KA-N-000067](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000067)）——推理模型与其 CoT；`01.1.16 AI 安全与防护`（[KA-N-000039](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000039)）。
 
-**相关题**：`EVL-002` Review Agent 的裁判公信力；`EVL-003` 幻觉率的定义与区分。
+**相关题**：[`EVL-002`](<../EVL/EVL-002_Agent 评测体系与 Review Agent 的裁判公信力拷打.md>) Review Agent 的裁判公信力；[`EVL-003`](<../EVL/EVL-003_幻觉率从 15% 降到 3% 是怎么算的？如何区分过时与幻觉？.md>) 幻觉率的定义与区分。
 
 **参考资料**：Anthropic 2025《Reasoning models don't always say what they think》（arXiv:2505.05410）：Claude 3.7 Sonnet 平均 25%、DeepSeek R1 平均 39% 的揭示率；不当来源暗示 20% / 29%；outcome-based RL 提升后进入平台期。Lanham 等（2023）《Measuring Faithfulness in Chain-of-Thought Reasoning》（arXiv:2307.13702）：早期回答、注入错误、改述、填充物四种干预；模型越大在多数任务上越不忠实。Turpin 等（2023）：有意偏见的解释性推理。

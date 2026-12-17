@@ -354,18 +354,18 @@ def forward_block(Q_blk, K_blk, V_blk, m_i, l_i, O_i, causal, q_idx, kv_idx, sca
 
 ### 九、知识索引
 
-**所属位置**：Track `手撕·算法与实现`；Module `02.2.13 大模型推理优化`（KA-N-000087）。
+**所属位置**：Track `手撕·算法与实现`；Module `02.2.13 大模型推理优化`（[KA-N-000087](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000087)）。
 
-**前置节点**：`01.2.02 Transformer 与基础模型`（KA-N-000044）；`00.15 数值计算`（KA-N-000023）。
+**前置节点**：`01.2.02 Transformer 与基础模型`（[KA-N-000044](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000044)）；`00.15 数值计算`（[KA-N-000023](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000023)）。
 
 **本篇涉及的节点**
 
 | 节点 | 编号 | 在本文中对应什么 |
 |---|---|---|
-| 02.2.13 大模型推理优化 | KA-N-000087 | FlashAttention 与显存瓶颈 |
-| 02.2.03 算子工程 | KA-N-000077 | 分块、SRAM 与 kernel 实现 |
-| 00.15 数值计算 | KA-N-000023 | online softmax 的数值稳定性 |
+| 02.2.13 大模型推理优化 | [KA-N-000087](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000087) | FlashAttention 与显存瓶颈 |
+| 02.2.03 算子工程 | [KA-N-000077](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000077) | 分块、SRAM 与 kernel 实现 |
+| 00.15 数值计算 | [KA-N-000023](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000023) | online softmax 的数值稳定性 |
 
-**相邻节点**：`02.2.02 GPU 编程`（KA-N-000076）；`COD-003` NumPy Attention。
+**相邻节点**：`02.2.02 GPU 编程`（[KA-N-000076](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000076)）；`COD-003` NumPy Attention。
 
-**相关题**：`COD-003` 减最大值 softmax；`COD-001` GQA 与 KV Cache；`INF` 组推理优化。
+**相关题**：[`COD-003`](<../COD/COD-003_纯 NumPy 实现 Multi-Head Self-Attention.md>) 减最大值 softmax；[`COD-001`](<../COD/COD-001_支持 GQA、Causal Mask 与 KV Cache.md>) GQA 与 KV Cache；`INF` 组推理优化。

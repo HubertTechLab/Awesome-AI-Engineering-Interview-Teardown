@@ -329,21 +329,21 @@ flowchart TD
 
 ### 九、知识索引
 
-**所属位置**：Track `平台与系统`；Module `02.2.09 训练框架与运行时`（KA-N-000083）/ `02.1.03 预训练`（KA-N-000061）。
+**所属位置**：Track `平台与系统`；Module `02.2.09 训练框架与运行时`（[KA-N-000083](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000083)）/ `02.1.03 预训练`（[KA-N-000061](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000061)）。
 
-**前置节点**：`00.03 编程与计算机科学`（KA-N-000011）；`00.05 深度学习基础`（KA-N-000013）。
+**前置节点**：`00.03 编程与计算机科学`（[KA-N-000011](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000011)）；`00.05 深度学习基础`（[KA-N-000013](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000013)）。
 
 **本篇涉及的节点**
 
 | 节点 | 编号 | 在本文中对应什么 |
 |---|---|---|
-| 02.2.09 训练框架与运行时 | KA-N-000083 | PyTorch 训练循环、AMP、梯度累积 |
-| 02.1.03 预训练 | KA-N-000061 | 混合精度训练稳定性、学习率尺度 |
-| 00.05 深度学习基础 | KA-N-000013 | BatchNorm、Dropout、反向传播 |
-| 02.2.06 分布式训练系统 | KA-N-000080 | 大 batch 与梯度累积等价 |
+| 02.2.09 训练框架与运行时 | [KA-N-000083](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000083) | PyTorch 训练循环、AMP、梯度累积 |
+| 02.1.03 预训练 | [KA-N-000061](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000061) | 混合精度训练稳定性、学习率尺度 |
+| 00.05 深度学习基础 | [KA-N-000013](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000013) | BatchNorm、Dropout、反向传播 |
+| 02.2.06 分布式训练系统 | [KA-N-000080](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000080) | 大 batch 与梯度累积等价 |
 
 **相邻节点**：`TRN-006` 训练第 4000 步 Loss 尖峰退化；`INF-008` FP8/NVFP4 量化。
 
-**相关题**：`TRN-004` 3D 并行显存通信；`TRN-006` Loss 尖峰。
+**相关题**：[`TRN-004`](<../TRN/TRN-004_3D 并行与 FSDP ZeRO-3 的显存-通信定量分析.md>) 3D 并行显存通信；[`TRN-006`](<../TRN/TRN-006_分布式训练第 4000 步 Loss 突然尖峰并永久退化.md>) Loss 尖峰。
 
 **参考资料与实测脚本**：PyTorch 官方文档（Automatic Mixed Precision、GradScaler、torch.no_grad、BatchNorm/Dropout 的 train/eval 行为）；本机实测脚本 `verify_trn_002.py` 与 `verify_trn_002_fixed.py`（torch 2.15.0+cpu）。

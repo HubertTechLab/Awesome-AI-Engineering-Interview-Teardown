@@ -337,18 +337,18 @@ def update(self, z):
 
 ### 九、知识索引
 
-**所属位置**：Track `手撕·算法与实现`；Module `03.1.05 定位与建图`（KA-N-000098）/ `03.1.04 传感器融合`（KA-N-000097）。
+**所属位置**：Track `手撕·算法与实现`；Module `03.1.05 定位与建图`（[KA-N-000098](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000098)）/ `03.1.04 传感器融合`（[KA-N-000097](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000097)）。
 
-**前置节点**：`00.01 数学与统计`（KA-N-000009）；`00.15 数值计算`（KA-N-000023）。
+**前置节点**：`00.01 数学与统计`（[KA-N-000009](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000009)）；`00.15 数值计算`（[KA-N-000023](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000023)）。
 
 **本篇涉及的节点**
 
 | 节点 | 编号 | 在本文中对应什么 |
 |---|---|---|
-| 03.1.04 传感器融合 | KA-N-000097 | 预测+观测的融合 |
-| 03.1.05 定位与建图 | KA-N-000098 | 状态估计 |
-| 00.15 数值计算 | KA-N-000023 | Joseph Form 的数值稳定性 |
+| 03.1.04 传感器融合 | [KA-N-000097](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000097) | 预测+观测的融合 |
+| 03.1.05 定位与建图 | [KA-N-000098](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000098) | 状态估计 |
+| 00.15 数值计算 | [KA-N-000023](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000023) | Joseph Form 的数值稳定性 |
 
-**相邻节点**：`03.1.07 机器人控制`（KA-N-000100）；`03.1.03 机器人感知`（KA-N-000096）。
+**相邻节点**：`03.1.07 机器人控制`（[KA-N-000100](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000100)）；`03.1.03 机器人感知`（[KA-N-000096](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000096)）。
 
-**相关题**：`EMB-009` SPSC 与时序对齐；`EMB-007` 3D 语义占据栅格。
+**相关题**：[`EMB-009`](<../EMB/EMB-009_机器人多传感器硬件时间戳对齐与无锁环形队列.md>) SPSC 与时序对齐；[`EMB-007`](<../EMB/EMB-007_3D 占据栅格网络与室内动态长尾避障规划.md>) 3D 语义占据栅格。

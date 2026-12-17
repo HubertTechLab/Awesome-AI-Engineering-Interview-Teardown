@@ -302,21 +302,21 @@ dispatch 方向 = \(4096 \times 8 \times 7168 \times 2\text{ B} \approx 448\text
 
 ### 九、知识索引
 
-**所属位置**：Track `推理引擎与算力`；Module `02.2.12 推理架构`（KA-N-000086）。
+**所属位置**：Track `推理引擎与算力`；Module `02.2.12 推理架构`（[KA-N-000086](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000086)）。
 
-**前置节点**：`01.2.02 Transformer 与基础模型`（KA-N-000044）；`02.1.01 大模型架构研究`（KA-N-000059）。
+**前置节点**：`01.2.02 Transformer 与基础模型`（[KA-N-000044](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000044)）；`02.1.01 大模型架构研究`（[KA-N-000059](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000059)）。
 
 **本篇涉及的节点**
 
 | 节点 | 编号 | 在本文中对应什么 |
 |---|---|---|
-| 02.2.12 推理架构 | KA-N-000086 | MLA、KV Cache、批内调度 |
-| 02.1.01 大模型架构研究 | KA-N-000059 | MoE、MLA 架构设计 |
-| 02.2.13 大模型推理优化 | KA-N-000087 | KV Cache 压缩与带宽 |
-| 02.2.05 并行计算 | KA-N-000079 | 专家并行 All-to-All 通信 |
+| 02.2.12 推理架构 | [KA-N-000086](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000086) | MLA、KV Cache、批内调度 |
+| 02.1.01 大模型架构研究 | [KA-N-000059](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000059) | MoE、MLA 架构设计 |
+| 02.2.13 大模型推理优化 | [KA-N-000087](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000087) | KV Cache 压缩与带宽 |
+| 02.2.05 并行计算 | [KA-N-000079](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000079) | 专家并行 All-to-All 通信 |
 
-**相邻节点**：`01.2.01 生成式 AI 基础`（KA-N-000043）；`02.2.19 资源管理与成本优化`（KA-N-000093）。
+**相邻节点**：`01.2.01 生成式 AI 基础`（[KA-N-000043](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000043)）；`02.2.19 资源管理与成本优化`（[KA-N-000093](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000093)）。
 
-**相关题**：`INF-002` 百万级上下文的显存与延迟；`INF-005` PagedAttention 显存调度；`INF-008` FP8 与 NVFP4 低比特量化。
+**相关题**：[`INF-002`](<../INF/INF-002_百万级上下文推理的显存与延迟破局.md>) 百万级上下文的显存与延迟；[`INF-005`](<../INF/INF-005_vLLM PagedAttention 显存调度与高负载抢占权衡.md>) PagedAttention 显存调度；[`INF-008`](<../INF/INF-008_FP8 与 NVFP4 低比特量化及激活值离群点难题.md>) FP8 与 NVFP4 低比特量化。
 
 **参考资料**：DeepSeek-V2 技术报告（arXiv:2405.04434）关于 MLA 与 DeepSeekMoE 的描述、DeepSeek-V3 技术报告（arXiv:2412.19437）关于 671B/37B 与无辅助损失负载均衡的描述，以及 DeepSeek-V2 模型卡公开的 93.3% KV Cache 降幅与 5.76× 吞吐数字。

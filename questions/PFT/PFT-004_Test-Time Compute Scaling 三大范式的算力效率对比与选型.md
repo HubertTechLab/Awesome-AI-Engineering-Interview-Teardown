@@ -282,21 +282,21 @@ P_{\text{maj}}(N,q)=\sum_{k=\lceil N/2\rceil}^{N}\binom{N}{k}q^k(1-q)^{N-k}
 
 ### 九、知识索引
 
-**所属位置**：Track `后训练与对齐`；Module `02.1.09 推理与测试时扩展`（KA-N-000067）/ `02.1.08 大模型强化学习`（KA-N-000066）。
+**所属位置**：Track `后训练与对齐`；Module `02.1.09 推理与测试时扩展`（[KA-N-000067](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000067)）/ `02.1.08 大模型强化学习`（[KA-N-000066](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000066)）。
 
-**前置节点**：`02.1.07 偏好优化`（KA-N-000065）；`02.1.10 对齐与安全训练`（KA-N-000068）。
+**前置节点**：`02.1.07 偏好优化`（[KA-N-000065](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000065)）；`02.1.10 对齐与安全训练`（[KA-N-000068](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000068)）。
 
 **本篇涉及的节点**
 
 | 节点 | 编号 | 在本文中对应什么 |
 |---|---|---|
-| 02.1.09 推理与测试时扩展 | KA-N-000067 | Test-Time Compute Scaling、Best-of-N、搜索 |
-| 02.1.08 大模型强化学习 | KA-N-000066 | RLVR、Long CoT 内化 |
-| 02.1.07 偏好优化 | KA-N-000065 | PRM/ORM、奖励模型 |
-| 02.1.03 预训练 | KA-N-000061 | 验证器与推理能力 |
+| 02.1.09 推理与测试时扩展 | [KA-N-000067](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000067) | Test-Time Compute Scaling、Best-of-N、搜索 |
+| 02.1.08 大模型强化学习 | [KA-N-000066](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000066) | RLVR、Long CoT 内化 |
+| 02.1.07 偏好优化 | [KA-N-000065](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000065) | PRM/ORM、奖励模型 |
+| 02.1.03 预训练 | [KA-N-000061](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000061) | 验证器与推理能力 |
 
 **相邻节点**：`PFT-003` 过度思考与语言混杂；`PFT-005` 熵坍塌；`PFT-001` Reward Hacking。
 
-**相关题**：`PFT-001`、`PFT-003`、`PFT-005`、`EVL-002` Review Agent 元评测。
+**相关题**：[`PFT-001`](<../PFT/PFT-001_RLHF、DPO 与 GRPO 的选型与 Reward Hacking 防御.md>)、[`PFT-003`](<../PFT/PFT-003_长思维链推理模型的过度思考与语言混杂治理.md>)、[`PFT-005`](<../PFT/PFT-005_RLVR 后训练中的熵坍塌与优势归一化偏差破局.md>)、[`EVL-002`](<../EVL/EVL-002_Agent 评测体系与 Review Agent 的裁判公信力拷打.md>) Review Agent 元评测。
 
 **参考资料**：Snell et al., “Scaling LLM Test-Time Compute Optimally can be More Effective than Scaling Model Parameters”（2024）；DeepSeek-R1 技术报告；OpenAI o1/o3 公开介绍中关于 test-time reasoning 的说明；Lightman et al., “Let's Verify Step by Step”（PRM，2023）；Cobbe et al., “Training Verifiers to Solve Math Word Problems”（Best-of-N/ORM，2021）；Wang et al., “Self-Consistency Improves Chain of Thought Reasoning”（多数投票，2022）。

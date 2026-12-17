@@ -351,18 +351,18 @@ for e in range(E):
 
 ### 九、知识索引
 
-**所属位置**：Track `手撕·算法与实现`；Module `02.1.01 大模型架构研究`（KA-N-000059）。
+**所属位置**：Track `手撕·算法与实现`；Module `02.1.01 大模型架构研究`（[KA-N-000059](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000059)）。
 
-**前置节点**：`01.2.02 Transformer 与基础模型`（KA-N-000044）；`00.15 数值计算`（KA-N-000023）。
+**前置节点**：`01.2.02 Transformer 与基础模型`（[KA-N-000044](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000044)）；`00.15 数值计算`（[KA-N-000023](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000023)）。
 
 **本篇涉及的节点**
 
 | 节点 | 编号 | 在本文中对应什么 |
 |---|---|---|
-| 02.1.01 大模型架构研究 | KA-N-000059 | MoE 结构与负载均衡 |
-| 02.1.03 预训练 | KA-N-000061 | 训练稳定性与路由器塌缩 |
-| 02.2.06 分布式训练系统 | KA-N-000080 | 专家并行的背景 |
+| 02.1.01 大模型架构研究 | [KA-N-000059](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000059) | MoE 结构与负载均衡 |
+| 02.1.03 预训练 | [KA-N-000061](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000061) | 训练稳定性与路由器塌缩 |
+| 02.2.06 分布式训练系统 | [KA-N-000080](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000080) | 专家并行的背景 |
 
-**相邻节点**：`02.1.11 模型适配与压缩`（KA-N-000069）；`02.2.13 大模型推理优化`（KA-N-000087）。
+**相邻节点**：`02.1.11 模型适配与压缩`（[KA-N-000069](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000069)）；`02.2.13 大模型推理优化`（[KA-N-000087](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000087)）。
 
-**相关题**：`COD-001` GQA；`COD-009` RMSNorm+SwiGLU；`INF` 组 MoE 推理。
+**相关题**：[`COD-001`](<../COD/COD-001_支持 GQA、Causal Mask 与 KV Cache.md>) GQA；[`COD-009`](<../COD/COD-009_纯 PyTorch 实现 RMSNorm + SwiGLU FFN 及其反向传播.md>) RMSNorm+SwiGLU；`INF` 组 MoE 推理。

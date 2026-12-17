@@ -365,35 +365,35 @@ def build_observation(page):
 
 **所属位置**
 
-- Track：`01.1 AI 应用与 Agent 系统工程`（KA-N-000003）
-- Module：`01.1.03 Agent 架构`（KA-N-000026）
+- Track：`01.1 AI 应用与 Agent 系统工程`（[KA-N-000003](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000003)）
+- Module：`01.1.03 Agent 架构`（[KA-N-000026](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000026)）
 
 **前置节点**（读这篇之前应先有）
 
-- `01.2.08 视觉语言模型`（KA-N-000050）：VLM 能看什么、看错什么。
-- `01.2.07 多模态理解`（KA-N-000049）：图像与结构的联合表示。
-- `01.1.04 工具使用与函数调用`（KA-N-000027）：GUI 操作本质上也是一组工具。
+- `01.2.08 视觉语言模型`（[KA-N-000050](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000050)）：VLM 能看什么、看错什么。
+- `01.2.07 多模态理解`（[KA-N-000049](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000049)）：图像与结构的联合表示。
+- `01.1.04 工具使用与函数调用`（[KA-N-000027](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000027)）：GUI 操作本质上也是一组工具。
 
 **本篇涉及的节点**
 
 | 节点 | 编号 | 在本文中对应什么 |
 |---|---|---|
-| 01.1.03 Agent 架构 | KA-N-000026 | 四层架构与 Planner / Executor 分工 |
-| 01.2.08 视觉语言模型 | KA-N-000050 | Grounding 精度与 SoM 的作用 |
-| 01.2.07 多模态理解 | KA-N-000049 | 控件树与截图的融合输入 |
-| 02.2.13 大模型推理优化 | KA-N-000087 | 端侧量化模型的延迟与内存 |
-| 01.1.16 AI 安全与防护 | KA-N-000039 | 高危语义拦截与系统级确认 |
-| 01.1.13 人机交互与协同 | KA-N-000036 | 半屏确认与中断恢复的交互形态 |
+| 01.1.03 Agent 架构 | [KA-N-000026](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000026) | 四层架构与 Planner / Executor 分工 |
+| 01.2.08 视觉语言模型 | [KA-N-000050](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000050) | Grounding 精度与 SoM 的作用 |
+| 01.2.07 多模态理解 | [KA-N-000049](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000049) | 控件树与截图的融合输入 |
+| 02.2.13 大模型推理优化 | [KA-N-000087](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000087) | 端侧量化模型的延迟与内存 |
+| 01.1.16 AI 安全与防护 | [KA-N-000039](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000039) | 高危语义拦截与系统级确认 |
+| 01.1.13 人机交互与协同 | [KA-N-000036](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000036) | 半屏确认与中断恢复的交互形态 |
 
 **相邻节点**（读完可以接着看）
 
-- `01.1.10 Agent 运行时与执行`（KA-N-000033）：动作执行、超时与重试。
-- `01.1.14 AI 应用评测`（KA-N-000037）：点中率、错点率与任务成功率。
+- `01.1.10 Agent 运行时与执行`（[KA-N-000033](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000033)）：动作执行、超时与重试。
+- `01.1.14 AI 应用评测`（[KA-N-000037](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000037)）：点中率、错点率与任务成功率。
 
 **相关题**
 
-- `AGT-004` 切模型与流式重连——端云切换与首字延迟是同一类取舍。
-- `AGT-007` Harness 可靠性闭环——高危操作的确认与回执核对，在 GUI 场景的变体。
-- `AGT-005` MCP 与并发冲突——工具调用是 GUI 操作的另一条路径，边界在哪。
-- `RAG-002` 异构图文文档解析——同样是“结构不可靠时用视觉补”。
-- `AGT-016` 上下文腐化治理——页面上无关控件与弹窗，本质是对上下文的污染。
+- [`AGT-004`](<../AGT/AGT-004_对话中途切换底层大模型 & 流式输出断线重连设计.md>) 切模型与流式重连——端云切换与首字延迟是同一类取舍。
+- [`AGT-007`](<../AGT/AGT-007_Agent Harness 可靠性闭环.md>) Harness 可靠性闭环——高危操作的确认与回执核对，在 GUI 场景的变体。
+- [`AGT-005`](<../AGT/AGT-005_MCP 底层通信机制与多 Agent 并发改同一文件的冲突治理.md>) MCP 与并发冲突——工具调用是 GUI 操作的另一条路径，边界在哪。
+- [`RAG-002`](<../RAG/RAG-002_异构图文文档 RAG 解析与不确定时主动反问机制.md>) 异构图文文档解析——同样是“结构不可靠时用视觉补”。
+- [`AGT-016`](<../AGT/AGT-016_企业级协同 Agent 的跨源权限穿透与注意力腐化 治理.md>) 上下文腐化治理——页面上无关控件与弹窗，本质是对上下文的污染。

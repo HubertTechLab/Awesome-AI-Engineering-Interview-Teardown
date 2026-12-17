@@ -289,21 +289,21 @@ U_{\text{avg}}=\frac{\text{在线卡时}+\text{离线卡时}}{24\times\text{装�
 
 ### 九、知识索引
 
-**所属位置**：Track `平台与系统`；Module `02.2.19 资源管理与成本优化`（KA-N-000093）/ `02.2.06 分布式训练系统`（KA-N-000080）。
+**所属位置**：Track `平台与系统`；Module `02.2.19 资源管理与成本优化`（[KA-N-000093](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000093)）/ `02.2.06 分布式训练系统`（[KA-N-000080](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000080)）。
 
-**前置节点**：`02.2.09 训练框架与运行时`（KA-N-000083）；`02.2.12 推理架构`（KA-N-000086）。
+**前置节点**：`02.2.09 训练框架与运行时`（[KA-N-000083](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000083)）；`02.2.12 推理架构`（[KA-N-000086](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000086)）。
 
 **本篇涉及的节点**
 
 | 节点 | 编号 | 在本文中对应什么 |
 |---|---|---|
-| 02.2.19 资源管理与成本优化 | KA-N-000093 | 潮汐混部、利用率、成本 |
-| 02.2.06 分布式训练系统 | KA-N-000080 | RL rollout、checkpoint、抢占恢复 |
-| 02.2.12 推理架构 | KA-N-000086 | 同引擎填缝、连续批处理 |
-| 02.2.11 AI 存储与数据系统 | KA-N-000085 | 本地 NVMe 缓存、对象存储 |
+| 02.2.19 资源管理与成本优化 | [KA-N-000093](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000093) | 潮汐混部、利用率、成本 |
+| 02.2.06 分布式训练系统 | [KA-N-000080](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000080) | RL rollout、checkpoint、抢占恢复 |
+| 02.2.12 推理架构 | [KA-N-000086](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000086) | 同引擎填缝、连续批处理 |
+| 02.2.11 AI 存储与数据系统 | [KA-N-000085](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000085) | 本地 NVMe 缓存、对象存储 |
 
-**相邻节点**：`02.2.16 AI 基础设施可观测性`（KA-N-000090）；`01.1.17 AI 应用后端`（KA-N-000040）。
+**相邻节点**：`02.2.16 AI 基础设施可观测性`（[KA-N-000090](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000090)）；`01.1.17 AI 应用后端`（[KA-N-000040](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000040)）。
 
-**相关题**：`SYS-001` Token 级限流与流式计费；`SYS-005` 推理 API 网关与调度；`TRN` 组训练集群题。
+**相关题**：[`SYS-001`](<../SYS/SYS-001_全球分布式 LLM API 的 Token 级限流与流式计费系统设计.md>) Token 级限流与流式计费；[`SYS-005`](<../SYS/SYS-005_高并发多租户大模型推理 API 网关与调度系统设计.md>) 推理 API 网关与调度；`TRN` 组训练集群题。
 
 **参考资料**：Kubernetes + Volcano/Ray 弹性调度的公开文档；Chunked Prefill 与 Continuous Batching 的公开论文/工程博客；“Follow-the-Sun”多区域部署的公开实践；RDMA/RoCE 权重加载的公开工程讨论。

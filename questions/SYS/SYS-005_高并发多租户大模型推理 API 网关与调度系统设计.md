@@ -304,21 +304,21 @@ r_{\text{req}}=\min\left(\frac{\text{RPM}}{60},\ \frac{\text{ITPM}/60}{\bar n_{\
 
 ### 九、知识索引
 
-**所属位置**：Track `平台与系统`；Module `01.1.17 AI 应用后端`（KA-N-000040）/ `02.2.12 推理架构`（KA-N-000086）。
+**所属位置**：Track `平台与系统`；Module `01.1.17 AI 应用后端`（[KA-N-000040](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000040)）/ `02.2.12 推理架构`（[KA-N-000086](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000086)）。
 
-**前置节点**：`02.2.13 大模型推理优化`（KA-N-000087）；`02.2.19 资源管理与成本优化`（KA-N-000093）。
+**前置节点**：`02.2.13 大模型推理优化`（[KA-N-000087](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000087)）；`02.2.19 资源管理与成本优化`（[KA-N-000093](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000093)）。
 
 **本篇涉及的节点**
 
 | 节点 | 编号 | 在本文中对应什么 |
 |---|---|---|
-| 01.1.17 AI 应用后端 | KA-N-000040 | API 网关、多维限流 |
-| 02.2.12 推理架构 | KA-N-000086 | 连续批处理、Chunked Prefill |
-| 02.2.13 大模型推理优化 | KA-N-000087 | 前缀 KV 缓存、TTFT |
-| 02.2.16 AI 基础设施可观测性 | KA-N-000090 | 等待时间、SLO 指标 |
+| 01.1.17 AI 应用后端 | [KA-N-000040](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000040) | API 网关、多维限流 |
+| 02.2.12 推理架构 | [KA-N-000086](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000086) | 连续批处理、Chunked Prefill |
+| 02.2.13 大模型推理优化 | [KA-N-000087](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000087) | 前缀 KV 缓存、TTFT |
+| 02.2.16 AI 基础设施可观测性 | [KA-N-000090](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000090) | 等待时间、SLO 指标 |
 
 **相邻节点**：`SYS-001` Token 级限流与流式计费；`SYS-004` DRR 调度器；`SYS-003` 弹性调度。
 
-**相关题**：`SYS-001`、`SYS-004`、`SYS-002`（音视频流式）；`INF-005` PagedAttention 分页块。
+**相关题**：[`SYS-001`](<../SYS/SYS-001_全球分布式 LLM API 的 Token 级限流与流式计费系统设计.md>)、[`SYS-004`](<../SYS/SYS-004_多租户 LLM 请求的赤字轮询公平调度器.md>)、[`SYS-002`](<../SYS/SYS-002_端到端全双工实时语音与视频流交互架构.md>)（音视频流式）；[`INF-005`](<../INF/INF-005_vLLM PagedAttention 显存调度与高负载抢占权衡.md>) PagedAttention 分页块。
 
 **参考资料**：OpenAI API 的 Rate Limits 多维口径公开文档（RPM/TPM/并发）；vLLM Continuous Batching、PagedAttention 与 chunked prefill 公开论文/文档；SGLang RadixAttention 与路由公开文档；Little 定律排队论教材。

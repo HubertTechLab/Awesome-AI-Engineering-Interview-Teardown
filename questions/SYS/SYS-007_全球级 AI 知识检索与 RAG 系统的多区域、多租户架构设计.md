@@ -331,21 +331,21 @@ T_{\text{delete}} = T_{\text{block}} + T_{\text{compact}} + T_{\text{verify}} \l
 
 ### 九、知识索引
 
-**所属位置**：Track `平台与系统`；Module `02.2.11 AI 存储与数据系统`（KA-N-000085）/ `01.1.07 RAG 与知识系统`（KA-N-000030）。
+**所属位置**：Track `平台与系统`；Module `02.2.11 AI 存储与数据系统`（[KA-N-000085](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000085)）/ `01.1.07 RAG 与知识系统`（[KA-N-000030](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000030)）。
 
-**前置节点**：`01.1.07 RAG 与知识系统`（KA-N-000030）；`02.2.19 资源管理与成本优化`（KA-N-000093）。
+**前置节点**：`01.1.07 RAG 与知识系统`（[KA-N-000030](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000030)）；`02.2.19 资源管理与成本优化`（[KA-N-000093](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000093)）。
 
 **本篇涉及的节点**
 
 | 节点 | 编号 | 在本文中对应什么 |
 |---|---|---|
-| 02.2.11 AI 存储与数据系统 | KA-N-000085 | 冷热分层、DiskANN、Compaction |
-| 01.1.07 RAG 与知识系统 | KA-N-000030 | 向量+倒排混合检索、Embedding |
-| 02.2.19 资源管理与成本优化 | KA-N-000093 | 100 TB 级内存成本破局、热比例权衡 |
-| 01.1.16 AI 安全与防护 | KA-N-000039 | 数据驻留、GDPR 物理删除 |
+| 02.2.11 AI 存储与数据系统 | [KA-N-000085](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000085) | 冷热分层、DiskANN、Compaction |
+| 01.1.07 RAG 与知识系统 | [KA-N-000030](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000030) | 向量+倒排混合检索、Embedding |
+| 02.2.19 资源管理与成本优化 | [KA-N-000093](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000093) | 100 TB 级内存成本破局、热比例权衡 |
+| 01.1.16 AI 安全与防护 | [KA-N-000039](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000039) | 数据驻留、GDPR 物理删除 |
 
 **相邻节点**：`RAG-001` 高并发知识库一致性与雪崩；`SYS-005` 多租户推理网关；`SYS-001` 限流。
 
-**相关题**：`RAG-001` 高并发 RAG 知识库实时更新的一致性与雪崩难题；`EMB` 组具身数据管道；`SYS-003` 弹性调度。
+**相关题**：[`RAG-001`](<../RAG/RAG-001_高并发 RAG 知识库实时更新的一致性与雪崩难题.md>) 高并发 RAG 知识库实时更新的一致性与雪崩难题；`EMB` 组具身数据管道；[`SYS-003`](<../SYS/SYS-003_昼夜流量波动 10 倍的 GPU 集群弹性调度与潮汐混部架构.md>) 弹性调度。
 
 **参考资料**：DiskANN（NeurIPS 2019，微软）与 Vamana 图公开论文；Malkov & Yashunin HNSW 论文（TPAMI 2018）；SQ8/BQ 向量量化公开工程实践；GDPR Article 17 Right to erasure 与数据驻留公开合规说明；可参考开源向量库（Milvus、Qdrant、Vespa）关于 compaction 与删除的公开文档。

@@ -338,28 +338,28 @@ def dpo_loss_with_ties(pi_c, pi_r, ref_c, ref_r, is_tie, beta=0.1, eps=0.0):
 **所属位置**
 
 - Track：`手撕·算法与实现`
-- Module：`02.1.07 偏好优化`（KA-N-000065）
+- Module：`02.1.07 偏好优化`（[KA-N-000065](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000065)）
 
 **前置节点**
 
-- `00.04 机器学习基础`（KA-N-000012）：交叉熵与概率模型。
-- `00.02 优化`（KA-N-000010）：梯度与最优点。
+- `00.04 机器学习基础`（[KA-N-000012](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000012)）：交叉熵与概率模型。
+- `00.02 优化`（[KA-N-000010](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000010)）：梯度与最优点。
 
 **本篇涉及的节点**
 
 | 节点 | 编号 | 在本文中对应什么 |
 |---|---|---|
-| 02.1.07 偏好优化 | KA-N-000065 | DPO 公式、软标签 Tie 扩展 |
-| 02.1.10 对齐与安全训练 | KA-N-000068 | 偏好数据的质量与噪声 |
-| 00.15 数值计算 | KA-N-000023 | logsigmoid 的数值稳定 |
+| 02.1.07 偏好优化 | [KA-N-000065](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000065) | DPO 公式、软标签 Tie 扩展 |
+| 02.1.10 对齐与安全训练 | [KA-N-000068](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000068) | 偏好数据的质量与噪声 |
+| 00.15 数值计算 | [KA-N-000023](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000023) | logsigmoid 的数值稳定 |
 
 **相邻节点**
 
-- `02.1.08 大模型强化学习`（KA-N-000066）：DPO 与 PPO 的关系。
-- `02.1.06 监督微调`（KA-N-000064）：参考模型来自 SFT。
+- `02.1.08 大模型强化学习`（[KA-N-000066](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000066)）：DPO 与 PPO 的关系。
+- `02.1.06 监督微调`（[KA-N-000064](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000064)）：参考模型来自 SFT。
 
 **相关题**
 
 - `PFT` 组偏好优化题：DPO 的变体与失败模式。
-- `COD-009` RMSNorm+SwiGLU：另一道手撕实现。
+- [`COD-009`](<../COD/COD-009_纯 PyTorch 实现 RMSNorm + SwiGLU FFN 及其反向传播.md>) RMSNorm+SwiGLU：另一道手撕实现。
 - `EVL` 组评测题：偏好数据的标注噪声处理。

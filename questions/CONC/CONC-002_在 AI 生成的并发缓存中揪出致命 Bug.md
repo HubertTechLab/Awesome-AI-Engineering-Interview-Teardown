@@ -332,18 +332,18 @@ class FixedTTLCache:
 
 ### 九、知识索引
 
-**所属位置**：Track `手撕·并发与失败路径`；Module `01.1.17 AI 应用后端`（KA-N-000040）。
+**所属位置**：Track `手撕·并发与失败路径`；Module `01.1.17 AI 应用后端`（[KA-N-000040](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000040)）。
 
-**前置节点**：`00.08 系统与计算`（KA-N-000016）；`02.2.11 AI 存储与数据系统`（KA-N-000085）。
+**前置节点**：`00.08 系统与计算`（[KA-N-000016](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000016)）；`02.2.11 AI 存储与数据系统`（[KA-N-000085](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000085)）。
 
 **本篇涉及的节点**
 
 | 节点 | 编号 | 在本文中对应什么 |
 |---|---|---|
-| 01.1.17 AI 应用后端 | KA-N-000040 | 缓存服务与并发 |
-| 02.2.11 AI 存储与数据系统 | KA-N-000085 | TTL、淘汰策略 |
-| 00.03 编程与计算机科学 | KA-N-000011 | 锁、哈希、字典边界条件 |
+| 01.1.17 AI 应用后端 | [KA-N-000040](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000040) | 缓存服务与并发 |
+| 02.2.11 AI 存储与数据系统 | [KA-N-000085](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000085) | TTL、淘汰策略 |
+| 00.03 编程与计算机科学 | [KA-N-000011](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000011) | 锁、哈希、字典边界条件 |
 
-**相邻节点**：`01.1.15 Agent 可观测性与可靠性`（KA-N-000038）。
+**相邻节点**：`01.1.15 Agent 可观测性与可靠性`（[KA-N-000038](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000038)）。
 
 **相关题**：`CONC-009` 分布式 LRU+TTL+Singleflight；`CONC-003` KeyedExecutor。

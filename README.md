@@ -6,7 +6,7 @@
 
 - 📚 **全库总览**：共收录 **108** 道题目，覆盖 **13** 个技术方向，当前 **108 题已全部完成九段式深度解析**。
 - 🧪 **真跑可验**：核心手撕实现已提取为独立 Python 模块并附带 `pytest` 边界测试（见 [`solutions/`](solutions/README.md)）。
-- 🗺️ **知识图谱锚点**：每篇解析第九节均已标注 **AI Engineering Knowledge Atlas** 永久节点编号（`KA-N-xxxxxx`），知识地图仓库正式开源后将实现双向跳转联动。
+- 🗺️ **知识图谱联动**：每篇解析第九节均已标注并直连 **[AI Engineering Knowledge Atlas](https://github.com/HubertTechLab/AI-Engineering-Knowledge-Atlas)** 永久节点（`KA-N-xxxxxx`），点击即可跳转至[在线交互版知识地图](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/)对应节点；相关题支持站内相对跳转。
 - 📄 **许可与版权**：代码采用 [AGPL-3.0-or-later](LICENSE)（衍生分发或网络服务须开源）；文档内容采用 **All Rights Reserved**（保留所有权利，未经书面许可禁止转载、改编与商用，详见 [COPYRIGHT](COPYRIGHT)）。
 
 ---
@@ -114,5 +114,5 @@ pytest solutions/tests -v
 ## 🔗 HubertTechLab 生态关联
 
 - **HubertTechLab 主页**：[https://github.com/HubertTechLab](https://github.com/HubertTechLab)
-- **AI Engineering Knowledge Atlas（知识地图）**：🚧 即将开源，本仓库解析第 9 节中的 `KA-N-xxxxxx` 节点编号与知识地图一一对应。
-- **Awesome AI Engineering Projects**：🚧 筹备中，围绕可验证工程能力与 L2→L3 改造设计。
+- **AI Engineering Knowledge Atlas（知识地图）**：已开源 👉 [GitHub 仓库](https://github.com/HubertTechLab/AI-Engineering-Knowledge-Atlas) · [在线交互版（GitHub Pages）](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/)，本仓库解析第 9 节中的 `KA-N-xxxxxx` 均可直接跳转对应知识节点。
+- **Awesome AI Engineering Projects**：🚧 筹备中

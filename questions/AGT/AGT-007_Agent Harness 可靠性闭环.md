@@ -355,34 +355,34 @@ def execute_with_idempotency(intent, downstream, ledger):
 
 **所属位置**
 
-- Track：`01.1 AI 应用与 Agent 系统工程`（KA-N-000003）
-- Module：`01.1.10 Agent 运行时与执行`（KA-N-000033）
+- Track：`01.1 AI 应用与 Agent 系统工程`（[KA-N-000003](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000003)）
+- Module：`01.1.10 Agent 运行时与执行`（[KA-N-000033](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000033)）
 
 **前置节点**（读这篇之前应先有）
 
-- `01.1.04 工具使用与函数调用`（KA-N-000027）：工具契约与结构化返回。
-- `00.08 系统与计算`（KA-N-000016）：超时、重试、幂等的基本语义。
-- `01.1.05 Agent 工作流与编排`（KA-N-000028）：步骤标识从哪来。
+- `01.1.04 工具使用与函数调用`（[KA-N-000027](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000027)）：工具契约与结构化返回。
+- `00.08 系统与计算`（[KA-N-000016](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000016)）：超时、重试、幂等的基本语义。
+- `01.1.05 Agent 工作流与编排`（[KA-N-000028](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000028)）：步骤标识从哪来。
 
 **本篇涉及的节点**
 
 | 节点 | 编号 | 在本文中对应什么 |
 |---|---|---|
-| 01.1.10 Agent 运行时与执行 | KA-N-000033 | 四阶段执行壳与账本状态机 |
-| 01.1.16 AI 安全与防护 | KA-N-000039 | 授权分级、Session 取身份、越权防护 |
-| 01.1.13 人机交互与协同 | KA-N-000036 | R2 操作的挂起与人工确认 |
-| 01.1.15 Agent 可观测性与可靠性 | KA-N-000038 | 审计日志、对账与故障定位 |
-| 00.12 数据库与数据系统 | KA-N-000020 | 账本事务与状态一致性 |
+| 01.1.10 Agent 运行时与执行 | [KA-N-000033](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000033) | 四阶段执行壳与账本状态机 |
+| 01.1.16 AI 安全与防护 | [KA-N-000039](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000039) | 授权分级、Session 取身份、越权防护 |
+| 01.1.13 人机交互与协同 | [KA-N-000036](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000036) | R2 操作的挂起与人工确认 |
+| 01.1.15 Agent 可观测性与可靠性 | [KA-N-000038](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000038) | 审计日志、对账与故障定位 |
+| 00.12 数据库与数据系统 | [KA-N-000020](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000020) | 账本事务与状态一致性 |
 
 **相邻节点**（读完可以接着看）
 
-- `01.1.12 长时运行与有状态 Agent`（KA-N-000035）：挂起几分钟到几天的确认怎么持久化。
-- `01.1.17 AI 应用后端`（KA-N-000040）：账本与下游服务的部署边界。
+- `01.1.12 长时运行与有状态 Agent`（[KA-N-000035](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000035)）：挂起几分钟到几天的确认怎么持久化。
+- `01.1.17 AI 应用后端`（[KA-N-000040](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000040)）：账本与下游服务的部署边界。
 
 **相关题**
 
-- `AGT-001` Workflow 与 Agent 边界——同一套“状态要落盘”的思路，在任务级而非调用级。
-- `AGT-005` MCP 与并发冲突治理——CAS 的“提交时校验”与幂等的“按键复用”同源。
+- [`AGT-001`](<../AGT/AGT-001_Workflow 与 Agent 的边界划分、状态持久化及防死循环设计.md>) Workflow 与 Agent 边界——同一套“状态要落盘”的思路，在任务级而非调用级。
+- [`AGT-005`](<../AGT/AGT-005_MCP 底层通信机制与多 Agent 并发改同一文件的冲突治理.md>) MCP 与并发冲突治理——CAS 的“提交时校验”与幂等的“按键复用”同源。
 - `CONC-001` 并发限流、熔断与 DAG 编排的 Tool Executor——执行底座的另一半：流量与失败隔离。
 - `CONC-010` 优雅退避、抖动与死信隔离——重试策略该怎么设计才不引发雪崩。
-- `STO-001` 嵌套事务回滚与 Key 级 TTL——部分成功时补偿与回滚的存储侧实现。
+- [`STO-001`](<../STO/STO-001_支持嵌套事务回滚 + Key 级 TTL的内存 KV 引擎.md>) 嵌套事务回滚与 Key 级 TTL——部分成功时补偿与回滚的存储侧实现。

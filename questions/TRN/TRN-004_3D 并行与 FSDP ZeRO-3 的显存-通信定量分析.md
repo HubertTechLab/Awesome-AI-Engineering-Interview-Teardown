@@ -332,21 +332,21 @@ DP/FSDP 的是大块传输可重叠；TP 每层 4 次强同步、无法掩盖，
 
 ### 九、知识索引
 
-**所属位置**：Track `平台与系统`；Module `02.2.05 并行计算`（KA-N-000079）/ `02.2.06 分布式训练系统`（KA-N-000080）。
+**所属位置**：Track `平台与系统`；Module `02.2.05 并行计算`（[KA-N-000079](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000079)）/ `02.2.06 分布式训练系统`（[KA-N-000080](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000080)）。
 
-**前置节点**：`02.2.12 推理架构`（KA-N-000086）；`00.08 系统与计算`（KA-N-000016）。
+**前置节点**：`02.2.12 推理架构`（[KA-N-000086](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000086)）；`00.08 系统与计算`（[KA-N-000016](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000016)）。
 
 **本篇涉及的节点**
 
 | 节点 | 编号 | 在本文中对应什么 |
 |---|---|---|
-| 02.2.05 并行计算 | KA-N-000079 | TP/PP/DP、All-Reduce、P2P |
-| 02.2.06 分布式训练系统 | KA-N-000080 | ZeRO 三阶段、FSDP、显存与通信 |
-| 02.2.09 训练框架与运行时 | KA-N-000083 | PyTorch FSDP、预取与重叠 |
-| 02.2.12 推理架构 | KA-N-000086 | 权重分片、All-Gather 重物化 |
+| 02.2.05 并行计算 | [KA-N-000079](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000079) | TP/PP/DP、All-Reduce、P2P |
+| 02.2.06 分布式训练系统 | [KA-N-000080](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000080) | ZeRO 三阶段、FSDP、显存与通信 |
+| 02.2.09 训练框架与运行时 | [KA-N-000083](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000083) | PyTorch FSDP、预取与重叠 |
+| 02.2.12 推理架构 | [KA-N-000086](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000086) | 权重分片、All-Gather 重物化 |
 
 **相邻节点**：`TRN-003` 国产 NPU 通信适配；`TRN-006` 训练 Loss 尖峰；`TRN-005` 硬件静默错误。
 
-**相关题**：`TRN-001` 万卡集群监控；`TRN-003` 异构算力适配；`INF-005` PagedAttention。
+**相关题**：[`TRN-001`](<../TRN/TRN-001_万卡训练集群 Metrics 分布式采集聚合 & Kafka 并发消费防丢消息.md>) 万卡集群监控；[`TRN-003`](<../TRN/TRN-003_国产异构算力大模型训练与推理适配实战.md>) 异构算力适配；[`INF-005`](<../INF/INF-005_vLLM PagedAttention 显存调度与高负载抢占权衡.md>) PagedAttention。
 
 **参考资料**：ZeRO 论文（Rajbhandari et al., SC 2020）中的显存与通信表；PyTorch FSDP 官方文档（sharding、async prefetch）；Megatron-LM 关于 TP 通信与 NVLink 域的公开工程文档；1F1B pipeline 调度公开论文（PipeDream/GPipe）。

@@ -313,33 +313,33 @@ def publish(doc_id, chunks, version, db):
 
 **所属位置**
 
-- Track：`01.1 AI 应用与 Agent 系统工程`（KA-N-000003）
-- Module：`01.1.07 RAG 与知识系统`（KA-N-000030）
+- Track：`01.1 AI 应用与 Agent 系统工程`（[KA-N-000003](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000003)）
+- Module：`01.1.07 RAG 与知识系统`（[KA-N-000030](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000030)）
 
 **前置节点**（读这篇之前应先有）
 
-- `00.12 数据库与数据系统`（KA-N-000020）：MVCC 与版本语义，是“版本指针”的思路来源。
-- `01.1.07.01 文档切分与索引策略`（KA-N-000128）：切块是否稳定，决定段落 diff 的复用率。
-- `00.08 系统与计算`（KA-N-000016）：并发、保序与重试的基本概念。
+- `00.12 数据库与数据系统`（[KA-N-000020](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000020)）：MVCC 与版本语义，是“版本指针”的思路来源。
+- `01.1.07.01 文档切分与索引策略`（[KA-N-000128](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000128)）：切块是否稳定，决定段落 diff 的复用率。
+- `00.08 系统与计算`（[KA-N-000016](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000016)）：并发、保序与重试的基本概念。
 
 **本篇涉及的节点**
 
 | 节点 | 编号 | 在本文中对应什么 |
 |---|---|---|
-| 01.1.07 RAG 与知识系统 | KA-N-000030 | 增量更新的整条管线 |
-| 01.1.07.01 文档切分与索引策略 | KA-N-000128 | 段落切分与内容指纹复用 |
-| 00.12 数据库与数据系统 | KA-N-000020 | 版本指针、墓碑与段合并的代价 |
-| 01.1.18 AI 应用部署 | KA-N-000041 | 先写后切的两阶段发布与错峰清理 |
+| 01.1.07 RAG 与知识系统 | [KA-N-000030](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000030) | 增量更新的整条管线 |
+| 01.1.07.01 文档切分与索引策略 | [KA-N-000128](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000128) | 段落切分与内容指纹复用 |
+| 00.12 数据库与数据系统 | [KA-N-000020](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000020) | 版本指针、墓碑与段合并的代价 |
+| 01.1.18 AI 应用部署 | [KA-N-000041](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000041) | 先写后切的两阶段发布与错峰清理 |
 
 **相邻节点**（读完可以接着看）
 
-- `01.1.17 AI 应用后端`（KA-N-000040）：事件队列、削峰与死信处理。
-- `02.2.11 AI 存储与数据系统`（KA-N-000085）：大规模索引的存储布局与合并策略。
+- `01.1.17 AI 应用后端`（[KA-N-000040](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000040)）：事件队列、削峰与死信处理。
+- `02.2.11 AI 存储与数据系统`（[KA-N-000085](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000085)）：大规模索引的存储布局与合并策略。
 
 **相关题**
 
-- `RAG-003` ES 倒排 vs 向量检索与 RRF——本题的检索层基础，融合发生在它的下游。
-- `RAG-005` 长文档 RAG 的上下文丢失——切块策略是本题 diff 与复用的前提。
-- `SYS-007` 全球级多区域多租户 RAG 架构——把本题的更新链路放大到多区域。
+- [`RAG-003`](<../RAG/RAG-003_ES 倒排检索 vs 向量检索的得失，以及多路召回融合原理.md>) ES 倒排 vs 向量检索与 RRF——本题的检索层基础，融合发生在它的下游。
+- [`RAG-005`](<../RAG/RAG-005_长文档 RAG 的上下文丢失破局.md>) 长文档 RAG 的上下文丢失——切块策略是本题 diff 与复用的前提。
+- [`SYS-007`](<../SYS/SYS-007_全球级 AI 知识检索与 RAG 系统的多区域、多租户架构设计.md>) 全球级多区域多租户 RAG 架构——把本题的更新链路放大到多区域。
 - `CONC-009` 分布式推理缓存 LRU + TTL + Singleflight——同样是“缓存与真值的一致性”问题。
-- `AGT-007` Agent Harness 可靠性闭环——同一套“先写后切、失败可重试”的思路。
+- [`AGT-007`](<../AGT/AGT-007_Agent Harness 可靠性闭环.md>) Agent Harness 可靠性闭环——同一套“先写后切、失败可重试”的思路。

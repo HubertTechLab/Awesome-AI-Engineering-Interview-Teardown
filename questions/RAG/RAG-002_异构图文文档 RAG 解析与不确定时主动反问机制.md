@@ -301,34 +301,34 @@ def route(query, hits, slots_required):
 
 **所属位置**
 
-- Track：`01.1 AI 应用与 Agent 系统工程`（KA-N-000003）
-- Module：`01.1.07 RAG 与知识系统`（KA-N-000030）
+- Track：`01.1 AI 应用与 Agent 系统工程`（[KA-N-000003](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000003)）
+- Module：`01.1.07 RAG 与知识系统`（[KA-N-000030](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000030)）
 
 **前置节点**（读这篇之前应先有）
 
-- `01.2.07 多模态理解`（KA-N-000049）：图文混合内容怎么被理解与表示。
-- `01.2.08 视觉语言模型`（KA-N-000050）：VLM 的能力边界，决定了图注描述能信到什么程度。
-- `01.1.07.01 文档切分与索引策略`（KA-N-000128）：切块与父子索引都在这个节点下。
+- `01.2.07 多模态理解`（[KA-N-000049](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000049)）：图文混合内容怎么被理解与表示。
+- `01.2.08 视觉语言模型`（[KA-N-000050](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000050)）：VLM 的能力边界，决定了图注描述能信到什么程度。
+- `01.1.07.01 文档切分与索引策略`（[KA-N-000128](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000128)）：切块与父子索引都在这个节点下。
 
 **本篇涉及的节点**
 
 | 节点 | 编号 | 在本文中对应什么 |
 |---|---|---|
-| 01.1.07 RAG 与知识系统 | KA-N-000030 | 解析—召回—回答的整条链路 |
-| 01.2.08 视觉语言模型 | KA-N-000050 | 图片结构化描述与回答前的视觉核验 |
-| 01.1.13 人机交互与协同 | KA-N-000036 | 澄清式反问的交互形态与轮次上限 |
-| 01.1.14 AI 应用评测 | KA-N-000037 | 拒答准确率与澄清后解决率的度量 |
-| 01.1.07.01 文档切分与索引策略 | KA-N-000128 | 父子索引与跨页表头缝合 |
+| 01.1.07 RAG 与知识系统 | [KA-N-000030](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000030) | 解析—召回—回答的整条链路 |
+| 01.2.08 视觉语言模型 | [KA-N-000050](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000050) | 图片结构化描述与回答前的视觉核验 |
+| 01.1.13 人机交互与协同 | [KA-N-000036](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000036) | 澄清式反问的交互形态与轮次上限 |
+| 01.1.14 AI 应用评测 | [KA-N-000037](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000037) | 拒答准确率与澄清后解决率的度量 |
+| 01.1.07.01 文档切分与索引策略 | [KA-N-000128](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000128) | 父子索引与跨页表头缝合 |
 
 **相邻节点**（读完可以接着看）
 
-- `01.1.08 上下文工程`（KA-N-000031）：图文混合候选怎么塞进有限的上下文。
-- `03.2.04 预测性维护与故障诊断`（KA-N-000118）：本题的场景原型，工业设备问答。
+- `01.1.08 上下文工程`（[KA-N-000031](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000031)）：图文混合候选怎么塞进有限的上下文。
+- `03.2.04 预测性维护与故障诊断`（[KA-N-000118](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000118)）：本题的场景原型，工业设备问答。
 
 **相关题**
 
-- `RAG-003` ES 倒排 vs 向量检索与 RRF——本题的检索与融合层。
-- `RAG-005` 长文档 RAG 的上下文丢失——切块策略与本题的父子索引是同一问题的两种解法。
-- `RAG-006` 多模态表格结构化解析与跨页表头缝合——把本文例 3 单独展开成手撕题。
-- `EVL-003` 幻觉率的统计口径——本题“拒答”效果的度量方式。
-- `AGT-006` 带 ACL 的企业级多源知识库 Agent——权限过滤会改变召回分布，直接影响门控阈值。
+- [`RAG-003`](<../RAG/RAG-003_ES 倒排检索 vs 向量检索的得失，以及多路召回融合原理.md>) ES 倒排 vs 向量检索与 RRF——本题的检索与融合层。
+- [`RAG-005`](<../RAG/RAG-005_长文档 RAG 的上下文丢失破局.md>) 长文档 RAG 的上下文丢失——切块策略与本题的父子索引是同一问题的两种解法。
+- [`RAG-006`](<../RAG/RAG-006_多模态文档表格结构化解析与跨页表头自动缝合.md>) 多模态表格结构化解析与跨页表头缝合——把本文例 3 单独展开成手撕题。
+- [`EVL-003`](<../EVL/EVL-003_幻觉率从 15% 降到 3% 是怎么算的？如何区分过时与幻觉？.md>) 幻觉率的统计口径——本题“拒答”效果的度量方式。
+- [`AGT-006`](<../AGT/AGT-006_带权限控制的企业级多源知识库 Agent 系统设计.md>) 带 ACL 的企业级多源知识库 Agent——权限过滤会改变召回分布，直接影响门控阈值。

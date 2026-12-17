@@ -305,19 +305,19 @@ flowchart LR
 
 ### 九、知识索引
 
-**所属位置**：Track `推理引擎与算力`；Module `02.2.02 GPU 编程`（KA-N-000076）/ `02.2.03 算子工程`（KA-N-000077）。
+**所属位置**：Track `推理引擎与算力`；Module `02.2.02 GPU 编程`（[KA-N-000076](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000076)）/ `02.2.03 算子工程`（[KA-N-000077](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000077)）。
 
-**前置节点**：`01.2.02 Transformer 与基础模型`（KA-N-000044）；`02.1.03 预训练`（KA-N-000061）。
+**前置节点**：`01.2.02 Transformer 与基础模型`（[KA-N-000044](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000044)）；`02.1.03 预训练`（[KA-N-000061](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000061)）。
 
 **本篇涉及的节点**
 
 | 节点 | 编号 | 在本文中对应什么 |
 |---|---|---|
-| 02.2.02 GPU 编程 | KA-N-000076 | kernel launch、SM 填满率、内存层次 |
-| 02.2.03 算子工程 | KA-N-000077 | QKV 合并 GEMM、融合算子 |
-| 02.1.03 预训练 | KA-N-000061 | 学习率调度、WSD、训练稳定性 |
-| 02.1.04 训练数据工程 | KA-N-000062 | 数据重复导致的末段震荡 |
+| 02.2.02 GPU 编程 | [KA-N-000076](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000076) | kernel launch、SM 填满率、内存层次 |
+| 02.2.03 算子工程 | [KA-N-000077](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000077) | QKV 合并 GEMM、融合算子 |
+| 02.1.03 预训练 | [KA-N-000061](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000061) | 学习率调度、WSD、训练稳定性 |
+| 02.1.04 训练数据工程 | [KA-N-000062](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000062) | 数据重复导致的末段震荡 |
 
-**相邻节点**：`00.05 深度学习基础`（KA-N-000013）——优化器动力学；`02.2.13 大模型推理优化`（KA-N-000087）。
+**相邻节点**：`00.05 深度学习基础`（[KA-N-000013](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000013)）——优化器动力学；`02.2.13 大模型推理优化`（[KA-N-000087](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000087)）。
 
-**相关题**：`COD-011` FlashAttention 与在线 softmax；`COD-010` 矩阵乘分块与算术强度；`INF-001` MoE 与 MLA。
+**相关题**：[`COD-011`](<../COD/COD-011_用两层前馈神经网络精确构造 1-最近邻分类器.md>) FlashAttention 与在线 softmax；[`COD-010`](<../COD/COD-010_Online Softmax 与分块 FlashAttention 核心前向循环.md>) 矩阵乘分块与算术强度；[`INF-001`](<../INF/INF-001_MoE 与 MLA 架构的底层收益与真实代价.md>) MoE 与 MLA。

@@ -390,29 +390,29 @@ return self.wo(out), present_kv
 **所属位置**
 
 - Track：`手撕·算法与实现`
-- Module：`01.2.02 Transformer 与基础模型`（KA-N-000044）
+- Module：`01.2.02 Transformer 与基础模型`（[KA-N-000044](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000044)）
 
 **前置节点**
 
-- `00.03 编程与计算机科学`（KA-N-000011）：张量与内存布局。
-- `01.2.02 Transformer 与基础模型`（KA-N-000044）：Attention 公式。
+- `00.03 编程与计算机科学`（[KA-N-000011](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000011)）：张量与内存布局。
+- `01.2.02 Transformer 与基础模型`（[KA-N-000044](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000044)）：Attention 公式。
 
 **本篇涉及的节点**
 
 | 节点 | 编号 | 在本文中对应什么 |
 |---|---|---|
-| 01.2.02 Transformer 与基础模型 | KA-N-000044 | MHA/GQA 结构与因果掩码 |
-| 02.2.13 大模型推理优化 | KA-N-000087 | KV Cache 与 Prefill/Decode |
-| 02.1.01 大模型架构研究 | KA-N-000059 | GQA 的架构取舍 |
+| 01.2.02 Transformer 与基础模型 | [KA-N-000044](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000044) | MHA/GQA 结构与因果掩码 |
+| 02.2.13 大模型推理优化 | [KA-N-000087](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000087) | KV Cache 与 Prefill/Decode |
+| 02.1.01 大模型架构研究 | [KA-N-000059](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000059) | GQA 的架构取舍 |
 
 **相邻节点**
 
-- `02.2.12 推理架构`（KA-N-000086）：KV Cache 的显存管理。
-- `02.2.03 算子工程`（KA-N-000077）：FlashAttention 与融合算子。
+- `02.2.12 推理架构`（[KA-N-000086](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000086)）：KV Cache 的显存管理。
+- `02.2.03 算子工程`（[KA-N-000077](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000077)）：FlashAttention 与融合算子。
 
 **相关题**
 
-- `COD-010` Online Softmax 与 FlashAttention：Attention 的 IO 优化视角。
-- `COD-009` RMSNorm + SwiGLU：同一 Transformer 里的其他模块。
-- `COD-005` RoPE 与 YaRN：位置编码在解码阶段的处理。
+- [`COD-010`](<../COD/COD-010_Online Softmax 与分块 FlashAttention 核心前向循环.md>) Online Softmax 与 FlashAttention：Attention 的 IO 优化视角。
+- [`COD-009`](<../COD/COD-009_纯 PyTorch 实现 RMSNorm + SwiGLU FFN 及其反向传播.md>) RMSNorm + SwiGLU：同一 Transformer 里的其他模块。
+- [`COD-005`](<../COD/COD-005_RoPE PyTorch 实现与 YaRN 长文本外推原理.md>) RoPE 与 YaRN：位置编码在解码阶段的处理。
 - `INF` 组推理优化题：KV Cache 的工程化。

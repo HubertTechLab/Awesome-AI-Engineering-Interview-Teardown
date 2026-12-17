@@ -304,33 +304,33 @@ def conflict(q1, q2):
 
 **所属位置**
 
-- Track：`01.1 AI 应用与 Agent 系统工程`（KA-N-000003）
-- Module：`01.1.07 RAG 与知识系统`（KA-N-000030）
+- Track：`01.1 AI 应用与 Agent 系统工程`（[KA-N-000003](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000003)）
+- Module：`01.1.07 RAG 与知识系统`（[KA-N-000030](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000030)）
 
 **前置节点**（读这篇之前应先有）
 
-- `00.12 数据库与数据系统`（KA-N-000020）：缓存、键设计与失效策略的基础。
-- `01.1.08 上下文工程`（KA-N-000031）：多轮对话里的指代与上下文改写。
-- `01.1.07.01 文档切分与索引策略`（KA-N-000128）：向量索引的召回行为，决定了候选质量。
+- `00.12 数据库与数据系统`（[KA-N-000020](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000020)）：缓存、键设计与失效策略的基础。
+- `01.1.08 上下文工程`（[KA-N-000031](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000031)）：多轮对话里的指代与上下文改写。
+- `01.1.07.01 文档切分与索引策略`（[KA-N-000128](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000128)）：向量索引的召回行为，决定了候选质量。
 
 **本篇涉及的节点**
 
 | 节点 | 编号 | 在本文中对应什么 |
 |---|---|---|
-| 01.1.07 RAG 与知识系统 | KA-N-000030 | 语义缓存在检索链路中的位置 |
-| 01.1.08 上下文工程 | KA-N-000031 | 指代消解改写，残句不直接查缓存 |
-| 01.1.17 AI 应用后端 | KA-N-000040 | 缓存键、穿透雪崩与快速清除 |
-| 01.1.14 AI 应用评测 | KA-N-000037 | 同义/不同义标注集与阈值校准 |
+| 01.1.07 RAG 与知识系统 | [KA-N-000030](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000030) | 语义缓存在检索链路中的位置 |
+| 01.1.08 上下文工程 | [KA-N-000031](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000031) | 指代消解改写，残句不直接查缓存 |
+| 01.1.17 AI 应用后端 | [KA-N-000040](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000040) | 缓存键、穿透雪崩与快速清除 |
+| 01.1.14 AI 应用评测 | [KA-N-000037](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000037) | 同义/不同义标注集与阈值校准 |
 
 **相邻节点**（读完可以接着看）
 
-- `01.1.15 Agent 可观测性与可靠性`（KA-N-000038）：缓存命中率之外，还要监控错答率。
-- `02.2.13 大模型推理优化`（KA-N-000087）：缓存省下来的到底是哪一段算力。
+- `01.1.15 Agent 可观测性与可靠性`（[KA-N-000038](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000038)）：缓存命中率之外，还要监控错答率。
+- `02.2.13 大模型推理优化`（[KA-N-000087](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000087)）：缓存省下来的到底是哪一段算力。
 
 **相关题**
 
-- `RAG-003` ES 倒排 vs 向量检索与 RRF——同一个“相似不等于相关”的机制，在那里表现为排序融合。
-- `RAG-005` 长文档 RAG 的上下文丢失——切片缺上下文会让向量更“糊”，直接推高假阳性。
-- `SYS-005` 高并发多租户推理 API 网关——租户隔离与配额，和本题的缓存命名空间是同构问题。
-- `EVL-003` 幻觉率的统计口径——缓存错答要不要计入幻觉，取决于你的定义。
-- `AGT-016` 企业级协同 Agent 的跨源权限穿透——权限不同则答案不同，缓存键必须体现。
+- [`RAG-003`](<../RAG/RAG-003_ES 倒排检索 vs 向量检索的得失，以及多路召回融合原理.md>) ES 倒排 vs 向量检索与 RRF——同一个“相似不等于相关”的机制，在那里表现为排序融合。
+- [`RAG-005`](<../RAG/RAG-005_长文档 RAG 的上下文丢失破局.md>) 长文档 RAG 的上下文丢失——切片缺上下文会让向量更“糊”，直接推高假阳性。
+- [`SYS-005`](<../SYS/SYS-005_高并发多租户大模型推理 API 网关与调度系统设计.md>) 高并发多租户推理 API 网关——租户隔离与配额，和本题的缓存命名空间是同构问题。
+- [`EVL-003`](<../EVL/EVL-003_幻觉率从 15% 降到 3% 是怎么算的？如何区分过时与幻觉？.md>) 幻觉率的统计口径——缓存错答要不要计入幻觉，取决于你的定义。
+- [`AGT-016`](<../AGT/AGT-016_企业级协同 Agent 的跨源权限穿透与注意力腐化 治理.md>) 企业级协同 Agent 的跨源权限穿透——权限不同则答案不同，缓存键必须体现。

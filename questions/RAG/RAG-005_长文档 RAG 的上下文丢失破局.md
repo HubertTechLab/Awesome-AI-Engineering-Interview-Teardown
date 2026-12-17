@@ -308,33 +308,33 @@ for span in spans(doc):
 
 **所属位置**
 
-- Track：`01.1 AI 应用与 Agent 系统工程`（KA-N-000003）
-- Module：`01.1.07 RAG 与知识系统`（KA-N-000030）
+- Track：`01.1 AI 应用与 Agent 系统工程`（[KA-N-000003](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000003)）
+- Module：`01.1.07 RAG 与知识系统`（[KA-N-000030](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000030)）
 
 **前置节点**（读这篇之前应先有）
 
-- `01.1.07.01 文档切分与索引策略`（KA-N-000128）：切块与索引是本题所有方案的起点。
-- `01.2.02 Transformer 与基础模型`（KA-N-000044）：双向注意力与长窗口，是 Late Chunking 能成立的前提。
-- `01.1.08 上下文工程`（KA-N-000031）：什么该进上下文、以什么形式进。
+- `01.1.07.01 文档切分与索引策略`（[KA-N-000128](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000128)）：切块与索引是本题所有方案的起点。
+- `01.2.02 Transformer 与基础模型`（[KA-N-000044](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000044)）：双向注意力与长窗口，是 Late Chunking 能成立的前提。
+- `01.1.08 上下文工程`（[KA-N-000031](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000031)）：什么该进上下文、以什么形式进。
 
 **本篇涉及的节点**
 
 | 节点 | 编号 | 在本文中对应什么 |
 |---|---|---|
-| 01.1.07 RAG 与知识系统 | KA-N-000030 | 上下文丢失与两条修补路线 |
-| 01.1.07.01 文档切分与索引策略 | KA-N-000128 | 切块顺序决定上下文进文本还是进向量 |
-| 01.1.08 上下文工程 | KA-N-000031 | 背景前缀的写法与边界 |
-| 01.1.05 Agent 工作流与编排 | KA-N-000028 | Agentic 迭代检索的轮次与预算控制 |
+| 01.1.07 RAG 与知识系统 | [KA-N-000030](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000030) | 上下文丢失与两条修补路线 |
+| 01.1.07.01 文档切分与索引策略 | [KA-N-000128](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000128) | 切块顺序决定上下文进文本还是进向量 |
+| 01.1.08 上下文工程 | [KA-N-000031](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000031) | 背景前缀的写法与边界 |
+| 01.1.05 Agent 工作流与编排 | [KA-N-000028](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000028) | Agentic 迭代检索的轮次与预算控制 |
 
 **相邻节点**（读完可以接着看）
 
-- `01.2.09 多模态表示与融合`（KA-N-000051）：表示层的池化与融合，是 late chunking 的同一套思路。
-- `02.2.13 大模型推理优化`（KA-N-000087）：前缀缓存与长上下文推理的成本结构。
+- `01.2.09 多模态表示与融合`（[KA-N-000051](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000051)）：表示层的池化与融合，是 late chunking 的同一套思路。
+- `02.2.13 大模型推理优化`（[KA-N-000087](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000087)）：前缀缓存与长上下文推理的成本结构。
 
 **相关题**
 
-- `RAG-002` 异构图文 RAG 与主动反问——父子索引是“切片回溯上下文”的另一条路。
-- `RAG-003` ES 倒排 vs 向量检索与 RRF——本题里“对 BM25 是否有帮助”的差异，根在这里。
-- `RAG-006` 跨页表格缝合——表格场景下的上下文丢失，需要另一种补法。
-- `SYS-007` 多区域多租户 RAG 架构——把本题的建库成本放大到百亿切片。
-- `RAG-001` 高并发 RAG 实时更新——背景前缀让增量更新变贵，两者要一起算账。
+- [`RAG-002`](<../RAG/RAG-002_异构图文文档 RAG 解析与不确定时主动反问机制.md>) 异构图文 RAG 与主动反问——父子索引是“切片回溯上下文”的另一条路。
+- [`RAG-003`](<../RAG/RAG-003_ES 倒排检索 vs 向量检索的得失，以及多路召回融合原理.md>) ES 倒排 vs 向量检索与 RRF——本题里“对 BM25 是否有帮助”的差异，根在这里。
+- [`RAG-006`](<../RAG/RAG-006_多模态文档表格结构化解析与跨页表头自动缝合.md>) 跨页表格缝合——表格场景下的上下文丢失，需要另一种补法。
+- [`SYS-007`](<../SYS/SYS-007_全球级 AI 知识检索与 RAG 系统的多区域、多租户架构设计.md>) 多区域多租户 RAG 架构——把本题的建库成本放大到百亿切片。
+- [`RAG-001`](<../RAG/RAG-001_高并发 RAG 知识库实时更新的一致性与雪崩难题.md>) 高并发 RAG 实时更新——背景前缀让增量更新变贵，两者要一起算账。

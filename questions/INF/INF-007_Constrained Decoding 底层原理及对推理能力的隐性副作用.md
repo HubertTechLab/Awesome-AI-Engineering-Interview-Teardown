@@ -318,21 +318,21 @@ Tam 等人（EMNLP 2024）的实验与这两个对照一致：格式限制越严
 
 ### 九、知识索引
 
-**所属位置**：Track `推理引擎与算力`；Module `02.2.13 大模型推理优化`（KA-N-000087）/ `01.1.04 工具使用与函数调用`（KA-N-000027）。
+**所属位置**：Track `推理引擎与算力`；Module `02.2.13 大模型推理优化`（[KA-N-000087](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000087)）/ `01.1.04 工具使用与函数调用`（[KA-N-000027](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000027)）。
 
-**前置节点**：`02.2.12 推理架构`（KA-N-000086）；`01.2.02 Transformer 与基础模型`（KA-N-000044）。
+**前置节点**：`02.2.12 推理架构`（[KA-N-000086](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000086)）；`01.2.02 Transformer 与基础模型`（[KA-N-000044](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000044)）。
 
 **本篇涉及的节点**
 
 | 节点 | 编号 | 在本文中对应什么 |
 |---|---|---|
-| 02.2.13 大模型推理优化 | KA-N-000087 | 受限解码、跳跃解码、与推理的交互 |
-| 01.1.04 工具使用与函数调用 | KA-N-000027 | 结构化 JSON 输出保证 |
-| 01.1.08 上下文工程 | KA-N-000031 | Schema 字段顺序、思考与输出分离 |
-| 02.2.02 GPU 编程 | KA-N-000076 | CPU-GPU 重叠、位图与 kernel |
+| 02.2.13 大模型推理优化 | [KA-N-000087](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000087) | 受限解码、跳跃解码、与推理的交互 |
+| 01.1.04 工具使用与函数调用 | [KA-N-000027](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000027) | 结构化 JSON 输出保证 |
+| 01.1.08 上下文工程 | [KA-N-000031](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000031) | Schema 字段顺序、思考与输出分离 |
+| 02.2.02 GPU 编程 | [KA-N-000076](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000076) | CPU-GPU 重叠、位图与 kernel |
 
-**相邻节点**：`01.1.16 AI 安全与防护`（KA-N-000039）——输出约束与可靠性。
+**相邻节点**：`01.1.16 AI 安全与防护`（[KA-N-000039](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000039)）——输出约束与可靠性。
 
-**相关题**：`INF-004` GPU 算子优化（重叠思想）；`INF-006` 动态路由；`CONC-010` 带退避、抖动与毒丸隔离的异步批量推理引擎。
+**相关题**：[`INF-004`](<../INF/INF-004_GPU 算子优化核心.md>) GPU 算子优化（重叠思想）；[`INF-006`](<../INF/INF-006_推理模型太慢太贵，如何设计动态路由把成本打下来？.md>) 动态路由；`CONC-010` 带退避、抖动与毒丸隔离的异步批量推理引擎。
 
 **参考资料**：XGrammar 论文（arXiv:2411.15100）：<40 µs 单 token mask、TPOT 44.2→6.8 ms、上下文相关 token 1134→120；Tam 等，EMNLP 2024，《Let Me Speak Freely?》（arXiv:2408.02442）：格式限制越严推理下降越大、键顺序影响。

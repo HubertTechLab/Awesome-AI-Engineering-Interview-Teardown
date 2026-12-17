@@ -542,21 +542,21 @@ Python 字符串支持大于 `\uffff` 的码点，会漏键；用 `startswith` �
 
 ### 九、知识索引
 
-**所属位置**：Track `手撕 · 内存存储与事务`；相关 Module `02.2.11 AI 存储与数据系统`（KA-N-000085）/ `01.1.07 RAG 与知识系统`（KA-N-000030）。
+**所属位置**：Track `手撕 · 内存存储与事务`；相关 Module `02.2.11 AI 存储与数据系统`（[KA-N-000085](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000085)）/ `01.1.07 RAG 与知识系统`（[KA-N-000030](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000030)）。
 
-**前置节点**：`00.03 编程与计算机科学`（KA-N-000011）；`00.08 系统与计算`（KA-N-000016）。
+**前置节点**：`00.03 编程与计算机科学`（[KA-N-000011](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000011)）；`00.08 系统与计算`（[KA-N-000016](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000016)）。
 
 **本篇涉及的节点**
 
 | 节点 | 编号 | 在本文中对应什么 |
 |---|---|---|
-| 02.2.11 AI 存储与数据系统 | KA-N-000085 | 内存 KV、快照持久化、崩溃原子 |
-| 01.1.07 RAG 与知识系统 | KA-N-000030 | 前缀索引/文档检索 |
-| 00.03 编程与计算机科学 | KA-N-000011 | bisect、有序列表、Unicode 字符串 |
-| 00.08 系统与计算 | KA-N-000016 | fsync、页缓存、原子 rename |
+| 02.2.11 AI 存储与数据系统 | [KA-N-000085](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000085) | 内存 KV、快照持久化、崩溃原子 |
+| 01.1.07 RAG 与知识系统 | [KA-N-000030](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000030) | 前缀索引/文档检索 |
+| 00.03 编程与计算机科学 | [KA-N-000011](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000011) | bisect、有序列表、Unicode 字符串 |
+| 00.08 系统与计算 | [KA-N-000016](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000016) | fsync、页缓存、原子 rename |
 
 **相邻节点**：`STO-001` 嵌套事务与 TTL；`STO-003` 版本树与分支；`SYS-006` 显存与 PagedAttention。
 
-**相关题**：`STO-001`、`STO-003`。
+**相关题**：[`STO-001`](<../STO/STO-001_支持嵌套事务回滚 + Key 级 TTL的内存 KV 引擎.md>)、[`STO-003`](<../STO/STO-003_支持任意深度嵌套回滚与并发隔离的内存版本树存储.md>)。
 
 **参考资料**：Python `bisect` / `os.replace` / `tempfile` 官方文档；POSIX `fsync` 与 rename 原子性说明；LevelDB/RocksDB 写临时文件与 MANIFEST 设计；Rust `BTreeMap` / `SortedList` 实现讨论；`solutions/sto/sto_002_prefix_scan_snapshot.py`（本题实跑代码）。

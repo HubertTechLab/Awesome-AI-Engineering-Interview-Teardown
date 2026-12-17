@@ -447,21 +447,21 @@ DRR 是长期公平；队列长短、快进、清空都会让瞬时份额偏离�
 
 ### 九、知识索引
 
-**所属位置**：Track `平台与系统`；Module `01.1.17 AI 应用后端`（KA-N-000040）/ `02.2.19 资源管理与成本优化`（KA-N-000093）。
+**所属位置**：Track `平台与系统`；Module `01.1.17 AI 应用后端`（[KA-N-000040](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000040)）/ `02.2.19 资源管理与成本优化`（[KA-N-000093](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000093)）。
 
-**前置节点**：`00.03 编程与计算机科学`（KA-N-000011）；`02.2.12 推理架构`（KA-N-000086）。
+**前置节点**：`00.03 编程与计算机科学`（[KA-N-000011](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000011)）；`02.2.12 推理架构`（[KA-N-000086](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000086)）。
 
 **本篇涉及的节点**
 
 | 节点 | 编号 | 在本文中对应什么 |
 |---|---|---|
-| 01.1.17 AI 应用后端 | KA-N-000040 | 多租户队列与优先级调度 |
-| 02.2.19 资源管理与成本优化 | KA-N-000093 | 配额、权重、公平份额 |
-| 00.03 编程与计算机科学 | KA-N-000011 | deque、均摊复杂度 |
-| 02.2.12 推理架构 | KA-N-000086 | 请求排队与批处理调度 |
+| 01.1.17 AI 应用后端 | [KA-N-000040](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000040) | 多租户队列与优先级调度 |
+| 02.2.19 资源管理与成本优化 | [KA-N-000093](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000093) | 配额、权重、公平份额 |
+| 00.03 编程与计算机科学 | [KA-N-000011](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000011) | deque、均摊复杂度 |
+| 02.2.12 推理架构 | [KA-N-000086](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000086) | 请求排队与批处理调度 |
 
 **相邻节点**：`SYS-001` Token 级限流；`SYS-005` 推理 API 网关与调度。
 
-**相关题**：`SYS-001` 全球 Token 级限流与流式计费；`SYS-005` 高并发多租户推理 API 网关。
+**相关题**：[`SYS-001`](<../SYS/SYS-001_全球分布式 LLM API 的 Token 级限流与流式计费系统设计.md>) 全球 Token 级限流与流式计费；[`SYS-005`](<../SYS/SYS-005_高并发多租户大模型推理 API 网关与调度系统设计.md>) 高并发多租户推理 API 网关。
 
 **参考资料与可运行代码**：完整实现与测试见仓库 `solutions/sys/sys_004_drr_scheduler.py` 与 `solutions/tests/test_sys_modules.py`（`pytest solutions/tests/test_sys_modules.py -v`，7 passed）；算法原始出处 Shreedhar & Varghese（1995）DRR 论文。

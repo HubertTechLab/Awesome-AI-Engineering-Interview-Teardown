@@ -327,21 +327,21 @@ prompt 有 1000 个 token，16 路并行采样生成到 256 个 token。没有 C
 
 ### 九、知识索引
 
-**所属位置**：Track `推理引擎与算力`；Module `02.2.12 推理架构`（KA-N-000086）。
+**所属位置**：Track `推理引擎与算力`；Module `02.2.12 推理架构`（[KA-N-000086](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000086)）。
 
-**前置节点**：`02.2.13 大模型推理优化`（KA-N-000087）；`00.08 系统与计算`（KA-N-000016）。
+**前置节点**：`02.2.13 大模型推理优化`（[KA-N-000087](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000087)）；`00.08 系统与计算`（[KA-N-000016](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000016)）。
 
 **本篇涉及的节点**
 
 | 节点 | 编号 | 在本文中对应什么 |
 |---|---|---|
-| 02.2.12 推理架构 | KA-N-000086 | PagedAttention、Continuous Batching |
-| 02.2.13 大模型推理优化 | KA-N-000087 | 抢占、前缀缓存、CHUNKED PREFILL |
-| 02.2.11 AI 存储与数据系统 | KA-N-000085 | KV 分层与主机内存 |
-| 02.2.19 资源管理与成本优化 | KA-N-000093 | 显存利用率与调度权衡 |
+| 02.2.12 推理架构 | [KA-N-000086](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000086) | PagedAttention、Continuous Batching |
+| 02.2.13 大模型推理优化 | [KA-N-000087](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000087) | 抢占、前缀缓存、CHUNKED PREFILL |
+| 02.2.11 AI 存储与数据系统 | [KA-N-000085](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000085) | KV 分层与主机内存 |
+| 02.2.19 资源管理与成本优化 | [KA-N-000093](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000093) | 显存利用率与调度权衡 |
 
-**相邻节点**：`02.2.16 AI 基础设施可观测性`（KA-N-000090）——显存碎片与抢占指标的监控。
+**相邻节点**：`02.2.16 AI 基础设施可观测性`（[KA-N-000090](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000090)）——显存碎片与抢占指标的监控。
 
-**相关题**：`INF-002` 百万级上下文的显存与延迟；`INF-001` MoE 与 MLA；`CONC-009` 推理缓存 LRU + 单飞。
+**相关题**：[`INF-002`](<../INF/INF-002_百万级上下文推理的显存与延迟破局.md>) 百万级上下文的显存与延迟；[`INF-001`](<../INF/INF-001_MoE 与 MLA 架构的底层收益与真实代价.md>) MoE 与 MLA；`CONC-009` 推理缓存 LRU + 单飞。
 
 **参考资料**：vLLM 调度器文档（`preemption_mode`：默认 recomputation，多序列组用 swapping）；vLLM PagedAttention 论文与 vLLM 论文的碎片与吞吐数字。

@@ -368,34 +368,34 @@ def release(vm):
 
 **所属位置**
 
-- Track：`01.1 AI 应用与 Agent 系统工程`（KA-N-000003）
-- Module：`01.1.10 Agent 运行时与执行`（KA-N-000033）
+- Track：`01.1 AI 应用与 Agent 系统工程`（[KA-N-000003](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000003)）
+- Module：`01.1.10 Agent 运行时与执行`（[KA-N-000033](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000033)）
 
 **前置节点**（读这篇之前应先有）
 
-- `00.08 系统与计算`（KA-N-000016）：进程、内核、命名空间与虚拟化的基本概念。
-- `01.1.16 AI 安全与防护`（KA-N-000039）：不可信输入与最小权限。
-- `01.1.04 工具使用与函数调用`（KA-N-000027）：代码执行作为一种工具形态。
+- `00.08 系统与计算`（[KA-N-000016](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000016)）：进程、内核、命名空间与虚拟化的基本概念。
+- `01.1.16 AI 安全与防护`（[KA-N-000039](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000039)）：不可信输入与最小权限。
+- `01.1.04 工具使用与函数调用`（[KA-N-000027](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000027)）：代码执行作为一种工具形态。
 
 **本篇涉及的节点**
 
 | 节点 | 编号 | 在本文中对应什么 |
 |---|---|---|
-| 01.1.10 Agent 运行时与执行 | KA-N-000033 | 沙箱生命周期与执行配额 |
-| 01.1.16 AI 安全与防护 | KA-N-000039 | 断网、零凭证与逃逸防护 |
-| 01.1.18 AI 应用部署 | KA-N-000041 | 预热池、快照存储与容量规划 |
-| 02.2.11 AI 存储与数据系统 | KA-N-000085 | 快照转存与写层隔离 |
-| 02.2.13 大模型推理优化 | KA-N-000087 | 常驻内存与冷启动的通用权衡 |
+| 01.1.10 Agent 运行时与执行 | [KA-N-000033](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000033) | 沙箱生命周期与执行配额 |
+| 01.1.16 AI 安全与防护 | [KA-N-000039](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000039) | 断网、零凭证与逃逸防护 |
+| 01.1.18 AI 应用部署 | [KA-N-000041](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000041) | 预热池、快照存储与容量规划 |
+| 02.2.11 AI 存储与数据系统 | [KA-N-000085](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000085) | 快照转存与写层隔离 |
+| 02.2.13 大模型推理优化 | [KA-N-000087](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000087) | 常驻内存与冷启动的通用权衡 |
 
 **相邻节点**（读完可以接着看）
 
-- `01.1.15 Agent 可观测性与可靠性`（KA-N-000038）：逃逸尝试与越权访问怎么被看见。
-- `01.1.12 长时运行与有状态 Agent`（KA-N-000035）：跨轮状态在更长周期上的形态。
+- `01.1.15 Agent 可观测性与可靠性`（[KA-N-000038](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000038)）：逃逸尝试与越权访问怎么被看见。
+- `01.1.12 长时运行与有状态 Agent`（[KA-N-000035](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000035)）：跨轮状态在更长周期上的形态。
 
 **相关题**
 
-- `AGT-004` 切模型与流式重连——“任务生命周期不绑连接”，与沙箱“实例不随请求销毁”同源。
-- `AGT-007` Harness 可靠性闭环——执行前的校验与执行后的回执。
-- `AGT-005` MCP 与并发冲突——多个写者共享资源时的隔离思路。
-- `AGT-018` AI 辅助编码平台的分布式沙箱与分支快照——同一套沙箱能力在多人协作下的扩展。
-- `SYS-001` 全球分布式 LLM API 的限流与计费——高并发下的资源配额与隔离。
+- [`AGT-004`](<../AGT/AGT-004_对话中途切换底层大模型 & 流式输出断线重连设计.md>) 切模型与流式重连——“任务生命周期不绑连接”，与沙箱“实例不随请求销毁”同源。
+- [`AGT-007`](<../AGT/AGT-007_Agent Harness 可靠性闭环.md>) Harness 可靠性闭环——执行前的校验与执行后的回执。
+- [`AGT-005`](<../AGT/AGT-005_MCP 底层通信机制与多 Agent 并发改同一文件的冲突治理.md>) MCP 与并发冲突——多个写者共享资源时的隔离思路。
+- [`AGT-018`](<../AGT/AGT-018_AI 辅助编码平台背后的分布式沙箱、分支快照与并发冲突管理.md>) AI 辅助编码平台的分布式沙箱与分支快照——同一套沙箱能力在多人协作下的扩展。
+- [`SYS-001`](<../SYS/SYS-001_全球分布式 LLM API 的 Token 级限流与流式计费系统设计.md>) 全球分布式 LLM API 的限流与计费——高并发下的资源配额与隔离。

@@ -302,21 +302,21 @@ flowchart LR
 
 ### 九、知识索引
 
-**所属位置**：Track `推理引擎与算力`；Module `02.2.13 大模型推理优化`（KA-N-000087）/ `01.2.07 多模态理解`（KA-N-000049）。
+**所属位置**：Track `推理引擎与算力`；Module `02.2.13 大模型推理优化`（[KA-N-000087](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000087)）/ `01.2.07 多模态理解`（[KA-N-000049](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000049)）。
 
-**前置节点**：`02.2.12 推理架构`（KA-N-000086）；`01.1.09 Agent 记忆`（KA-N-000032）。
+**前置节点**：`02.2.12 推理架构`（[KA-N-000086](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000086)）；`01.1.09 Agent 记忆`（[KA-N-000032](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000032)）。
 
 **本篇涉及的节点**
 
 | 节点 | 编号 | 在本文中对应什么 |
 |---|---|---|
-| 02.2.13 大模型推理优化 | KA-N-000087 | KV 驱逐、压缩、固定预算 |
-| 01.2.07 多模态理解 | KA-N-000049 | 视频流、视觉 token 预算 |
-| 01.1.09 Agent 记忆 | KA-N-000032 | 双速记忆、长期事件索引 |
-| 02.2.11 AI 存储与数据系统 | KA-N-000085 | 分层存储、外部检索库 |
+| 02.2.13 大模型推理优化 | [KA-N-000087](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000087) | KV 驱逐、压缩、固定预算 |
+| 01.2.07 多模态理解 | [KA-N-000049](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000049) | 视频流、视觉 token 预算 |
+| 01.1.09 Agent 记忆 | [KA-N-000032](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000032) | 双速记忆、长期事件索引 |
+| 02.2.11 AI 存储与数据系统 | [KA-N-000085](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000085) | 分层存储、外部检索库 |
 
-**相邻节点**：`01.1.07 RAG 与知识系统`（KA-N-000030）——检索式记忆；`03.1.09 具身智能`（KA-N-000102）。
+**相邻节点**：`01.1.07 RAG 与知识系统`（[KA-N-000030](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000030)）——检索式记忆；`03.1.09 具身智能`（[KA-N-000102](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000102)）。
 
-**相关题**：`INF-002` 百万级上下文的显存与延迟；`INF-005` PagedAttention 的显存调度；`RAG-005` 长文档 RAG 的上下文丢失破局。
+**相关题**：[`INF-002`](<../INF/INF-002_百万级上下文推理的显存与延迟破局.md>) 百万级上下文的显存与延迟；[`INF-005`](<../INF/INF-005_vLLM PagedAttention 显存调度与高负载抢占权衡.md>) PagedAttention 的显存调度；[`RAG-005`](<../RAG/RAG-005_长文档 RAG 的上下文丢失破局.md>) 长文档 RAG 的上下文丢失破局。
 
 **参考资料**：StreamingLLM 论文（arXiv:2309.17453）：4 个初始 token 的注意力汇聚、400K token 评测中 Llama-2-7B 的 0+4096 与 4+4092 设置下困惑度 3359.95 vs 9.59、可稳定处理约 4M token；H2O 论文的重令牌观察（约 20% 的 token 承载大部分注意力）。

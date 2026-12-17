@@ -307,21 +307,21 @@ KL 只约束偏离参考模型，不修复奖励漏洞；需要长度去偏、�
 
 ### 九、知识索引
 
-**所属位置**：Track `后训练与对齐`；Module `02.1.07 偏好优化`（KA-N-000065）/ `02.1.08 大模型强化学习`（KA-N-000066）。
+**所属位置**：Track `后训练与对齐`；Module `02.1.07 偏好优化`（[KA-N-000065](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000065)）/ `02.1.08 大模型强化学习`（[KA-N-000066](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000066)）。
 
-**前置节点**：`02.1.09 推理与测试时扩展`（KA-N-000067）；`02.1.10 对齐与安全训练`（KA-N-000068）。
+**前置节点**：`02.1.09 推理与测试时扩展`（[KA-N-000067](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000067)）；`02.1.10 对齐与安全训练`（[KA-N-000068](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000068)）。
 
 **本篇涉及的节点**
 
 | 节点 | 编号 | 在本文中对应什么 |
 |---|---|---|
-| 02.1.07 偏好优化 | KA-N-000065 | DPO、RLHF、偏好数据 |
-| 02.1.08 大模型强化学习 | KA-N-000066 | PPO、GRPO、RLVR、KL 惩罚 |
-| 02.1.10 对齐与安全训练 | KA-N-000068 | Reward Hacking 与对齐失败 |
-| 02.1.03 预训练 | KA-N-000061 | 奖励模型训练与数据偏差 |
+| 02.1.07 偏好优化 | [KA-N-000065](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000065) | DPO、RLHF、偏好数据 |
+| 02.1.08 大模型强化学习 | [KA-N-000066](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000066) | PPO、GRPO、RLVR、KL 惩罚 |
+| 02.1.10 对齐与安全训练 | [KA-N-000068](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000068) | Reward Hacking 与对齐失败 |
+| 02.1.03 预训练 | [KA-N-000061](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000061) | 奖励模型训练与数据偏差 |
 
 **相邻节点**：`PFT-003` 长 CoT 过度思考与语言混杂；`PFT-005` RLVR 熵坍塌；`PFT-004` Test-Time Compute Scaling。
 
-**相关题**：`PFT-002` LoRA 初始化与全参对比；`PFT-003` 过度思考治理。
+**相关题**：[`PFT-002`](<../PFT/PFT-002_LoRA 初始化细节与LoRA vs 全参微调控制变量实验设计.md>) LoRA 初始化与全参对比；[`PFT-003`](<../PFT/PFT-003_长思维链推理模型的过度思考与语言混杂治理.md>) 过度思考治理。
 
 **参考资料**：DPO 论文（Rafailov et al., 2023）；DeepSeekMath（Shao et al., 2024）提出 GRPO；DeepSeek-R1 技术报告（语言一致性奖励、规则奖励与 RLVR 实践）；InstructGPT（Ouyang et al., 2022）PPO/RLHF 流程；Anthropic/OpenAI 关于 reward hacking 与 RM 集成的公开讨论。

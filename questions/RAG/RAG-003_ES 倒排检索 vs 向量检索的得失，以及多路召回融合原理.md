@@ -303,33 +303,33 @@ def rrf_fuse(rankings, k=60, weights=None):
 
 **所属位置**
 
-- Track：`01.1 AI 应用与 Agent 系统工程`（KA-N-000003）
-- Module：`01.1.07 RAG 与知识系统`（KA-N-000030）
+- Track：`01.1 AI 应用与 Agent 系统工程`（[KA-N-000003](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000003)）
+- Module：`01.1.07 RAG 与知识系统`（[KA-N-000030](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000030)）
 
 **前置节点**（读这篇之前应先有）
 
-- `00.12 数据库与数据系统`（KA-N-000020）：倒排索引怎么存词、怎么查表，是 BM25 那一路的地基。
-- `01.1.07.01 文档切分与索引策略`（KA-N-000128）：切块粒度决定了本文例 3 里 id 能不能对齐。
+- `00.12 数据库与数据系统`（[KA-N-000020](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000020)）：倒排索引怎么存词、怎么查表，是 BM25 那一路的地基。
+- `01.1.07.01 文档切分与索引策略`（[KA-N-000128](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000128)）：切块粒度决定了本文例 3 里 id 能不能对齐。
 
 **本篇涉及的节点**
 
 | 节点 | 编号 | 在本文中对应什么 |
 |---|---|---|
-| 01.1.07 RAG 与知识系统 | KA-N-000030 | 混合检索的整体链路与 RRF 融合 |
-| 01.1.07.01 文档切分与索引策略 | KA-N-000128 | 两路 chunk id 不对齐导致共识被稀释 |
-| 00.12 数据库与数据系统 | KA-N-000020 | 倒排检索、BM25 打分与布尔过滤 |
-| 01.1.14 AI 应用评测 | KA-N-000037 | Recall@K、nDCG 与融合参数的离线评测 |
-| 01.1.18 AI 应用部署 | KA-N-000041 | 两路索引的更新节奏与线上灰度 |
+| 01.1.07 RAG 与知识系统 | [KA-N-000030](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000030) | 混合检索的整体链路与 RRF 融合 |
+| 01.1.07.01 文档切分与索引策略 | [KA-N-000128](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000128) | 两路 chunk id 不对齐导致共识被稀释 |
+| 00.12 数据库与数据系统 | [KA-N-000020](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000020) | 倒排检索、BM25 打分与布尔过滤 |
+| 01.1.14 AI 应用评测 | [KA-N-000037](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000037) | Recall@K、nDCG 与融合参数的离线评测 |
+| 01.1.18 AI 应用部署 | [KA-N-000041](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000041) | 两路索引的更新节奏与线上灰度 |
 
 **相邻节点**（读完可以接着看）
 
-- `01.1.08 上下文工程`（KA-N-000031）：召回之后怎么把候选放进有限的上下文窗口。
-- `01.1.17 AI 应用后端`（KA-N-000040）：检索服务化之后的超时、降级与缓存。
+- `01.1.08 上下文工程`（[KA-N-000031](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000031)）：召回之后怎么把候选放进有限的上下文窗口。
+- `01.1.17 AI 应用后端`（[KA-N-000040](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000040)）：检索服务化之后的超时、降级与缓存。
 
 **相关题**
 
-- `RAG-004` 语义缓存的假阳性串答——同一个“相似不等于相关”的机制，用在缓存命中判定上。
-- `RAG-005` 长文档 RAG 的上下文丢失——切块发生在召回之前，是本题上游的失效点。
-- `RAG-002` 异构图文 RAG 与主动反问——召回失效之后的兜底设计。
-- `FIN-001` 长上下文是否让 RAG 消亡——更上游的问题：为什么还需要检索。
-- `SYS-007` 多区域多租户 RAG 架构——把本题的检索层放进工程约束里。
+- [`RAG-004`](<../RAG/RAG-004_百万 QPS 级 Semantic Cache 的假阳性串答与隔离架构.md>) 语义缓存的假阳性串答——同一个“相似不等于相关”的机制，用在缓存命中判定上。
+- [`RAG-005`](<../RAG/RAG-005_长文档 RAG 的上下文丢失破局.md>) 长文档 RAG 的上下文丢失——切块发生在召回之前，是本题上游的失效点。
+- [`RAG-002`](<../RAG/RAG-002_异构图文文档 RAG 解析与不确定时主动反问机制.md>) 异构图文 RAG 与主动反问——召回失效之后的兜底设计。
+- [`FIN-001`](<../FIN/FIN-001_长上下文越来越便宜，RAG 是不是已经死了？.md>) 长上下文是否让 RAG 消亡——更上游的问题：为什么还需要检索。
+- [`SYS-007`](<../SYS/SYS-007_全球级 AI 知识检索与 RAG 系统的多区域、多租户架构设计.md>) 多区域多租户 RAG 架构——把本题的检索层放进工程约束里。

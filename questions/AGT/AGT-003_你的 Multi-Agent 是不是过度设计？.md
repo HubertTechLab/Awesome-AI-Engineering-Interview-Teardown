@@ -293,34 +293,34 @@ flowchart TB
 
 **所属位置**
 
-- Track：`01.1 AI 应用与 Agent 系统工程`（KA-N-000003）
-- Module：`01.1.06 多 Agent 系统`（KA-N-000029）
+- Track：`01.1 AI 应用与 Agent 系统工程`（[KA-N-000003](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000003)）
+- Module：`01.1.06 多 Agent 系统`（[KA-N-000029](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000029)）
 
 **前置节点**（读这篇之前应先有）
 
-- `01.1.03 Agent 架构`（KA-N-000026）：单 Agent 循环的能力边界。
-- `01.1.05 Agent 工作流与编排`（KA-N-000028）：确定性编排能替代哪些协作。
-- `01.1.08 上下文工程`（KA-N-000031）：上下文预算是“要不要隔离”的标尺。
+- `01.1.03 Agent 架构`（[KA-N-000026](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000026)）：单 Agent 循环的能力边界。
+- `01.1.05 Agent 工作流与编排`（[KA-N-000028](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000028)）：确定性编排能替代哪些协作。
+- `01.1.08 上下文工程`（[KA-N-000031](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000031)）：上下文预算是“要不要隔离”的标尺。
 
 **本篇涉及的节点**
 
 | 节点 | 编号 | 在本文中对应什么 |
 |---|---|---|
-| 01.1.06 多 Agent 系统 | KA-N-000029 | 拆分判据与协作成本 |
-| 01.1.08 上下文工程 | KA-N-000031 | 上下文隔离与摘要回传 |
-| 01.1.04 工具使用与函数调用 | KA-N-000027 | 工具空间过载与正交分组 |
-| 01.1.16 AI 安全与防护 | KA-N-000039 | 最小权限与职责隔离 |
-| 02.2.19 资源管理与成本优化 | KA-N-000093 | 异构模型路由的成本账 |
+| 01.1.06 多 Agent 系统 | [KA-N-000029](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000029) | 拆分判据与协作成本 |
+| 01.1.08 上下文工程 | [KA-N-000031](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000031) | 上下文隔离与摘要回传 |
+| 01.1.04 工具使用与函数调用 | [KA-N-000027](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000027) | 工具空间过载与正交分组 |
+| 01.1.16 AI 安全与防护 | [KA-N-000039](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000039) | 最小权限与职责隔离 |
+| 02.2.19 资源管理与成本优化 | [KA-N-000093](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000093) | 异构模型路由的成本账 |
 
 **相邻节点**（读完可以接着看）
 
-- `01.1.15 Agent 可观测性与可靠性`（KA-N-000038）：多 Agent 的故障定位为什么更难。
-- `01.1.11 Agent 协议与互操作`（KA-N-000034）：跨组织协作时才需要协议层。
+- `01.1.15 Agent 可观测性与可靠性`（[KA-N-000038](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000038)）：多 Agent 的故障定位为什么更难。
+- `01.1.11 Agent 协议与互操作`（[KA-N-000034](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000034)）：跨组织协作时才需要协议层。
 
 **相关题**
 
-- `AGT-001` Workflow 与 Agent 边界——同一组判据在单 Agent 内部的版本。
-- `AGT-008` A2A 与 MCP 协议边界——多 Agent 协作走到跨组织时才需要协议。
-- `AGT-007` Agent Harness 可靠性闭环——拆分之后，可靠性由 Harness 兜。
-- `FIN-004` 通用大模型吊打专有小模型——同样是“被质疑过度投入”的压力面。
-- `AGT-010` 渐进式披露与上下文预算——工具与上下文的取舍，和本题的判据同源。
+- [`AGT-001`](<../AGT/AGT-001_Workflow 与 Agent 的边界划分、状态持久化及防死循环设计.md>) Workflow 与 Agent 边界——同一组判据在单 Agent 内部的版本。
+- [`AGT-008`](<../AGT/AGT-008_A2A 协议 vs MCP 协议的本质边界与跨组织协作.md>) A2A 与 MCP 协议边界——多 Agent 协作走到跨组织时才需要协议。
+- [`AGT-007`](<../AGT/AGT-007_Agent Harness 可靠性闭环.md>) Agent Harness 可靠性闭环——拆分之后，可靠性由 Harness 兜。
+- [`FIN-004`](<../FIN/FIN-004_新一代通用大模型直接吊打你们微调了三个月的专有小模型，怎么破？.md>) 通用大模型吊打专有小模型——同样是“被质疑过度投入”的压力面。
+- [`AGT-010`](<../AGT/AGT-010_Prompt、MCP、Skills 与 Subagent 的边界及渐进式披露设计.md>) 渐进式披露与上下文预算——工具与上下文的取舍，和本题的判据同源。

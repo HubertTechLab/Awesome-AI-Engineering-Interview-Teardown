@@ -319,21 +319,21 @@ FP16 前向、head dim 128 时，matmul FLOPs 是 exp 次数的 512 倍。989 TF
 
 ### 九、知识索引
 
-**所属位置**：Track `推理引擎与算力`；Module `02.2.02 GPU 编程`（KA-N-000076）。
+**所属位置**：Track `推理引擎与算力`；Module `02.2.02 GPU 编程`（[KA-N-000076](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000076)）。
 
-**前置节点**：`00.08 系统与计算`（KA-N-000016）；`02.2.03 算子工程`（KA-N-000077）。
+**前置节点**：`00.08 系统与计算`（[KA-N-000016](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000016)）；`02.2.03 算子工程`（[KA-N-000077](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000077)）。
 
 **本篇涉及的节点**
 
 | 节点 | 编号 | 在本文中对应什么 |
 |---|---|---|
-| 02.2.02 GPU 编程 | KA-N-000076 | TMA、WGMMA、mbarrier、SMEM 层次 |
-| 02.2.03 算子工程 | KA-N-000077 | FlashAttention、算子融合、Tiling |
-| 02.2.05 并行计算 | KA-N-000079 | warp/warpgroup 级并行与流水 |
-| 02.2.13 大模型推理优化 | KA-N-000087 | attention 作为推理瓶颈 |
+| 02.2.02 GPU 编程 | [KA-N-000076](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000076) | TMA、WGMMA、mbarrier、SMEM 层次 |
+| 02.2.03 算子工程 | [KA-N-000077](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000077) | FlashAttention、算子融合、Tiling |
+| 02.2.05 并行计算 | [KA-N-000079](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000079) | warp/warpgroup 级并行与流水 |
+| 02.2.13 大模型推理优化 | [KA-N-000087](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000087) | attention 作为推理瓶颈 |
 
-**相邻节点**：`00.15 数值计算`（KA-N-000023）——softmax 数值稳定；`02.2.06 分布式训练系统`（KA-N-000080）。
+**相邻节点**：`00.15 数值计算`（[KA-N-000023](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000023)）——softmax 数值稳定；`02.2.06 分布式训练系统`（[KA-N-000080](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000080)）。
 
-**相关题**：`COD-011` FlashAttention 与在线 softmax；`COD-010` 矩阵乘分块；`INF-003` QKV 合并的硬件收益；`INF-008` FP8 量化。
+**相关题**：[`COD-011`](<../COD/COD-011_用两层前馈神经网络精确构造 1-最近邻分类器.md>) FlashAttention 与在线 softmax；[`COD-010`](<../COD/COD-010_Online Softmax 与分块 FlashAttention 核心前向循环.md>) 矩阵乘分块；[`INF-003`](<../INF/INF-003_QKV 合并大矩阵乘法的硬件收益 & 训练后期 Loss 震荡诊断.md>) QKV 合并的硬件收益；[`INF-008`](<../INF/INF-008_FP8 与 NVFP4 低比特量化及激活值离群点难题.md>) FP8 量化。
 
 **参考资料**：FlashAttention-3 论文（arXiv:2407.08608）的 warp specialization、ping-pong 数据与 H100 吞吐数字。

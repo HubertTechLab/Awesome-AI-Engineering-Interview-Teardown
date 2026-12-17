@@ -301,33 +301,33 @@ def wbc_loop():                    # 1kHz，内层：硬实时，安全兜底在
 
 **所属位置**
 
-- Track：`03.1 具身智能、机器人与自动驾驶`（KA-N-000007）
-- Module：`03.1.10 视觉语言动作模型`（KA-N-000103）
+- Track：`03.1 具身智能、机器人与自动驾驶`（[KA-N-000007](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000007)）
+- Module：`03.1.10 视觉语言动作模型`（[KA-N-000103](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000103)）
 
 **前置节点**
 
-- `01.2.08 视觉语言模型`（KA-N-000050）：VLA 里“看和听”的部分。
-- `01.1.04 工具使用与函数调用`（KA-N-000027）：题目拿来对比的那一侧。
-- `03.1.07 机器人控制`（KA-N-000100）：闭环与频率的基本概念。
+- `01.2.08 视觉语言模型`（[KA-N-000050](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000050)）：VLA 里“看和听”的部分。
+- `01.1.04 工具使用与函数调用`（[KA-N-000027](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000027)）：题目拿来对比的那一侧。
+- `03.1.07 机器人控制`（[KA-N-000100](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000100)）：闭环与频率的基本概念。
 
 **本篇涉及的节点**
 
 | 节点 | 编号 | 在本文中对应什么 |
 |---|---|---|
-| 03.1.10 视觉语言动作模型 | KA-N-000103 | 连续动作输出、200Hz 视觉运动策略 |
-| 03.1.17 实时机器人系统 | KA-N-000110 | 1kHz WBC 与硬实时约束 |
-| 03.1.07 机器人控制 | KA-N-000100 | 闭环反馈、误差与安全兜底 |
-| 01.1.05 工作流与编排 | KA-N-000028 | Sub-1Hz 编排层的位置 |
+| 03.1.10 视觉语言动作模型 | [KA-N-000103](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000103) | 连续动作输出、200Hz 视觉运动策略 |
+| 03.1.17 实时机器人系统 | [KA-N-000110](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000110) | 1kHz WBC 与硬实时约束 |
+| 03.1.07 机器人控制 | [KA-N-000100](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000100) | 闭环反馈、误差与安全兜底 |
+| 01.1.05 工作流与编排 | [KA-N-000028](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000028) | Sub-1Hz 编排层的位置 |
 
 **相邻节点**
 
-- `03.1.11 机器人基础模型`（KA-N-000104）：VLA 往基础模型方向的延伸。
-- `01.1.03 Agent 架构`（KA-N-000026）：上层 Agent 的设计。
-- `03.1.18 机器人安全与验证`（KA-N-000111）：底层硬约束的体系化做法。
+- `03.1.11 机器人基础模型`（[KA-N-000104](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000104)）：VLA 往基础模型方向的延伸。
+- `01.1.03 Agent 架构`（[KA-N-000026](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000026)）：上层 Agent 的设计。
+- `03.1.18 机器人安全与验证`（[KA-N-000111](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000111)）：底层硬约束的体系化做法。
 
 **相关题**
 
-- `EMB-001` VLA 的 Action Chunking 与快慢系统：本题的时间尺度问题在模型内部怎么解。
-- `AGT-001` Workflow 与 Agent 边界：另一种“该在哪层用 Agent”的判断。
-- `EMB-011` 分层架构 System 0/1/2：把三层进一步细分。
-- `EMB-012` 全身运动控制与强化学习融合：1kHz 层到底在算什么。
+- [`EMB-001`](<../EMB/EMB-001_VLA 模型中的 Action Chunking 与快慢系统架构权衡.md>) VLA 的 Action Chunking 与快慢系统：本题的时间尺度问题在模型内部怎么解。
+- [`AGT-001`](<../AGT/AGT-001_Workflow 与 Agent 的边界划分、状态持久化及防死循环设计.md>) Workflow 与 Agent 边界：另一种“该在哪层用 Agent”的判断。
+- [`EMB-011`](<../EMB/EMB-011_具身智能分层架构 System 0   1   2 的功能边界与跨频通信设计.md>) 分层架构 System 0/1/2：把三层进一步细分。
+- [`EMB-012`](<../EMB/EMB-012_双足 人形机器人全身运动控制与强化学习融合的物理一致性.md>) 全身运动控制与强化学习融合：1kHz 层到底在算什么。

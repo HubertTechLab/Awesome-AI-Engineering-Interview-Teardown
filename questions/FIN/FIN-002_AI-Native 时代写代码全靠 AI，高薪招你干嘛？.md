@@ -279,21 +279,21 @@ AI 写弱断言可刷覆盖率；变异测试才测得出测试是否真有效�
 
 ### 九、知识索引
 
-**所属位置**：Track `Agent 与应用`；Module `01.1.15 Agent 可观测性与可靠性`（KA-N-000038）/ `01.1.17 AI 应用后端`（KA-N-000040）。
+**所属位置**：Track `Agent 与应用`；Module `01.1.15 Agent 可观测性与可靠性`（[KA-N-000038](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000038)）/ `01.1.17 AI 应用后端`（[KA-N-000040](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000040)）。
 
-**前置节点**：`01.1.03 Agent 架构`（KA-N-000026）；`01.1.16 AI 安全与防护`（KA-N-000039）。
+**前置节点**：`01.1.03 Agent 架构`（[KA-N-000026](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000026)）；`01.1.16 AI 安全与防护`（[KA-N-000039](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000039)）。
 
 **本篇涉及的节点**
 
 | 节点 | 编号 | 在本文中对应什么 |
 |---|---|---|
-| 01.1.15 Agent 可观测性与可靠性 | KA-N-000038 | 隐蔽 Bug、SLO、可解释审查 |
-| 01.1.17 AI 应用后端 | KA-N-000040 | 微服务幂等、架构护栏、CI 门禁 |
-| 01.1.03 Agent 架构 | KA-N-000026 | 编程 Agent 的能力边界 |
-| 00.08 系统与计算 | KA-N-000016 | 并发、可靠性、系统责任 |
+| 01.1.15 Agent 可观测性与可靠性 | [KA-N-000038](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000038) | 隐蔽 Bug、SLO、可解释审查 |
+| 01.1.17 AI 应用后端 | [KA-N-000040](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000040) | 微服务幂等、架构护栏、CI 门禁 |
+| 01.1.03 Agent 架构 | [KA-N-000026](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000026) | 编程 Agent 的能力边界 |
+| 00.08 系统与计算 | [KA-N-000016](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000016) | 并发、可靠性、系统责任 |
 
 **相邻节点**：`FIN-001` 长上下文与 RAG；`EVL-002` Review Agent 元评测；`AGT-006` 评测体系。
 
-**相关题**：`FIN-001`、`EVL-002`、`CONC-003`。
+**相关题**：[`FIN-001`](<../FIN/FIN-001_长上下文越来越便宜，RAG 是不是已经死了？.md>)、[`EVL-002`](<../EVL/EVL-002_Agent 评测体系与 Review Agent 的裁判公信力拷打.md>)、`CONC-003`。
 
 **参考资料**：DORA 2024 Accelerate State of DevOps Report（AI 采用与交付吞吐/稳定性）；SmartBear/Cisco “Best Kept Secrets of Peer Code Review”（审查规模 200–400 行）；GitClear “AI Copilot Code Quality”（2024，代码重复与 churn 趋势）；Claude Code / Cursor 公开文档；Google Testing Blog 与 PIT/Stryker 变异测试文档。

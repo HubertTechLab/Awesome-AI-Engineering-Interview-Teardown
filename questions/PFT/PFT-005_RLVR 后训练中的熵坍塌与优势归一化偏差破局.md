@@ -308,21 +308,21 @@ Pass@1 平稳而 Pass@16 下滑恰恰是多样性坍塌的早期信号——不�
 
 ### 九、知识索引
 
-**所属位置**：Track `后训练与对齐`；Module `02.1.08 大模型强化学习`（KA-N-000066）/ `02.1.09 推理与测试时扩展`（KA-N-000067）。
+**所属位置**：Track `后训练与对齐`；Module `02.1.08 大模型强化学习`（[KA-N-000066](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000066)）/ `02.1.09 推理与测试时扩展`（[KA-N-000067](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000067)）。
 
-**前置节点**：`02.1.07 偏好优化`（KA-N-000065）；`02.1.03 预训练`（KA-N-000061）。
+**前置节点**：`02.1.07 偏好优化`（[KA-N-000065](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000065)）；`02.1.03 预训练`（[KA-N-000061](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000061)）。
 
 **本篇涉及的节点**
 
 | 节点 | 编号 | 在本文中对应什么 |
 |---|---|---|
-| 02.1.08 大模型强化学习 | KA-N-000066 | GRPO、DAPO、熵坍塌、优势归一化 |
-| 02.1.09 推理与测试时扩展 | KA-N-000067 | Pass@K、长 CoT 探索 |
-| 02.1.07 偏好优化 | KA-N-000065 | KL 约束、偏好与 SFT 分布 |
-| 00.01 数学与统计 | KA-N-000009 | 标准差、二项分布、优势估计 |
+| 02.1.08 大模型强化学习 | [KA-N-000066](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000066) | GRPO、DAPO、熵坍塌、优势归一化 |
+| 02.1.09 推理与测试时扩展 | [KA-N-000067](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000067) | Pass@K、长 CoT 探索 |
+| 02.1.07 偏好优化 | [KA-N-000065](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000065) | KL 约束、偏好与 SFT 分布 |
+| 00.01 数学与统计 | [KA-N-000009](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000009) | 标准差、二项分布、优势估计 |
 
 **相邻节点**：`PFT-003` 过度思考与语言混杂；`PFT-001` Reward Hacking；`PFT-004` Test-Time Compute。
 
-**相关题**：`PFT-003`、`PFT-001`、`PFT-004`。
+**相关题**：[`PFT-003`](<../PFT/PFT-003_长思维链推理模型的过度思考与语言混杂治理.md>)、[`PFT-001`](<../PFT/PFT-001_RLHF、DPO 与 GRPO 的选型与 Reward Hacking 防御.md>)、[`PFT-004`](<../PFT/PFT-004_Test-Time Compute Scaling 三大范式的算力效率对比与选型.md>)。
 
 **参考资料**：DAPO: An Open-Source LLM Reinforcement Learning System at Scale（Yu et al., 2025，含 Clip-Higher、Dynamic Sampling、Token-Level Policy Gradient Loss、Overlong Reward Shaping）；DeepSeekMath（GRPO 原始论文，2024）；DeepSeek-R1 技术报告；Pass@k 的无偏估计论文（Chen et al., Codex, 2021）。

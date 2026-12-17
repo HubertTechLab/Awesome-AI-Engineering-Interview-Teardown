@@ -428,18 +428,18 @@ async def _process_batch_with_isolation(self, batch):
 
 ### 九、知识索引
 
-**所属位置**：Track `手撕·并发与失败路径`；Module `01.1.17 AI 应用后端`（KA-N-000040）。
+**所属位置**：Track `手撕·并发与失败路径`；Module `01.1.17 AI 应用后端`（[KA-N-000040](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000040)）。
 
-**前置节点**：`00.08 系统与计算`（KA-N-000016）；`01.1.10 Agent 运行时与执行`（KA-N-000033）。
+**前置节点**：`00.08 系统与计算`（[KA-N-000016](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000016)）；`01.1.10 Agent 运行时与执行`（[KA-N-000033](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000033)）。
 
 **本篇涉及的节点**
 
 | 节点 | 编号 | 在本文中对应什么 |
 |---|---|---|
-| 01.1.17 AI 应用后端 | KA-N-000040 | 微批引擎、重试与隔离 |
-| 02.2.12 推理架构 | KA-N-000086 | 批量推理与服务端吞吐 |
-| 02.2.13 大模型推理优化 | KA-N-000087 | 批处理摊薄固定开销 |
+| 01.1.17 AI 应用后端 | [KA-N-000040](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000040) | 微批引擎、重试与隔离 |
+| 02.2.12 推理架构 | [KA-N-000086](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000086) | 批量推理与服务端吞吐 |
+| 02.2.13 大模型推理优化 | [KA-N-000087](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000087) | 批处理摊薄固定开销 |
 
-**相邻节点**：`01.1.15 Agent 可观测性与可靠性`（KA-N-000038）；`02.2.19 资源管理与成本优化`（KA-N-000093）。
+**相邻节点**：`01.1.15 Agent 可观测性与可靠性`（[KA-N-000038](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000038)）；`02.2.19 资源管理与成本优化`（[KA-N-000093](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000093)）。
 
 **相关题**：`CONC-008` 异步任务调度器的优雅停机；`CONC-009` LRU + TTL + 单飞缓存；`CONC-007` 流式日志与 Top-K。

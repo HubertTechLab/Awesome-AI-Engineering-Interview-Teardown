@@ -309,21 +309,21 @@ flowchart LR
 
 ### 九、知识索引
 
-**所属位置**：Track `后训练与对齐`；Module `02.1.11 模型适配与压缩`（KA-N-000069）/ `02.1.03 预训练`（KA-N-000061）。
+**所属位置**：Track `后训练与对齐`；Module `02.1.11 模型适配与压缩`（[KA-N-000069](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000069)）/ `02.1.03 预训练`（[KA-N-000061](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000061)）。
 
-**前置节点**：`00.05 深度学习基础`（KA-N-000013）；`02.1.01 大模型架构研究`（KA-N-000059）。
+**前置节点**：`00.05 深度学习基础`（[KA-N-000013](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000013)）；`02.1.01 大模型架构研究`（[KA-N-000059](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000059)）。
 
 **本篇涉及的节点**
 
 | 节点 | 编号 | 在本文中对应什么 |
 |---|---|---|
-| 02.1.11 模型适配与压缩 | KA-N-000069 | LoRA、PEFT、低秩适配 |
-| 02.1.03 预训练 | KA-N-000061 | 全参微调、灾难性遗忘 |
-| 00.05 深度学习基础 | KA-N-000013 | 初始化、链式法则、梯度流 |
-| 00.01 数学与统计 | KA-N-000009 | 实验设计、显著性检验 |
+| 02.1.11 模型适配与压缩 | [KA-N-000069](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000069) | LoRA、PEFT、低秩适配 |
+| 02.1.03 预训练 | [KA-N-000061](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000061) | 全参微调、灾难性遗忘 |
+| 00.05 深度学习基础 | [KA-N-000013](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000013) | 初始化、链式法则、梯度流 |
+| 00.01 数学与统计 | [KA-N-000009](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000009) | 实验设计、显著性检验 |
 
 **相邻节点**：`PFT-006` 参数高效微调深度拷打；`PFT-001` 偏好优化选型；`TRN-002` 训练静默 Bug。
 
-**相关题**：`PFT-006` 参数高效微调；`PFT-001` RLHF/DPO/GRPO 选型。
+**相关题**：[`PFT-006`](<../PFT/PFT-006_参数高效微调的深度拷打.md>) 参数高效微调；[`PFT-001`](<../PFT/PFT-001_RLHF、DPO 与 GRPO 的选型与 Reward Hacking 防御.md>) RLHF/DPO/GRPO 选型。
 
 **参考资料**：LoRA 原论文（Hu et al., 2021）及其初始化与缩放系数说明；PEFT 库 LoRA 实现文档（kaiming_uniform 初始化 A、零初始化 B）；QDoRA/rsLoRA 等公开变体；本机实测脚本 `verify_pft_002.py`（torch 2.15.0+cpu）。

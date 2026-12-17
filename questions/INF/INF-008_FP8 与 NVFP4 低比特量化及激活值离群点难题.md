@@ -308,21 +308,21 @@ Hopper / Blackwell 的 Tensor Core 吞吐随位宽近似翻倍：BF16 → FP8 �
 
 ### 九、知识索引
 
-**所属位置**：Track `推理引擎与算力`；Module `02.2.13 大模型推理优化`（KA-N-000087）/ `02.2.03 算子工程`（KA-N-000077）。
+**所属位置**：Track `推理引擎与算力`；Module `02.2.13 大模型推理优化`（[KA-N-000087](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000087)）/ `02.2.03 算子工程`（[KA-N-000077](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000077)）。
 
-**前置节点**：`00.15 数值计算`（KA-N-000023）；`02.1.03 预训练`（KA-N-000061）。
+**前置节点**：`00.15 数值计算`（[KA-N-000023](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000023)）；`02.1.03 预训练`（[KA-N-000061](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000061)）。
 
 **本篇涉及的节点**
 
 | 节点 | 编号 | 在本文中对应什么 |
 |---|---|---|
-| 02.2.13 大模型推理优化 | KA-N-000087 | FP8/FP4 量化、缩放粒度 |
-| 02.2.03 算子工程 | KA-N-000077 | 低精度 Tensor Core 与量化 kernel |
-| 02.2.02 GPU 编程 | KA-N-000076 | Blackwell 的 NVFP4 硬件支持 |
-| 02.1.03 预训练 | KA-N-000061 | FP8 训练与梯度精度 |
+| 02.2.13 大模型推理优化 | [KA-N-000087](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000087) | FP8/FP4 量化、缩放粒度 |
+| 02.2.03 算子工程 | [KA-N-000077](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000077) | 低精度 Tensor Core 与量化 kernel |
+| 02.2.02 GPU 编程 | [KA-N-000076](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000076) | Blackwell 的 NVFP4 硬件支持 |
+| 02.1.03 预训练 | [KA-N-000061](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000061) | FP8 训练与梯度精度 |
 
-**相邻节点**：`02.1.11 模型适配与压缩`（KA-N-000069）——量化、蒸馏、剪枝；`02.2.12 推理架构`（KA-N-000086）。
+**相邻节点**：`02.1.11 模型适配与压缩`（[KA-N-000069](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000069)）——量化、蒸馏、剪枝；`02.2.12 推理架构`（[KA-N-000086](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000086)）。
 
-**相关题**：`INF-001` MoE 与 MLA；`INF-003` QKV 合并 GEMM；`INF-004` GPU 算子优化；`INF-009` 投机解码的算力反噬。
+**相关题**：[`INF-001`](<../INF/INF-001_MoE 与 MLA 架构的底层收益与真实代价.md>) MoE 与 MLA；[`INF-003`](<../INF/INF-003_QKV 合并大矩阵乘法的硬件收益 & 训练后期 Loss 震荡诊断.md>) QKV 合并 GEMM；[`INF-004`](<../INF/INF-004_GPU 算子优化核心.md>) GPU 算子优化；[`INF-009`](<../INF/INF-009_投机解码的高并发算力反噬悖论与破局.md>) 投机解码的算力反噬。
 
 **参考资料**：NVIDIA Transformer Engine 文档（NVFP4：E2M1、16 元素块、E4M3 块缩放 + FP32 全局缩放）；《Pretraining Large Language Models with NVFP4》（arXiv:2509.25149，NVFP4 与 MXFP4 的块大小 16/32 与 UE8M0 对比）；SmoothQuant 原论文的迁移公式与 \(\alpha\) 参数。

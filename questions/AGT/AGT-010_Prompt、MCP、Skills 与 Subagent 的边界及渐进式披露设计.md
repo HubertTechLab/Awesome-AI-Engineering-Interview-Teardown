@@ -357,34 +357,34 @@ def load_skill(name, ctx):
 
 **所属位置**
 
-- Track：`01.1 AI 应用与 Agent 系统工程`（KA-N-000003）
-- Module：`01.1.08 上下文工程`（KA-N-000031）
+- Track：`01.1 AI 应用与 Agent 系统工程`（[KA-N-000003](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000003)）
+- Module：`01.1.08 上下文工程`（[KA-N-000031](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000031)）
 
 **前置节点**（读这篇之前应先有）
 
-- `01.1.04 工具使用与函数调用`（KA-N-000027）：工具 Schema 与调用意图。
-- `01.1.11 Agent 协议与互操作`（KA-N-000034）：MCP 在协议层的位置。
-- `01.1.06 多 Agent 系统`（KA-N-000029）：独立上下文与子任务派发。
+- `01.1.04 工具使用与函数调用`（[KA-N-000027](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000027)）：工具 Schema 与调用意图。
+- `01.1.11 Agent 协议与互操作`（[KA-N-000034](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000034)）：MCP 在协议层的位置。
+- `01.1.06 多 Agent 系统`（[KA-N-000029](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000029)）：独立上下文与子任务派发。
 
 **本篇涉及的节点**
 
 | 节点 | 编号 | 在本文中对应什么 |
 |---|---|---|
-| 01.1.08 上下文工程 | KA-N-000031 | 三层披露与上下文预算 |
-| 01.1.04 工具使用与函数调用 | KA-N-000027 | MCP 原子能力与工具描述歧义 |
-| 01.1.06 多 Agent 系统 | KA-N-000029 | Subagent 的上下文隔离 |
-| 01.1.05 Agent 工作流与编排 | KA-N-000028 | Skill 内部的 SOP 步骤 |
-| 01.1.15 Agent 可观测性与可靠性 | KA-N-000038 | `load_skill` 审计与零召回监控 |
+| 01.1.08 上下文工程 | [KA-N-000031](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000031) | 三层披露与上下文预算 |
+| 01.1.04 工具使用与函数调用 | [KA-N-000027](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000027) | MCP 原子能力与工具描述歧义 |
+| 01.1.06 多 Agent 系统 | [KA-N-000029](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000029) | Subagent 的上下文隔离 |
+| 01.1.05 Agent 工作流与编排 | [KA-N-000028](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000028) | Skill 内部的 SOP 步骤 |
+| 01.1.15 Agent 可观测性与可靠性 | [KA-N-000038](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000038) | `load_skill` 审计与零召回监控 |
 
 **相邻节点**（读完可以接着看）
 
-- `01.1.09 Agent 记忆系统`（KA-N-000032）：Skill 与记忆都要按需加载，思路同源。
-- `01.1.14 AI 应用评测`（KA-N-000037）：怎么衡量“选对技能”这件事。
+- `01.1.09 Agent 记忆系统`（[KA-N-000032](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000032)）：Skill 与记忆都要按需加载，思路同源。
+- `01.1.14 AI 应用评测`（[KA-N-000037](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/#KA-N-000037)）：怎么衡量“选对技能”这件事。
 
 **相关题**
 
-- `AGT-002` 分层 Memory——同样是“分层 + 按需 + 预算”，只是对象从能力换成记忆。
-- `AGT-003` Multi-Agent 是否过度设计——Skill 与 Subagent 之间的选择，就是它的微观版本。
-- `AGT-005` MCP 底层通信——原子能力层的协议细节。
-- `AGT-008` A2A 与 MCP 的边界——外部能力该用哪个协议接。
-- `AGT-016` 上下文腐化治理——能力越多越乱，与上下文被污染是同一类病。
+- [`AGT-002`](<../AGT/AGT-002_多轮对话的分层 Memory 架构与防反思污染上下文.md>) 分层 Memory——同样是“分层 + 按需 + 预算”，只是对象从能力换成记忆。
+- [`AGT-003`](<../AGT/AGT-003_你的 Multi-Agent 是不是过度设计？.md>) Multi-Agent 是否过度设计——Skill 与 Subagent 之间的选择，就是它的微观版本。
+- [`AGT-005`](<../AGT/AGT-005_MCP 底层通信机制与多 Agent 并发改同一文件的冲突治理.md>) MCP 底层通信——原子能力层的协议细节。
+- [`AGT-008`](<../AGT/AGT-008_A2A 协议 vs MCP 协议的本质边界与跨组织协作.md>) A2A 与 MCP 的边界——外部能力该用哪个协议接。
+- [`AGT-016`](<../AGT/AGT-016_企业级协同 Agent 的跨源权限穿透与注意力腐化 治理.md>) 上下文腐化治理——能力越多越乱，与上下文被污染是同一类病。
