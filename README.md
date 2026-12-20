@@ -9,6 +9,11 @@
 - 🗺️ **知识图谱联动**：每篇解析第九节均已标注并直连 **[AI Engineering Knowledge Atlas](https://github.com/HubertTechLab/AI-Engineering-Knowledge-Atlas)** 永久节点（`KA-N-xxxxxx`），点击即可跳转至[在线交互版知识地图](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/)对应节点；相关题支持站内相对跳转。
 - 📄 **许可与版权**：代码采用 [AGPL-3.0-or-later](LICENSE)（衍生分发或网络服务须开源）；文档内容采用 **All Rights Reserved**（保留所有权利，未经书面许可禁止转载、改编与商用，详见 [COPYRIGHT](COPYRIGHT)）。
 
+<p align="center">
+  <img src="./assets/wechat-qr.png" alt="公众号二维码" width="200" />
+</p>
+<p align="center">欢迎关注我的关注公众号，获取更多更新和深度拆解</p>
+
 ---
 
 ## ✨ 每道题怎么拆？（九段式工程解析）
